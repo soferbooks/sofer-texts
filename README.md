@@ -10,10 +10,11 @@ per edition, the text shaped as Sefaria's own edition of that book, so it can be
 |---|---|---|
 | Moreh BeEtzba (מורה באצבע), the Chida | [moreh-beetzba](moreh-beetzba) | `hebrew.json`: the Livorno 1842 text, vowelled (Dicta's Nakdan, checked word by word), with typing errors corrected (checked against Hebrew Wikisource's copy of the same printing), abbreviations written out, and sources added in round brackets (every quoted pasuk, Chazal, Zohar line and named book, each checked). `english.json`: a complete translation into contemporary English (modern Sefardi pronunciation), translated with AI and checked passage by passage against the Hebrew, with the same sources. |
 | Sefer HaHiggayon (ספר ההגיון), the Ramchal | [sefer-hahiggayon](sefer-hahiggayon) | `hebrew.json`: the Jerusalem 1948 text with its own nikud (public domain), its vowel and typing errors corrected, abbreviations written out, and sources added in round brackets. `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - translated with AI and checked phrase by phrase against the Hebrew. |
+| Pinot HaMerkavah (פנות המרכבה), the Ramchal | [pinos-hamerkavah](pinos-hamerkavah) | `hebrew.json`: the text from the Otzaria library, checked and corrected, with sources added in round brackets (the letters only here; our nikud began as Dicta's Nakdan's). `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - with 417 notes (as footnotes) and the book's charts, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-pinot-hamerkavah.json`: our insights on it, a short commentary in English, each on its passage (`schema_record` is its index record). |
 
 ## Licence
 
-Both are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): free to share and adapt,
+All are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): free to share and adapt,
 also commercially, with credit to "Sofer (soferbooks.com)" and under the same licence. The Hebrew base text
 (Livorno 1842) is in the public domain. The books are divided into the printed book's own simanim by their heading lines.
 
