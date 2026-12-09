@@ -1,0 +1,2058 @@
+{
+ "title": "Insights on the Guide for the Perplexed",
+ "heTitle": "עיונים על מורה נבוכים",
+ "categories": [
+  "Jewish Thought",
+  "Rishonim",
+  "Commentary"
+ ],
+ "language": "en",
+ "actualLanguage": "en",
+ "direction": "ltr",
+ "versionTitle": "Sofer's insights on the elucidation",
+ "versionSource": "Written with AI by Sofer (soferbooks.com), with the elucidation of Moreh Nevuchim",
+ "license": "CC-BY-SA",
+ "sofer_ai_translation": true,
+ "schema": {
+  "nodes": [
+   {
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ],
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "match_templates": [
+     {
+      "term_slugs": [
+       "introduction-of-ibn-tibon"
+      ]
+     }
+    ],
+    "titles": [
+     {
+      "lang": "he",
+      "text": "פתיחת אבן תיבון",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Introduction of Ibn Tibon",
+      "primary": true
+     }
+    ],
+    "title": "Introduction of Ibn Tibon",
+    "heTitle": "פתיחת אבן תיבון",
+    "heSectionNames": [
+     "פסקה"
+    ],
+    "key": "Introduction of Ibn Tibon"
+   },
+   {
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ],
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "match_templates": [
+     {
+      "term_slugs": [
+       "letter-to-r-joseph-son-of-judah"
+      ]
+     }
+    ],
+    "titles": [
+     {
+      "lang": "he",
+      "text": "איגרת אל ר' יוסף ש\"ץ ב\"ר יהודה",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Letter to R Joseph son of Judah",
+      "primary": true
+     }
+    ],
+    "title": "Letter to R Joseph son of Judah",
+    "heTitle": "איגרת אל ר' יוסף ש\"ץ ב\"ר יהודה",
+    "heSectionNames": [
+     "פסקה"
+    ],
+    "key": "Letter to R Joseph son of Judah"
+   },
+   {
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ],
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "match_templates": [
+     {
+      "term_slugs": [
+       "prefatory-remarks"
+      ]
+     }
+    ],
+    "titles": [
+     {
+      "lang": "he",
+      "text": "פתיחת הרמב\"ם",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Prefatory Remarks",
+      "primary": true
+     }
+    ],
+    "title": "Prefatory Remarks",
+    "heTitle": "פתיחת הרמב\"ם",
+    "heSectionNames": [
+     "פסקה"
+    ],
+    "key": "Prefatory Remarks"
+   },
+   {
+    "nodes": [
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 2,
+      "addressTypes": [
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Paragraph",
+       "Comment"
+      ],
+      "match_templates": [
+       {
+        "term_slugs": [
+         "introduction"
+        ]
+       }
+      ],
+      "titles": [
+       {
+        "lang": "he",
+        "text": "הקדמה",
+        "primary": true
+       },
+       {
+        "lang": "en",
+        "text": "Introduction",
+        "primary": true
+       }
+      ],
+      "title": "Introduction",
+      "heTitle": "הקדמה",
+      "heSectionNames": [
+       "פסקה"
+      ],
+      "key": "Introduction"
+     },
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 3,
+      "addressTypes": [
+       "Perek",
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Chapter",
+       "Paragraph",
+       "Comment"
+      ],
+      "default": true,
+      "title": "",
+      "heTitle": "",
+      "heSectionNames": [
+       "פרק",
+       "פסקה"
+      ],
+      "key": "default"
+     }
+    ],
+    "nodeType": "SchemaNode",
+    "match_templates": [
+     {
+      "term_slugs": [
+       "part-1"
+      ]
+     }
+    ],
+    "numeric_equivalent": 1,
+    "titles": [
+     {
+      "lang": "he",
+      "text": "חלק א'",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Part 1",
+      "primary": true
+     }
+    ],
+    "title": "Part 1",
+    "heTitle": "חלק א'",
+    "key": "Part 1"
+   },
+   {
+    "nodes": [
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 2,
+      "addressTypes": [
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Paragraph",
+       "Comment"
+      ],
+      "match_templates": [
+       {
+        "term_slugs": [
+         "introduction"
+        ]
+       }
+      ],
+      "titles": [
+       {
+        "text": "Introduction",
+        "lang": "en",
+        "primary": true
+       },
+       {
+        "text": "הקדמה",
+        "lang": "he",
+        "primary": true
+       }
+      ],
+      "title": "Introduction",
+      "heTitle": "הקדמה",
+      "heSectionNames": [
+       "פסקה"
+      ],
+      "key": "Part 2 Introduction"
+     },
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 3,
+      "addressTypes": [
+       "Perek",
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Chapter",
+       "Paragraph",
+       "Comment"
+      ],
+      "default": true,
+      "title": "",
+      "heTitle": "",
+      "heSectionNames": [
+       "פרק",
+       "פסקה"
+      ],
+      "key": "default"
+     }
+    ],
+    "nodeType": "SchemaNode",
+    "match_templates": [
+     {
+      "term_slugs": [
+       "part-2"
+      ]
+     }
+    ],
+    "numeric_equivalent": 2,
+    "titles": [
+     {
+      "lang": "he",
+      "text": "חלק ב'",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Part 2",
+      "primary": true
+     }
+    ],
+    "title": "Part 2",
+    "heTitle": "חלק ב'",
+    "key": "Part 2"
+   },
+   {
+    "nodes": [
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 2,
+      "addressTypes": [
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Paragraph",
+       "Comment"
+      ],
+      "match_templates": [
+       {
+        "term_slugs": [
+         "introduction"
+        ]
+       }
+      ],
+      "titles": [
+       {
+        "text": "Introduction",
+        "lang": "en",
+        "primary": true
+       },
+       {
+        "text": "הקדמה",
+        "lang": "he",
+        "primary": true
+       }
+      ],
+      "title": "Introduction",
+      "heTitle": "הקדמה",
+      "heSectionNames": [
+       "פסקה"
+      ],
+      "key": "Part 3 Introduction"
+     },
+     {
+      "nodeType": "JaggedArrayNode",
+      "depth": 3,
+      "addressTypes": [
+       "Perek",
+       "Integer",
+       "Integer"
+      ],
+      "sectionNames": [
+       "Chapter",
+       "Paragraph",
+       "Comment"
+      ],
+      "default": true,
+      "title": "",
+      "heTitle": "",
+      "heSectionNames": [
+       "פרק",
+       "פסקה"
+      ],
+      "key": "default"
+     }
+    ],
+    "nodeType": "SchemaNode",
+    "match_templates": [
+     {
+      "term_slugs": [
+       "part-3"
+      ]
+     }
+    ],
+    "numeric_equivalent": 3,
+    "titles": [
+     {
+      "lang": "he",
+      "text": "חלק ג'",
+      "primary": true
+     },
+     {
+      "lang": "en",
+      "text": "Part 3",
+      "primary": true
+     }
+    ],
+    "title": "Part 3",
+    "heTitle": "חלק ג'",
+    "key": "Part 3"
+   }
+  ],
+  "nodeType": "SchemaNode",
+  "match_templates": [
+   {
+    "term_slugs": [
+     "sefer",
+     "guide-for-the-perplexed1"
+    ]
+   },
+   {
+    "term_slugs": [
+     "guide-for-the-perplexed1"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "text": "Insights on the Guide for the Perplexed",
+    "lang": "en",
+    "primary": true
+   },
+   {
+    "text": "עיונים על מורה נבוכים",
+    "lang": "he",
+    "primary": true
+   }
+  ],
+  "title": "Guide for the Perplexed",
+  "heTitle": "מורה נבוכים",
+  "key": "Insights on the Guide for the Perplexed"
+ },
+ "text": {
+  "Introduction of Ibn Tibon": [],
+  "Letter to R Joseph son of Judah": [],
+  "Prefatory Remarks": [],
+  "Part 1": {
+   "Introduction": [],
+   "": []
+  },
+  "Part 2": {
+   "Introduction": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "": [
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "The Acharonim drew halachah from these words. If the true praise is what a person pictures in his mind, and saying it aloud is only to make others understand, then in a mitzvah of speech between a person and Hashem — Who knows the heart — the words add nothing to the thought. R' Aryeh Tzvi Frommer explains the view of Ravina this way, that \"thinking is like speaking\" (<i>Berachos</i> 20b). Thinking about putting on tefillin is not putting them on; why should thinking a mitzvah of speech count? Because the point of speech is to bring what is in the speaker's mind into the mind of the one who hears — so the <i>Kuzari</i> (2:72), and so the Rambam here: the picture in the mind is the true praise, and the words only make it known. Only where the words themselves are required, as when a text must be said in lashon hakodesh, can thought not take their place (<i>Siach HaSadeh</i>, siman 2). In practice Shema is said with the lips, and one who cannot say it, because of illness or duress, fulfils it in his heart (<i>Shulchan Aruch, Orach Chayim</i> 62:3–4). The same idea R' Zisha (Zusha) of Anipoli, as the <i>Noam Megadim</i> quotes him, found in a halachah of tefillah: \"one who answers Amen should not raise his voice above the one who blesses\" (<i>Berachos</i> 45a; <i>Shulchan Aruch, Orach Chayim</i> 124:12). The one who blesses is the heart, and the mouth must never say more than the heart holds. The <i>Yetev Lev</i>, who brings this (<i>Shemos</i>, <i>Beshalach</i>), adds the navi's warning against those who \"<i>with their lips honor Me, while their heart is far from Me</i>\" (<i>Yeshayahu</i> 29:13); and he explains by the same words why Purim has no Hallel, only the reading of the Megillah (<i>Megillah</i> 14a): the miracle of Purim was hidden inside nature, so its praise is hidden too — in the heart, while the Megillah is read (there, <i>Bo</i>)."
+     ],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "Since a force inside a person — desire, here — is also called a <i>malach</i>, the <i>Akeidas Yitzchak</i> (<i>Mishpatim</i>), building on the Moreh's teaching that the forces are called <i>malachim</i>, explains a Gemara in this light. \"Two ministering malachim go with a person on Friday night from the beis haknesses to his home, one good and one bad. When he comes home and finds the candle lit, the table set and his bed made, the good malach says, 'May it be so next Shabbos too,' and the bad malach answers Amen against its will; and if not, the bad malach says, 'May it be so next Shabbos too,' and the good malach answers Amen against its will\" (<i>Shabbos</i> 119b). There is no bad malach on high; these are the two forces always in a person — the good one, his mind, which comes from his form, and the bad one, his desire, which comes from his matter — which Chazal call the <i>yetzer tov</i> and the <i>yetzer hara</i>. A person who has set himself to serve his Creator and to honor Shabbos has already begun to train his <i>yetzer hara</i> toward the good. From then on, whatever he sets out to do of the same kind he has the strength to do, and more each day; and the <i>yetzer hara</i>, which has begun to fall before him, can no longer stand against him, but answers Amen against its will — and helps him. And if he does the opposite, it is the good <i>malach</i> that must answer Amen to the bad. The Prisha brings this on the Tur (<i>Orach Chayim</i> 262), where the halachah is set that a person should set his table, make the beds and put the house in order, so that he finds it ready when he comes home from shul (<i>Shulchan Aruch, Orach Chayim</i> 262:1)."
+     ],
+     [],
+     [],
+     [
+      "Chapters 3 to 6 together. The Rambam took up Aristotle's account of the heavens because it has the fewest doubts and agrees with much of the Torah (chapter 3); he set it out (chapter 4), and then showed that the Torah and Chazal say much of it themselves: the spheres are alive and know, and praise Hashem (chapter 5); the Separate Intelligences are the <i>malachim</i>, and through them — and through every force He placed in nature — Hashem governs the world (chapter 6). He parts from Aristotle on one point only, but it is the whole Torah: that all this always was, and follows from Hashem by necessity. Below he says why: the belief that the world always was, \"as Aristotle holds it — by necessity, with no nature ever changing and nothing ever leaving its course — uproots the religion from its root, makes every sign false, and cancels all that the Torah promises or warns\"; while once one believes the world was created, \"all the signs are possible, and the Torah is possible\" (chapter 25)."
+     ]
+    ],
+    [
+     []
+    ],
+    [
+     [
+      "This chapter has a place in the question of when <i>bein hashmashos</i> begins. Rabbeinu Tam holds that there are two sunsets: first the sun is hidden from our eyes; then, about three and a quarter <i>mil</i> later, it finishes passing through the thickness of the firmament, and only then does <i>bein hashmashos</i> begin (<i>Mishnah Berurah</i> 261:20). The <i>Lechem Mishneh</i> (on <i>Hilchos Shabbos</i> 5:4) explains that this rests on the view of the sages of Israel in <i>Pesachim</i>, that the sphere is fixed and the sun passes at night through the firmament; and he asks: did they not say that in this the sages of the nations won? The Geonim, Rav Sherira and Rav Hai, hold otherwise, as the responsa of the Maharam Alashkar (siman 96) quote them (the <i>Divrei Yirmiyahu</i> has \"Rav Hai Gaon and Rav Nissim Gaon\"): the sun would pass through the firmament only if the sphere were fixed and the mazalos turned. If the sphere turns, as the Rambam writes here that the Sages conceded, the sun does not pass through the firmament at night, and there is no second sunset. That is why the <i>Dor HaMelaktim</i> (on <i>Orach Chayim</i> 261) counts this chapter of the Moreh among the sources of the Geonim's view, that <i>bein hashmashos</i> begins right after sunset; and so the Rambam himself writes: \"from when the sun sets until three medium stars are seen is the time called bein hashmashos\" (<i>Hilchos Shabbos</i> 5:4). The <i>Divrei Yirmiyahu</i> (there) answers the question for Rabbeinu Tam. The words <i>the sages of the nations won</i> are not in our Gemara; they are found here, in the Moreh. Rabbeinu Tam read the Gemara as we have it, and in his own words, which the Rosh brings (<i>Shitah Mekubetzes</i>, <i>Kesubos</i> 13b), \"even though the sages of the nations of the world defeated the sages of Israel, that was a victory in arguments; but the truth is like the sages of Israel, and that is what we say in the prayer: and splits the windows of the firmament\"."
+     ]
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [
+      "The <i>Mechir Yayin</i>, the Rema's commentary on Megillas Esther, builds a lesson on the version with seven rungs that the Rambam brings here. R' Avira (some say R' Yehoshua ben Levi) expounded: \"The yetzer hara has seven names. Hakadosh Baruch Hu called it 'bad'; Moshe called it 'uncircumcised'; David called it 'impure'; Shlomo called it 'enemy'; Yeshayahu called it 'stumbling block'; Yechezkel called it 'stone'; Yoel called it 'the hidden one'\" (<i>Sukkah</i> 52a). The seven names, the Rema explains, are seven levels joined in a person's makeup — the seven rungs of that ladder, which stands on the earth while its head, a person's mind, reaches up to grasp the heavens: earth, water, air and fire, minerals, plants and animals. The yetzer hara has a hold on all seven, on everything a person shares with the world below; but it does not rule over the mind, the eighth level, which is the person himself. He finds the seven in the seven princes of Achashverosh who \"<i>sat first in the kingdom</i>\" (<i>Esther</i> 1:14): first, because the yetzer hara comes into a person before the yetzer tov. And their harm reaches only the matter: when a person dies, the form leaves the body, but the form itself is not lost (<i>Mechir Yayin</i> on <i>Esther</i> 1:17)."
+     ],
+     [],
+     [
+      "The <i>Akeidas Yitzchak</i> (Gate 90, on <i>Shema Yisrael</i>) quotes these closing words of the chapter in full, and draws from them a lesson for the work of a lifetime. The Torah is \"<i>not in the heavens</i>\" (<i>Devarim</i> 30:12), and Chazal said: \"if it were in the heavens, you would have to go up after it\" (<i>Eruvin</i> 55a). So, says the Akeidah, a person must find every means, and train himself in them, to make himself fit to receive the good from Hashem — even at great effort, and all the more so where the Torah has made it easy. One such means he finds in the parsha of Shema, said three times every day until it is fluent in the mouths of children, so that its few words call all the mitzvos to mind. But one who has given up on the good needs no means at all: he has only to \"<i>fold his hands</i>\" (<i>Koheles</i> 4:5) and \"<i>lie on a couch in Damascus</i>\" (<i>Amos</i> 3:12), as the Rambam says here."
+     ],
+     []
+    ],
+    [
+     [
+      "The Rema, in his <i>Mechir Yayin</i>, builds on these words an answer to a hard question. As the Rambam brings it (chapter 8), the sages of Israel and the sages of the nations disagreed on how the heavens turn, and the sages of the nations prevailed (<i>Pesachim</i> 94b; see Chapter Eight, notes 11–12). How, asks the Rema, could the Rambam think that Hashem's people and their prophets believed something that was shown to be false? He answers from our chapter: the astronomer's arrangement is not a proof that the heavens are so, but only a system whose results fit what is seen. One may set down a system that fits the sightings while the truth goes another way — as R' Yitzchak Yisraeli tells in his <i>Yesod Olam</i> of an astronomer who set out a new system, which all the later ones would have accepted had he been able to complete it. It was the same with our Sages: their words, which Yechezkel and the other prophets set down, are true. But once our people's wisdom was lost through our sins, they could no longer answer the unbeliever with a system on the old way that fits what is seen, and that is why the sages of the nations prevailed. Prophecy, which is above inquiry, still decides; had that wisdom been before us, they would have completed the system, and perhaps Aristotle and his fellows would have agreed (<i>Mechir Yayin</i> on <i>Esther</i> 2:5). The Rambam himself answers otherwise below (Part Three, chapter 14; see Chapter Eight, note 10); the Rema's way keeps the Sages' words true even so. R' Tzadok HaKohen of Lublin brings the Rema's words to the same end, on the astronomy of Chazal (<i>Meshiv HaTa'anah</i> 113)."
+     ],
+     [],
+     [
+      "In the introduction to his grandfather's <i>Nachalas Yaakov</i>, R' Avraham Teomim draws from this parable a lesson for every teacher of Torah. Chazal said: \"If the rav is like an angel of Hashem of Hosts, let them seek Torah from his mouth; and if not, let them not seek Torah from his mouth\" (<i>Moed Katan</i> 17a; <i>Chagigah</i> 15b, on <i>Malachi</i> 2:7). In what must he be like an angel? In what the Rambam says here: the angels have two perfections — their own, and so much of the divine overflow besides that perfection is left over from them for others, as the rich man who makes others rich. So too there are two ways among tzaddikim. Noach saved himself, but had no strength to save his generation; Avraham's whole work was to teach the people to know Hashem, so that he could not look after the level of his own soul; but Moshe had both — the highest perfection of his own soul, and yet he gave himself over for the good of his generation. This, he writes, is the Midrash on \"<i>Many daughters have done valiantly, but you have risen above them all</i>\" (<i>Mishlei</i> 31:29): <i>many daughters</i> are Noach and Avraham, and <i>you have risen above them all</i> is Moshe (<i>Devarim Rabbah</i> 11:3). It is the same with a rav: one who works only on himself cannot give to others, and one who looks only to the people around him comes down from his own level and in the end has less to give. Only one who has both — who, while he perfects his own soul, pours out his blessing on others — is like an angel of Hashem, and from him they should seek Torah."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "The Ramchal builds on these words of the Rambam a principle of his <i>Da'as Tevunos</i>: whatever comes into being or lasts in the world comes into being and lasts only by an overflow from Hashem, and as the overflow is, so is the thing born of it. \"This,\" he writes, \"the great Rav, the Rambam, explained well in his Moreh\", in many chapters of Part Two; and he brings this chapter's words on the world coming from Hashem's overflow, and the same pesukim of Hashem as the source of living waters and of life (see note 31). The stars too give forth forces, as Chazal said that every herb below has its <i>mazal</i> above (<i>Bereishis Rabbah</i> 10:6; see Chapter Ten, note 2); but they give only what they receive from Hashem, by the law He set in them, and He alone is the source of all the overflow. And the Ramchal adds a point that guards against a mistake (as the Rambam himself wrote in Part One; see note 21): the overflow is not Hashem's own essence pouring out of Him. Every way in which He acts with us is something He made new by His will, kinds of overflow that He chose to have go out in the order His wisdom decreed; so the cause and what it causes, the overflow and the creatures, are both new, both from His will. And each kind of overflow gives rise to its own kind of beings: the overflow of wisdom is one, the overflow of might another (<i>Da'as Tevunos</i> 100)."
+     ],
+     []
+    ],
+    [
+     [],
+     [
+      "That time itself was created is the root of a thought in the sefarim of the Yismach Moshe, rav of Ujhely, and his grandson the Yetev Lev, rav of Sighet. R' Moshe Teitelbaum, the Yismach Moshe, writes that the soul, even in the World to Come, never rests at one level of understanding: it rises from one to the next, and each new understanding is sweeter than the last, as Chazal say: \"Talmidei chachamim have no rest, not in this world and not in the World to Come, as it says, 'They go from strength to strength; each appears before God in Tziyon'\" (<i>Berachos</i> 64a, R' Chiya bar Ashi in the name of Rav, on <i>Tehillim</i> 84:8; <i>Moed Katan</i> 29a). Not so the Creator: His delight in knowing Himself, which is without end, is without any change and without any stretch of time, \"for time is among the things created, as the Rambam explained in the Moreh, Part Two, chapter 13, and He, may He be exalted, does not fall under time\": past, present and future are one before Him, and we, who live under past, present and future, cannot truly grasp it (<i>Heshiv Moshe</i>, Orach Chayim 1). His grandson R' Yekusiel Yehudah Teitelbaum, the Yetev Lev, draws from it a lesson of humility. Rabbeinu Bachya notes that the Torah says \"<i>for six days Hashem made heaven and earth</i>\" (<i>Shemos</i> 20:11), not \"in six days\": the days themselves were among the things He made — which shows that time was created (Rabbeinu Bachya on the pasuk); and the Yetev Lev joins this to the Rambam's words here. Chazal say that Hashem searched for a merit by which to redeem Yisrael from Egypt, and found only the merit of Moshe and Aharon (<i>Shemos Rabbah</i> 15:3); and the redemption came before its time, when the four hundred years had not yet passed. How could their merit bring it early? Whoever counts himself as something, the Yetev Lev explains, is a created thing, and stands under time. But Moshe and Aharon said \"<i>and what are we?</i>\" (<i>Shemos</i> 16:7): in their own eyes they were nothing at all, for nothing is real but the will of the Creator and the life He gives; and all their deeds and thoughts cleaved to Him. Whoever cleaves to the Creator, Who created time, stands above time. Everyone else was under time, and had no way to be redeemed before the end; in the merit of Moshe and Aharon, who stood above time, they were redeemed while it was still within its time (<i>Yetev Lev</i> on <i>Shemos</i> 12:2)."
+     ],
+     [],
+     [],
+     [],
+     [
+      "The Ramban makes this foundation the reason for many mitzvos. Since the days of Enosh, he writes, some deny the root and say that the world had no beginning; the wonders of Egypt bore witness to creation from nothing, to Hashem's knowledge and providence, and to His power; and so we were given many mitzvos as a remembrance of the going out of Egypt — tefillin among them — to be a witness in every generation: \"for one who buys a mezuzah for one zuz and fixes it on his doorway, intending its meaning, has already acknowledged that the world was made new, and the Creator's knowledge and providence\" (Ramban on <i>Shemos</i> 13:16)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Rema, in his <i>Toras HaOlah</i> on the reasons of the korbanos, counts the philosophers' arguments against the creation of the world as the Rambam sets them out in this chapter: seven ways, and two more that are weak. Against them, he writes, the Torah set seven days with a <i>mussaf</i>: Shabbos, Rosh Chodesh, the three Regalim, Rosh Hashanah and Yom Kippur. Each of these days is a time to grasp one more truth about the world's creation, an answer to one more of the seven claims; and the added korban stands for that added grasp. The two weak claims, he suggests, are matched by the seventh day of Pesach and Shemini Atzeres, which are not festivals entirely on their own, just as those claims cannot stand on their own (<i>Toras HaOlah</i> 2:8; 3:41). He finds the same seven in Moshe Rabbeinu's refusal at the bush: Chazal say that Hashem persuaded him for seven days (Rashi on <i>Shemos</i> 4:10). Moshe was troubled, says the Rema, by these seven questions, for without the creation of the world there could be no going out of Egypt, no miracle that breaks nature; each day he raised one and received its answer. The same holds for the seven things created before the world (<i>Nedarim</i> 39b): without them the world could not be created. And the <i>se'irim</i> of the Regalim and of Rosh Chodesh atone for the defiling of the Mikdash and its holy things (Mishnah <i>Shevuos</i> 1:4); these claims, he says, are that defiling, for the whole Mikdash came to teach the world's creation. On Shabbos no <i>se'ir</i> is needed, for its rest itself declares that Hashem made the world."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "The Satmar Rav (<i>Divrei Yoel</i>, on the festivals) builds on these words of the Rambam an answer to an old question. The Torah says, \"<i>to lean after the many</i>\" (<i>Shemos</i> 23:2), and a gentile once asked R' Yehoshua ben Korchah: \"It is written in your Torah, '<i>to lean after the many</i>'; we are more than you — why do you not go along with us in idol worship?\" R' Yehoshua answered that they are no majority, for each serves a different god (<i>Vayikra Rabbah</i> 4:6). But what of the days of Gideon, when only three hundred men of all Israel had not bowed to idols (<i>Shoftim</i> 7:6)? There the faithful were a tiny few in one people; why did they not give way to the many? The true answer, he writes, rests on what the Rambam says here: what is proven by a decisive demonstration does not grow truer when all the wise agree with it, nor weaker when all the people of the earth disagree. A person to whom a thing is clear need not be moved at all by the view of the whole world, whether all hold as he does or all hold the opposite. And since the Torah does tell us to follow the majority, he explains that the Rambam's \"decisive demonstration\" includes what has been handed down from generation to generation: in such a matter a majority neither adds nor takes away. That is why the three hundred, who held to what was received from their fathers, did not give way even to nearly all of Israel; and so no claim of the nations that they are the many can move Israel from the way of the truth."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [
+      "The Yismach Moshe (R' Moshe Teitelbaum) builds on this parable an explanation of a midrash. On the pasuk \"<i>A woman who conceives and bears a male</i>\" (<i>Vayikra</i> 12:2), the Midrash says: \"R' Ivo said: The Holy One, blessed be He, does wonders for this infant. A man placed in hot water for one day — his soul cannot bear it; but this infant lies in his mother's belly nine months, and the Holy One, blessed be He, guards him.\" And it adds that Iyov would see people, and a woman bearing a male, and a ship sailing on the sea with only a finger's depth of water beneath it, and wonder, and say: \"<i>I will carry my knowledge from afar</i>\" (<i>Iyov</i> 36:3; <i>Tanchuma</i>, <i>Tazria</i> 3). What was it that Iyov wondered at? The Yismach Moshe explains it by the Rambam's wonderful parable of the infant born on an island, which he praises warmly. Iyov looked at grown people as they are, complete and settled, who, as the midrash says, could not bear even one day in hot water. Then he looked at a woman bearing a child, and thought of the child who had lived nine months shut up inside her. When the grown man is compared with the child in the womb, the child's life is a wonder without equal. This is just what the orphan in the Rambam's parable did: he compared the grown man with the child in the womb, and concluded that the child's life there is impossible. Iyov made the same comparison; but he knew that the child does live so, and so the comparison led him not to deny it but to wonder at what Hashem does. That is \"<i>I will carry my knowledge from afar</i>\", as the Ramban explains the pasuk in <i>Sha'ar HaGemul</i>: from the reason that a man grasps, he proves what is far off and hidden. The Yismach Moshe also draws from this that nature does not run by itself even after it was created; Hashem watches over it and keeps it as He set it (<i>Yismach Moshe</i>, <i>Tazria</i>)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Maharal builds on these words an explanation of a saying of Chazal. \"R' Yochanan said in the name of R' Yosi: From where do we know that the Holy One, blessed be He, prays? ... What does He pray? R' Zutra bar Tuvya said in the name of Rav: 'May it be My will that My mercy conquer My anger, and that My mercy prevail over My attributes, and that I deal with My children with the attribute of mercy, and go in with them beyond the line of the law'\" (<i>Berachos</i> 7a, on <i>Yeshayahu</i> 56:7). Why \"may it be My will,\" and not simply that His mercy should conquer? One of the Maharal's answers rests on this chapter. As the Rambam writes, one who acts by will, and not for some purpose outside it, does nothing new in himself when he does now what he did not do before, for that is the very truth of will: to will and not to will. Were His mercy to come without will, His turning from anger to mercy would be a change in Him, from not willing to willing; when it comes through \"may it be My will\" nothing in Him changes, for all follows the will. From the same saying the Maharal draws a wider lesson: Chazal came to push away the view of the philosophers that everything comes from Hashem because it must, without intent or will. If everything came because it had to, there could be nothing in the world but strict law; only One Who wills, and asks for the good, goes beyond the line of the law and does kindness (<i>Be'er HaGolah</i>, <i>Be'er</i> 4)."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Rema builds on this chapter a reason for the lots that were drawn in the Beis HaMikdash. Every service there, he writes, was given out by lot (<i>Yoma</i> 22a; <i>Hilchos Temidin U'Musafin</i> 4:5), and all the matters of the Mikdash and its services point to the creation of the world. By the view that the world had no beginning, nothing could fall by lot, for everything must be as it is; only by the view of creation can there be a lot, for a lot brings one possibility out of many into being, when it could just as well have fallen otherwise. All the kohanim stood ready for the service, and the lot decided which of them would do it; \"and this is like the creation, in which the will of the Holy One, blessed be He, decided, and He created all creatures as He willed, with no cause compelling it, just as nothing compels a lot.\" The Rema brings the Rambam's proof in our chapter from the many things in the spheres and the stars that have no reason, and the Efodi's question on it (note 64); and he answers it in his own way. Hashem made some things with no reason that we can see, \"<i>for God has made it so, that men should fear Him</i>\" (<i>Koheles</i> 3:14): from them we learn that the world was created by will, and there is no greater purpose than that, for \"<i>this is the whole of man</i>\" (<i>Koheles</i> 12:13). It is like the chukim of the Torah, mitzvos like the red heifer that were given without a reason, so that from them we learn that they came from Heaven. And he brings the Gemara: \"a shesu'ah is a creature of its own, with two backs and two spines. Was Moshe Rabbeinu a hunter or an archer? From here is an answer to one who says that the Torah is not from Heaven\" (<i>Chullin</i> 60b). Hidden things point to the One Who gave the Torah, and the same holds for these creatures: they were all \"<i>given from one Shepherd</i>\" (<i>Koheles</i> 12:11; <i>Toras HaOlah</i> 3:16)."
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "The <i>Akeidas Yitzchak</i> (Gate 1) builds on these chapters (citing Moreh 2:20-23), and finds the whole argument in one pasuk of <i>Barchi Nafshi</i>. Every man of faith should know, he writes, that Aristotle proved no more than this: that things did not fall by chance, as Epicurus thought. In his view they all follow from their causes, up to one First Cause, because they must, as the thing understood follows from the intellect; and they always were, as He always was. The Rambam, he goes on, showed that only a world created after it was not, by the will of One Who willed it, answers all the questions. And all this philosophy, with all that the Rambam added to it, David HaMelech said in a few words: \"<i>How many are Your works, Hashem! You made them all with wisdom; the earth is full of Your possessions</i>\" (<i>Tehillim</i> 104:24). After the whole psalm has told of the heavens, the springs, the grass and the beasts, each with its use and its purpose, it asks: who could think that all these fell by chance, or were not made by Hashem with purpose and will? \"<i>How many are Your works</i>\": what comes by chance comes seldom, and here are works beyond counting, all alike in their order. \"<i>You made them all with wisdom</i>\": their right workings and fit order show the wisdom of One Who meant them; and \"<i>You made</i>\" shows will: one who does not act by will, the Akeidah notes, citing one of the philosophers, is not called a maker at all. \"<i>The earth is full of Your possessions</i>\": each of them is turned to its own purpose, so that the kinds go on and fill the earth. He brings, too, the words of R' Shlomo ibn Gabirol in <i>Kesser Malchus</i>: \"You are wise, and from Your wisdom You sent forth a ready will, as a worker and a craftsman.\" And when the making is by will, looking to a purpose, every question of \"why this way and not another\" falls away, for the answer to all of them is that so He willed, as the Moreh writes in Part Three, chapter 13 (<i>Akeidas Yitzchak</i>, Gate 1)."
+     ],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [
+      "The Maharal, answering the philosopher for whom the world follows from Hashem because it has to, and so has no beginning, which means no wonder could ever be, sets out what is beyond nature (see also Chapter Eighteen, insight 1). The world of nature works in time, he writes, and needs its matter made ready step by step; but what acts from beyond nature acts without time. That is why the water turned to blood in one moment, by His will alone, as it says, \"<i>By the word of Hashem the heavens were made</i>\" (<i>Tehillim</i> 33:6). Nor is a miracle any breaking of the order. Just as Hashem set nature in an order, so He set an order for what is beyond nature; the manna was no less fitting in its time than nature is in its own. Whoever does not understand what is beyond nature calls it something new that breaks the world's order; but it is not so. We say, he writes, that everything is by Hashem's will; and on the root of the philosopher's words, that the world must follow from Hashem, and since it must, it has no beginning, the Maharal leaves the answer for its own place (<i>Gevuros Hashem</i>, second introduction)."
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "The Maharal finds this first rule behind the idol worship of the kings of Yehudah. The Gemara tells that Menashe appeared to Rav Ashi in a dream and asked him where one begins to cut the bread for <i>HaMotzi</i>. Rav Ashi did not know, and Menashe taught him; then Rav Ashi asked him: if you were so wise, why did you worship idols? (<i>Sanhedrin</i> 102b). Why, the Maharal asks, should knowing where to cut the bread show great wisdom? He answers that Rav Ashi thought they had been led into idol worship by this very rule. Some thinkers agreed that from one thing only one thing can come, as fire only heats and water only cools; and since the world is full of different things, they concluded that its sources must be many. Later thinkers tried to answer the question with the chain of Intelligences, each understanding itself and its cause, but they themselves overturned it, he writes, and remained perplexed how the many could come from the One. We who believe in the Torah of Moshe, the Maharal writes, say that Hashem created everything. From the One came one thing, the beginning of creation, and then more was given upon that beginning; the many comes from the side of the one who receives. For whatever is created is an effect, and an effect is lacking and needs something to complete it, as Adam needed Chavah; and Chazal said that had Adam been created with no helper, people would have said that he was a god (<i>Pirkei DeRabbi Eliezer</i> 12). That is what Menashe's answer showed: HaMotzi is said on the part of the loaf that baked hard first, for that part is the bread's beginning, and the rest of the loaf was added onto it. One who knows that the bracha belongs on the beginning knows how the many came from the One: through a beginning, with everything else added onto it. And one who knew that much had no reason to think the world's sources are many. The Maharal answers the question from the side of the one who receives; the Rambam, in this chapter, from the side of the Giver: One Who acts by will can make many different things (<i>Netzach Yisrael</i>, chapter 3)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Maharal builds on the Rambam's rule here a teaching about the wisdom of the nations. Chazal said: \"If a person tells you there is wisdom among the nations, believe it ... there is Torah among the nations, do not believe it\" (<i>Eichah Rabbah</i> 2:13), from the pesukim \"<i>I will destroy the wise men from Edom</i>\" (<i>Ovadiah</i> 1:8) and \"<i>Her king and her princes are among the nations; there is no Torah</i>\" (<i>Eichah</i> 2:9). The sages of the nations, the Maharal explains, are not fit for the divine intellect, separate from all that is physical, which is the Torah. And these, he writes, are the words of the Rambam at the end of this chapter: what the sages of the nations said about what is below the sphere of the moon one should listen to, for they were wise in the world of nature; but what is above the sphere of the moon is beyond nature, divine wisdom, and there one should not listen to them. Their wisdom is still real wisdom, from Hashem. That is why Chazal set a blessing on seeing the sages of the nations, \"Blessed is He Who gave of His wisdom to flesh and blood,\" and on seeing the sages of Yisrael, \"Blessed is He Who apportioned of His wisdom to those who fear Him\" (<i>Berachos</i> 58a, as the Maharal brings it). To Yisrael He gave of His own divine wisdom; to the nations, wisdom for flesh and blood. Wisdom that helps one understand the world as it is may therefore be learned, the Maharal concludes, for \"this wisdom is like a ladder by which to rise to the wisdom of the Torah\"; though, as he goes on to explain, only at a time free from learning Torah (<i>Nesivos Olam</i>, <i>Nesiv HaTorah</i> 14)."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "A defender of the Moreh wrote a letter in the year 5050 (1290), when some sages of France had again risen against the book. It is printed in <i>Minchas Kenaos</i>. He brings these words of the Rambam, and explains through them why the Moreh was written at all. The Rambam saw, he writes, that the philosophers held views against our faith, and supported them with proofs they had made up, which they called demonstrations. He feared that a reader would see these proofs and be drawn after them and give in, or, if he did not give in, be left perplexed; so he wrote his book to save him from his perplexity and show him the way, as he says in this chapter. And this, the letter goes on, is the way of the Torah itself, which warns about the false prophet not to listen to him even if he gives a sign (<i>Devarim</i> 13:2-4). In many places in his book the Rambam warned that one who has accepted Hashem's Torah should not be enticed by anything the philosophers say against the faith, even when they bring proofs that seem strong to them, but should always suspect his own mind; and he himself brought clear proofs against their words, and tore down the building they thought would stand forever (<i>Minchas Kenaos</i>, \"A Defense of the Guide\"). The Torah gives the reason for its warning in the same place: \"<i>for Hashem your God is testing you, to know whether you love Hashem your God with all your heart and with all your soul</i>\" (<i>Devarim</i> 13:4). A doubt that seems strong is not a reason to give up the truth; it is the test."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "R' David HaKochavi of Provence, in his <i>Sefer HaBatim</i>, builds on these words a rule for what a person may study and speak of. Following Chazal and the Rambam, he divides what can be known into three, by the order of the worlds. The matters of this lower world are known fully, by true proofs. The spheres and their arrangement are not known with true knowledge as the lower things are; much is known of them, yet much cannot be grasped, as the Rambam explained here with the pasuk \"<i>The heavens are heavens to Hashem</i>\". Above them, the Intelligences are not known even as the spheres are, and the true essence of Hashem is known to no living being. Of what is above the things of matter, then, we have no permission to speak, since words cannot describe it; one may only hold the truth of it in the heart, knowing that it exists. This, he writes, is what Chazal meant when they said that there is one firmament over the heads of the <i>chayos</i>, up to which one may speak and beyond which one must be silent (<i>Chagigah</i> 13a); and everything up to that firmament is of matter (<i>Sefer HaBatim</i>, <i>Sefer HaMitzvah</i>, gate 6; brought in <i>Kovetz Shitos Kamai</i> on <i>Makkos</i> 24a)."
+     ],
+     []
+    ],
+    [
+     [],
+     [
+      "The Ramban asks on Rashi's first comment on the Torah: why should the Torah not open with creation? \"It is the root of the faith; and one who does not believe in it, and thinks that the world had no beginning, denies the root and has no Torah at all\" (Ramban on <i>Bereishis</i> 1:1). The Maharal sets out the question in the very terms of our chapter: one who believes, as Aristotle does, that the world had no beginning must hold that every miracle in the Torah is impossible, while with creation from nothing every miracle is possible. Yet he answers that it is the other way round. Creation is no proof of the miracles; the miracles are the proof of creation, for the miracles we saw with our own eyes, and creation we did not see. That is why the Ten Commandments open \"<i>I am Hashem your God, Who took you out of the land of Egypt</i>\" (<i>Shemos</i> 20:2), and not \"Who created heaven and earth\"; and that is why so many mitzvos are hung on the going out of Egypt: no one can deny a miracle he has seen (<i>Gur Aryeh</i>, <i>Bereishis</i> 1:1). It is the Rambam's own last words in this passage: the sign bears witness to the truth of our claims."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Maharal builds on this idea, that the miracles were set in place at Creation and only came out into the open at their time, to explain why the Shabbos before Pesach is called <i>Shabbos HaGadol</i>. The Exodus, he writes, was the completion of the world, when Yisrael became a nation to Hashem. When the world was created in the seven days of Creation, this was there only in potential, and it came out into actuality at the Exodus: \"for there was no new creation in the world, but as they said of all the miracles that came about in the world, <i>Hakadosh Baruch Hu made a condition with the work of Creation, with the sea, that it would split</i>, and so of all the miracles; that is to say, all the miracles were there in potential, and came out into actuality at their time.\" That is why the Shabbos before Pesach is \"the great Shabbos.\" Shabbos of Creation completed nature alone; on this Shabbos the completion of Creation through Yisrael, put in place by that first Shabbos, came out into actuality, and this completion is greater by far (<i>Tiferes Yisrael</i> 44)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "The <i>Sefer HaChinuch</i> builds the roots of the two mitzvos of Shabbos on this chapter, following its thought closely. Of the mitzvah not to do work on Shabbos he writes that we are to be free of our affairs in honor of the day, \"to fix in our souls the belief that the world was created, which is the rope that draws all the foundations of the faith\": once a week we remember that the world was created in six days, and that on the seventh nothing was created. \"For when all people rest on one day of the week, and everyone who asks, 'What is the reason for this rest?' is answered, <i>For in six days Hashem made</i>, each one is strengthened by it in the true faith.\" Besides remembering creation, he goes on, the day recalls the miracle of Egypt, where we were slaves and could not rest when we wished; and that is why <i>Devarim</i> gives this second root (<i>Sefer HaChinuch</i>, mitzvah 32). Of the mitzvah to make Kiddush he writes that through this deed we rouse ourselves to remember the greatness of the day, and fix in our hearts the belief that the world was created; and it is said over wine because wine rouses a person, \"for a person is affected according to how he is roused and what he does\" (<i>Sefer HaChinuch</i>, mitzvah 31). This is the Rambam's own principle, that beliefs last only through deeds, which the Chinuch puts elsewhere in a few words, \"the hearts are drawn after the deeds\" (<i>Sefer HaChinuch</i>, mitzvah 16)."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "The author of the responsa <i>Bikurei Shlomo</i> (Piotrkow, 1894), in his introduction, explains why he finally printed the book after keeping it hidden for years, and builds his answer on these words of the Moreh: a wise man may receive so much that it \"drives him, so that he cannot help it, to write and to teach.\" He sets beside them <i>Sefer Chassidim</i> (530): \"Hakadosh Baruch Hu decrees who will become wise ... Some are decreed to make one book, or two, or three. Whoever Hakadosh Baruch Hu has revealed something to, and he does not write it down though he is able to write, robs the One Who revealed it to him; for He revealed it to him only so that he would write it.\" He adds the Gemara's teaching on \"<i>the Torah of chesed on her tongue</i>\" (<i>Mishlei</i> 31:26): \"Torah that is learned in order to teach it, that is the Torah of chesed\" (<i>Sukkah</i> 49b); and the Gemara's comparison of a talmid chacham to a flask of perfume, whose scent spreads only when it is open (<i>Avodah Zarah</i> 35b), which he reads with the Maharsha: the scholar who pours out his Torah to others is the one who grows in wisdom. What the Rambam describes as the nature of the overflow, these sefarim make into a duty: one who has been given more than he needs for himself is meant to give it on."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "Chazal set conditions for prophecy: \"The Shechinah rests only on one who is wise, strong, rich and tall\" (<i>Shabbos</i> 92a); and R' Yochanan says, \"Hakadosh Baruch Hu rests His Shechinah only on one who is strong, rich, wise and humble,\" and learns them all from Moshe (<i>Nedarim</i> 38a). In <i>Shemoneh Perakim</i> (chapter 7) the Rambam reads them as traits of character: \"strong\" is one who conquers his inclination, \"rich\" one who is happy with his portion. The Abarbanel (on <i>Shemos</i> 3:1) points out that the Gemara itself proves Moshe's strength from his spreading the tent over the Mishkan, a strength of body, and suggests another reading built on this chapter. \"Strong\" is the power of courage, which let Moshe stand before Pharaoh with only his staff; \"wise\" is the power of intuition, by which a prophet foretells what will come. These two, he writes, are the conditions that prophecy must have according to the Rambam. \"Rich,\" though, is not truly a condition, for nothing prevents Hashem from giving His spirit without it. Chazal meant only that when a prophet is also wealthy, strong and wise, his words are honored and heard, as the pasuk says, \"<i>the wisdom of the poor man is despised, and his words are not heard</i>\" (<i>Koheles</i> 9:16)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "The Gemara asks on this pasuk: \"Is fear of Heaven a small thing?\" and answers, \"Yes; for Moshe it is a small thing.\" R' Chanina gives a parable: a man asked for a great vessel, who has one, thinks of it as a small vessel; asked for a small vessel, if he has none, he thinks of it as a great one (<i>Berachos</i> 33b). The Shem Tov joins these words of the Gemara to our chapter. The ways of perfection, he explains, are easy for those whose hearts are upright, as the pasuk says, \"<i>All the paths of Hashem are kindness and truth to those who keep His covenant and His testimonies</i>\" (<i>Tehillim</i> 25:10); while for the wicked they are a heavy load, because they go against their nature: \"<i>the righteous walk in them, and the sinners stumble in them</i>\" (<i>Hoshea</i> 14:10); \"<i>It is a joy for the righteous to do justice, and ruin for the workers of evil</i>\" (<i>Mishlei</i> 21:15). The Torah did not change to suit the one who finds it hard; the one who finds it hard is the one who must change. What weighs on a man is not the mitzvah but how far he is from the man the mitzvah was given to make him."
+     ]
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "R' Yosef Albo builds on this chapter a rule for everyone who belongs to a religion: he should look into his religion's principles. He writes that \"for this reason the Rambam wrote, in the fortieth chapter of the second part of the Moreh, that everyone who holds a religion ought to look into his religion,\" and that the inquiry is from two sides: the law itself, whether its commands aim only at removing injustice and ordering the state, or also at true beliefs about Hashem and the angels; and the one who laid it down, by testing his traits and actions, \"and the greatest of the signs is leaving aside bodily pleasures and scorning them\" (<i>Sefer HaIkkarim</i> 1:24). Albo adds whom the Rambam had in mind. The first test, he says, hints at the religion that ascribes to God a body and a trinity; the second, at the man who claimed prophecy for the Ishmaelites, who, by the stories of his own followers, was much given over to bodily pleasures. The Narboni too takes the second test to point at a man who claimed prophecy but took his law from others, and who gave himself to the pleasure of relations. Yet Albo holds that these tests alone are not enough, for a reason like the one the Shem Tov raises (note 28): a wise man of good conduct may lay down true principles. He therefore tests in the same two ways but differently. First the religion's principles are compared with the principles of the divine law, and the roots that grow out of them; a law that agrees with them, removes injustice, and sets people on true beliefs far from the imaginings of the ignorant, shows itself to be divine. Then the other way: whether the messenger's mission was truly proved, as Albo explains in chapter 18 of that discourse; if not, the law only imitates a divine one, even if it agrees with all the principles (<i>Sefer HaIkkarim</i> 1:24)."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "May Hashem command a prophet to transgress a mitzvah of the Torah? The Rambam himself rules that when a proven prophet tells us to transgress a mitzvah of the Torah for the needs of the hour, we must listen to him, as with Eliyahu on Mount Carmel, who brought an offering outside the Beis HaMikdash, except in the matter of idolatry (<i>Hilchos Yesodei HaTorah</i> 9:3). Why, then, does he say here that Yechezkel cannot have been commanded to shave as a kohen, or Hoshea to marry a harlot? R' Meir Dan Plotzki (<i>Keli Chemdah</i>, <i>Vayigash</i>) takes up the question from Hoshea. The Gemara in <i>Pesachim</i> (87a) reads Hoshea's account as it is written: Hashem commanded him to marry a woman who, after the marriage, certainly strayed, so that he was in doubt about his own children. It seems to follow, he writes, pointing also to the Chasam Sofer (<i>Orach Chaim</i> 208), that Hashem may permit even a forbidden relationship to a prophet for the needs of the hour; and he brings the answer of Tosafos (<i>Sotah</i> 35b) to how Yehoshua could marry Rachav the Canaanite: it was by Hashem's word. The <i>Keli Chemdah</i> answers that this is exactly what forced the Rambam to say that Hoshea's marriage was only in a prophetic vision. A wife who strayed is forbidden to her husband, and the Torah calls her <i>defiled</i> (<i>Bamidbar</i> 5:13), as it speaks of the forbidden relationships; the Rambam held that Hashem would not permit such a thing even for the hour, and therefore the account must have been a vision. He adds that even if one reads Hoshea's account plainly, it does not prove that Hashem permits every forbidden relationship, for a marriage to a woman who strayed takes effect, while one to a woman forbidden by <i>kares</i> does not."
+     ],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "Later sefarim build on this idea, that the word \"saying\" is used for what comes about through causes that Hashem willed. The Rema (<i>Toras HaOlah</i> 3:45) writes that the world was created from nothing all at once, in the blink of an eye, \"as it says, '<i>By the word of Hashem the heavens were made</i>' (<i>Tehillim</i> 33:6); and even 'the word' is only borrowed, and it means that by the will of Hashem the heavens were made, and that is what is called the word of Hashem, as the Moreh explained at the end of Part Two, chapter 48.\" From this he learns that creation was not a motion: \"<i>He said, and it was</i>\" (<i>Tehillim</i> 33:9), and only from then on did motion and time begin. The Abarbanel, on \"<i>an evil spirit from Hashem frightened him</i>\" (<i>Shmuel I</i> 16:14), says it may be that the pasuk attributes Shaul's evil spirit to Hashem because He is the first cause of all things, \"as the Rav HaMoreh wrote in chapter 48 of Part Two\"; the other possibility he gives is that it was part of Shaul's punishment (<i>Abarbanel</i> to <i>Shmuel I</i> 16:14). The Maharal uses a word of the same kind for an animal, as the Rambam does for Yonah's fish. Chazal say that the dove brought Noach an olive leaf and \"said\": let my food be bitter as an olive from the hand of Hashem, rather than sweet from the hand of flesh and blood (<i>Sanhedrin</i> 108b; <i>Eruvin</i> 18b). The Maharal explains: \"The conduct of its nature is called 'saying'\"; the dove's own nature chose the bitter leaf, and that is what Chazal call its saying (<i>Gur Aryeh</i>, <i>Bereishis</i> 8:11); R' Yehoshua Hartman, in his notes on the <i>Tiferes Yisrael</i>, traces this to our chapter."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  },
+  "Part 3": {
+   "Introduction": [
+    [],
+    [
+     "The Yismach Moshe, writing on a deep matter of Hashem's unity, draws on these words. \"There is much to say of this, from mouth to ear, to an ear that hears and a heart that understands on its own; but it may not be written, for it would be as if expounded to thousands and tens of thousands, as is explained in the Rambam's introduction to Part Three of the Moreh and in the commentators there.\" He goes further: everything the kabbalists wrote of these matters in the holy books \"is only chapter headings for one who is wise and understands on his own, and for no one else,\" and to anyone else it is like a sealed book. He brings R' Chaim Vital's words, \"I reveal to you, my brother, a handbreadth, and cover two thousand amos,\" and adds that a handbreadth against two thousand amos is as nothing (<i>Yismach Moshe</i>, <i>Ha'azinu</i>). The Rambam's rule for the Chariot, that it is passed on only in hints and never spelled out in a book, became for him the rule for every later writing on the hidden Torah."
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "": [
+    [
+     [
+      "The Malbim builds on these words to explain the offerings of the <i>Nesi'im</i> (<i>Bamidbar</i> 7). Each tribe, he writes, has its own nature and its own strengths in the powers of its living soul, as the pesukim name them after animals: Yehudah a lion, Yissachar a strong donkey, Binyamin a wolf, Dan a snake. On this he quotes our chapter, \"as the Rambam wrote in the <i>Moreh</i> (Part Three, chapter 1),\" that there are people whose faces look like a lion's or an ox's. The offerings of the <i>Nesi'im</i> stood for each tribe bringing the powers of its living soul onto the altar of the love of Hashem. That is why each <i>Nasi</i> offered on a day of his own, and why the Torah wrote each offering separately, though all were the same in number and kind: by its meaning each was different, according to the nature of that tribe (Malbim, <i>Bamidbar</i> 8:4). He returns to it on <i>Shir HaShirim</i>: all the powers spread among every kind of living creature are gathered in the soul of a man. When might prevails in him he is called a lion, as the Rambam explains in <i>Ma'aseh Merkavah</i>; when boldness prevails, a leopard, as Chazal said, \"Be bold as a leopard and mighty as a lion to do the will of your Father in Heaven.\" And this, he writes, is the meaning of the fire from above that crouched on the altar like a lion and consumed the offerings: the bodily powers of life brought low by the burning fire of avodah (Malbim, <i>Shir HaShirim</i> 4:8).",
+      "The <i>Sava Eliyahu</i> builds a pasuk of <i>Tehillim</i> on these words: \"<i>Man does not abide in his honor; he is likened to the beasts, they are made like him</i>\" (<i>Tehillim</i> 49:13). The last words seem extra. He explains them by our chapter: in a man the face of a man is the main one, and his face only leans toward the forms of the animals. But when he does not abide in his honor, the animals become the main thing, and it is they that are made like him (<i>Sava Eliyahu</i>, Part Three, chapter 33)."
+     ]
+    ],
+    [
+     [
+      "The Rema builds a reason for a mitzvah on this hint. The <i>eglah arufah</i>, the calf whose neck is broken for a man found slain when no one knows who killed him (<i>Devarim</i> 21:1-9), comes, he explains, to quiet the slain man's kin. Vengeance would have set his spirit at rest; now that the killer is not known, the Torah shows them that everything in the world comes to an end, and the killer too will die. A young cow \"that has not been worked, and has not pulled in a yoke\" stands for the whole world, on which no one has worked and no one has laid a yoke. And it is a calf, <i>eglah</i>, and not an ox, because the world is round, <i>agol</i>, \"and this is what <i>eglah</i> points to, as the Rav HaMoreh wrote\" on the words \"<i>like the sole of a calf's foot</i>.\" He uses the same hint for the calf Aharon brought as a <i>chatas</i> on the eighth day of the <i>miluim</i>: the calf stands for the round sphere, the bodily side of the upper beings, as against the ram, their form (<i>Toras HaOlah</i>, Part Three, chapters 32 and 76)."
+     ],
+     [],
+     [
+      "The Abarbanel draws a lesson in <i>yir'as Shamayim</i> from the <i>ofanim</i>. Yechezkel says of them, \"<i>they were high and they were dreadful</i>,\" <i>ve-yir'ah lahem</i> (<i>Yechezkel</i> 1:18), and the <i>ofanim</i>, he writes, are the elements, as the Rambam explains in this chapter. \"Would that I knew whom they fear, and what fear their fear was.\" The answer: they keep to their motions as the order of the <i>chayos</i> sets them, never turning from what they are commanded, to the right or to the left, as the pasuk says, \"<i>for the spirit of the chayah was in the ofanim</i>.\" This, he says, is the full meaning of <i>yir'ah</i>: guarding oneself from sin. Wisdom a man acquires by learning, but the awe that comes from it cannot be learned; fear that is guarding from sin, though, is a matter of learning and constant training. This is the fear in the pasuk he is explaining, \"<i>What does Hashem your God ask of you, but to fear Hashem your God</i>\" (<i>Devarim</i> 10:12). Of it Yeshayahu said, \"<i>those who tremble at His word</i>,\" \"for this trembling is nothing but guarding from sin,\" and David said, \"<i>Serve Hashem with fear, and rejoice with trembling</i>\" (<i>Tehillim</i> 2:11): the joy comes from the service, which is the work of love, and the trembling is the fear of sin (<i>Abarbanel</i> on <i>Devarim</i> 10:12)."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     []
+    ],
+    [
+     [
+      "The <i>Akeidas Yitzchak</i> builds on this the meaning of the ten curtains of the <i>Mishkan</i> (<i>Shemos</i> 26:1). The vessels of the <i>Mishkan</i>, he explains, are a picture of the world of the spheres, and the curtains are the heavens, as the pasuk says, \"<i>Who stretches out the heavens like a thin curtain, and spreads them out like a tent to dwell in</i>\" (<i>Yeshayahu</i> 40:22). There are nine upper spheres; but the element shared by everything below the sphere of the moon, of which the Rambam said, in this chapter, \"<i>and under His feet like the work of the sapphire brick, and like the very heavens</i>,\" is counted there as a heaven of its own, and so there were ten curtains. The words \"<i>joined one to another</i>\" (<i>Shemos</i> 26:3) hint at what is known of the heavenly bodies, that there is no empty space between them, and these same words are said of the <i>chayos</i> that Yechezkel saw, as the Rambam explained in Chapter Two (<i>Akeidas Yitzchak</i>, Gate 48)."
+     ],
+     []
+    ],
+    [
+     [
+      "Later sefarim on the Mishneh Torah turn to this chapter to explain a ruling of the Rambam. In <i>Hilchos Yesodei HaTorah</i> he writes that the early Sages commanded that these matters be taught only to one man, \"and he must be a sage who understands on his own; and then one passes on to him the chapter headings\" (<i>Yesodei HaTorah</i> 2:12). The <i>Mirkeves HaMishneh</i> asks: these words seem to say that even chapter headings are given only to a sage who understands on his own, while R' Chiya taught, \"but one may pass on to him the chapter headings\" (<i>Chagigah</i> 13a), which seems to mean that chapter headings may be given even to one who is not yet such a sage. He answers that the Rambam shows his reading of the Gemara here, in our chapter: by the view he calls Rabbeinu HaKadosh's, all three perceptions are <i>Ma'aseh Merkavah</i>, and even of the first two only chapter headings are taught; this, then, is the Rambam's ruling. The <i>Eved HaMelech</i> explains why the Rambam ruled so strictly: one who has not yet reached the level of understanding on his own may go astray and take these matters the wrong way, as the four who entered the Pardes show. He adds that this is also why the Rambam does not say how far <i>Ma'aseh Merkavah</i> reaches, as Rebbi holds or as R' Yitzchak holds: he follows the plain words of the Mishnah, which set the rule with no limit, and so rules strictly by either view. He does not rest on the <i>Mirkeves HaMishneh</i>'s answer: if the Rambam meant it, he asks, why did he not make the division into three perceptions clear in the <i>Mishneh Torah</i> itself (<i>Eved HaMelech</i> on <i>Yesodei HaTorah</i> 2:12)?"
+     ],
+     []
+    ],
+    [
+     [
+      "R' David HaKochavi takes the second way of this chapter and builds on it a ladder of the prophets. The Rambam taught that the more complete the prophet, the fewer the descriptions in his vision, and the further from true perception, the more descriptions he gives (Part Two, chapter 45). See Daniel, he says, whose perception was by <i>ruach hakodesh</i>, below prophecy: he describes thrones cast down, the Ancient of Days whose clothing was white as snow and the hair of His head like clean wool, His throne flames of fire, a river of fire flowing out before Him, a thousand thousands serving Him, and books opened (<i>Daniel</i> 7:9-10). Yechezkel, the villager, tells much; Yeshayahu, the city man, says only, \"<i>And I saw Hashem</i>,\" and what he saw was known to him and needed no telling. Highest of all is Moshe at the Thirteen Attributes (<i>Shemos</i> 34:5-7): there Hashem \"called\" to him, and one calls to one who is near, while the other visions were seen, as a sight is seen from far away. In his words, \"Moshe, who was the master of the prophets, told only the words\" (<i>Sefer HaBattim</i>, <i>Sefer HaMitzvah</i>, in <i>Kovetz Shitos Kamai</i> on <i>Makkos</i> 24a)."
+     ]
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "R' David HaKochavi brings the Rambam's reading of the man on the throne into a halachah. Chazal read \"<i>You shall not make with Me</i>\" (<i>Shemos</i> 20:20) as \"<i>You shall not make Me</i>\": it is forbidden to make the form of a man. He explains: created things describe Hashem by the name \"man,\" because man is the most complete of the lower creations, as in Yechezkel's vision of the likeness of a man above. Some commentators say that vision was of Hashem sitting on the throne; but \"the Rambam explained it all of the Separate Intelligences,\" and by his reading the human form is forbidden because man was created in the image of God. Chazal also read the pasuk as forbidding the likeness of \"My attendants who serve before Me on high,\" the sun, the moon, the stars and the constellations. These, he writes, are forbidden even for beauty, because they have intellect, and divinity may be ascribed to anything with intellect; the human form is forbidden too, because of what some who give Hashem a body believe, and because man too has intellect. The forms of animals, trees and plants, though, are allowed, for no one errs about them. By the Rambam's ruling the human form is forbidden only when it stands out in relief (<i>Hilchos Avodas Kochavim</i> 3:11), but the form of the attendants above is forbidden even drawn flat, for they are pictured in whatever form comes to mind, since what they truly are cannot be perceived (<i>Sefer HaBattim</i>, <i>Sefer HaMitzvah</i>, in <i>Kovetz Shitos Kamai</i> on <i>Menachos</i> 28b)."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Ran brings this explanation of the Rambam in his sixth derashah, and says the Rambam explained it well in the Moreh: a man who rebels against Hashem in his thought rebels with the honored part of him, the intellect, while one who sins with his body does so with the lower part of him, the matter. Yet the Ran adds his own explanation. One who sins again and again and does not do teshuvah must have some root of bad thought growing in his heart; otherwise, how would he keep throwing away something precious and honored for something slight that passes in a moment, and keep standing before great punishment? That root is what makes thoughts of sin harder than the sin: one who eats forbidden fat has done one sin, but the thought behind it, that Hashem does not watch, or that He rewards the wicked as the good, overturns the foundations of the Torah (<i>Derashos HaRan</i> 6). Rabbeinu Bachya also brings the Rambam's explanation, and adds a second: the thought is harder only after the sin is done. A man who sinned and still dwells on it is punished in his soul more than for the sin itself; before he sins, Chazal teach that a bad thought is not counted as a deed (<i>Rabbeinu Bachya</i>, <i>Devarim</i> 29:18)."
+     ],
+     [
+      "The Rambam builds on these words in a responsum: \"<i>a kingdom of kohanim and a holy nation</i>\" means that we should have no deed and no speech except in perfection, or in what leads to perfection, that we should not stir up the forces that hold us back from every good, and that we should not abandon ourselves to frivolity and play; and he refers to this chapter of the Moreh. R' Menashe Klein was asked whether there is anything wrong with yeshiva bachurim going to play ball just for fun. In itself, he answers, there is no prohibition. But for bnei Torah, besides the loss of Torah learning, he brings the <i>Sefer HaChinuch</i>, that a man is shaped by his deeds, and the Ra'avad, that in this world nothing is merely permitted: a thing is either a mitzvah or a sin. Then he brings the Rambam's responsum, and concludes: if the bachurim's game brings a man to his perfection in serving the Creator, it is a mitzvah and allowed; if not, it is forbidden, and included in \"<i>a kingdom of kohanim and a holy nation</i>\" (<i>Shu\"t Mishneh Halachos</i> 12:106)."
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "R' Yaakov Anatoli, son-in-law of R' Shmuel Ibn Tibbon, takes the \"little rain\" of this chapter as a lesson in how to learn. Shlomo HaMelech said, \"<i>Clouds and wind, but no rain: so is a man who boasts of a false gift</i>\" (<i>Mishlei</i> 25:14); this, he explains, is the teacher who builds on premises that are not true, all wind and cloud with no rain. Better, he writes, to rely on the tradition of the Torah than on doubtful premises, and to hold on to the little that is sure: \"this is what the master, the author of the Moreh, hinted at in Part Three, chapter 9: that it was a day of thick cloud and cloud and a little rain, and it is better to live by that little rain than for a man to toil in vain and stand in the wind and the clouds, with no rain.\" The Torah's words come down on us like rain, as it says, \"<i>and He will come to us like the rain</i>\" (<i>Hoshea</i> 6:3), and like dew, \"<i>my word shall flow like the dew</i>\" (<i>Devarim</i> 32:2); and at Sinai, in Dovid's words, \"<i>the earth shook, the heavens also dripped before God, this is Sinai ... a generous rain You sprinkled, O God</i>\" (<i>Tehillim</i> 68:9-10) (<i>Malmad HaTalmidim</i>, <i>Va'eira</i>)."
+     ]
+    ],
+    [
+     [],
+     [
+      "R' Amiel builds on the Rambam's explanation of <i>\"He forms light and creates darkness\"</i> a rule about what counts as <i>melachah</i> on Shabbos. The Rambam teaches that \"forming\" is said only of something that exists, while darkness is no more than the taking away of light; evil, likewise, is privation. R' Amiel writes that the definition of <i>melachah she'einah tzerichah legufah</i>, a labor done for some other purpose than the work itself, can be drawn from the Rambam's words in Part Three, chapter 10: \"creation\" is said only of a positive purpose, \"while darkness is nothing but the removal of light,\" and so \"all evils are from negation, as death is the negation of life and darkness the negation of light, and this Hashem did not make; it comes from not-making.\" Shabbos is the day when we stop doing what Hashem did \"<i>in six days</i>\" (<i>Shemos</i> 20:11); so a labor whose only purpose is negative, to remove something, or one that is only a means to some other purpose, does not fall within the <i>melachos</i> of Shabbos. In the same discussion he applies this to burning a <i>bas kohen</i>, which the <i>Baal HaMaor</i> calls a <i>melachah</i> that is not needed for itself (<i>Shabbos</i> 106a), and to carrying out a corpse for burial (<i>Shabbos</i> 94b): the purpose of each is a removal, \"<i>and you shall clear out the evil from your midst</i>\" (<i>Devarim</i> 17:7), or \"<i>that I may bury my dead from before me</i>\" (<i>Bereishis</i> 23:4), and not the making of something. A labor such as carrying a <i>lulav</i> in a public place to fulfill the mitzvah is different, he says, for there the purpose lies in the act itself. How the halachah is ruled, in these cases and whether <i>melachah she'einah tzerichah legufah</i> is forbidden at all, is for the poskim; R' Amiel brings the Rambam only to explain what the category means (R' Amiel, <i>HaMiddos LeCheker HaHalachah</i>, Part One, Middah 10)."
+     ],
+     [],
+     [],
+     [
+      "R' Yaakov Anatoli brings this chapter into the halachah that \"a man must bless on the bad as he blesses on the good\" (Mishnah <i>Berachos</i> 9:5). That bracha, he explains, was set to push away the false view of those who say that the matter of the elements, which passes away, and all that is made of it, are the work of the Satan; Chazal came to teach that all is good, since what is aimed at is that existence continue, as nature requires that privation cling to matter, so that it can take a new form by losing the old one. Shlomo HaMelech hinted at this when he said, \"<i>Hashem made everything for His purpose, and even the wicked for the day of evil</i>\" (<i>Mishlei</i> 16:4): the evil too exists by the second intention, not as Hashem's act, and so the word \"even\" includes it in \"<i>Hashem made everything</i>.\" \"This is what they found written in the Torah of R' Meir, <i>and behold, good is death</i>, to teach that even death is good, as the master, the author of the Moreh, explained. And this is what they said, nothing evil comes down from above.\" That, he concludes, is why we were obligated to make a bracha over evil: to acknowledge and recognize that through it Hashem keeps in existence this world of coming to be and passing away, small and lowly as it is (<i>Malmad HaTalmidim</i>, <i>Le-Yom Matan Torah</i>)."
+     ]
+    ],
+    [
+     [
+      "The Rema finds in this chapter a reason for the mitzvah \"<i>You shall not make yourself an idol</i>\" (<i>Shemos</i> 20:4). Besides its main purpose, he writes, the mitzvah brings a plain benefit to men's bodies. Idols cost a great deal and are a heavy load for nothing, as the prophets mocked: \"<i>its priests exult over it, over its glory, for it has departed from it</i>\" (<i>Hoshea</i> 10:5), and \"<i>they stoop, they bow down together, they could not rescue the burden</i>\" (<i>Yeshayahu</i> 46:2). More than that, \"the many wars and the many quarrels that come about in the world are according to the difference of belief and the change of opinions, by which they kill one another and the country is ruined, as the master, the author of the Moreh, wrote in Part Three, chapter 11. Yet all this difference became known to men only through the making of their images,\" by which each people made public that its belief was different from the other's. The Torah, by forbidding images, took away the sign that sets peoples against each other (<i>Toras HaOlah</i> 3:38)."
+     ]
+    ],
+    [
+     [],
+     [],
+     [
+      "The Ramban, in <i>Shaar HaGemul</i>, brings these words of the Rambam and agrees with much of them. Most of man's evils, he writes, come from one man to another, through quarrels and wars, or from a man to himself, through food and intimacy. One who goes out to war and is shot should cry only over himself; and one who eats bad food and becomes a leper, or goes into deserts and seas to grow richer than his neighbors and then complains of his luck, has himself to blame, for \"the Holy One, blessed is He, does not make a new sign and miracle in the world to help those who are mad over the lowness of their traits.\" He also brings the Rambam's point that what is necessary is plentiful while pearls are rare, and that one who has enough is no worse off than one who has more. Yet he adds that this does not answer the hard question. We do not ask about mankind in general, he writes, but about this particular man: why is a tzaddik killed, why is a child born lacking limbs, why do some die before the age of twenty? That question still stands, and the Ramban goes on to answer it in his own way (<i>Shaar HaGemul</i>, in <i>Toras HaAdam</i>)."
+     ],
+     [
+      "The Abarbanel finds this chapter in the <i>korban todah</i>, the thanksgiving offering. It is brought with four kinds of bread, three of matzah and one of chametz, a hint that the good in the world is more than the evil, against the fools whom the Rambam answers here. Matzah, he explains, stands for strife, as in <i>he who loves transgression loves strife</i> (<i>Mishlei</i> 17:19), where the word is <i>matzah</i>. The three kinds of matzah are the three quarrels man has with Hashem over the three kinds of evil, as Iyov did. The chametz is holding back and patience, as Chazal say, \"Fortunate is the judge who leavens his judgment,\" that is, lets it stand and sour before he rules (<i>Sanhedrin</i> 35a, Rava, on <i>ashru chamotz</i>, <i>Yeshayahu</i> 1:17). Before a man quarrels with Hashem he should wait and think, and only then give his verdict, for He is a faithful God, in whom there is no wrong, the words of <i>Devarim</i> 32:4 (<i>Abarbanel</i> to <i>Vayikra</i> 7:11-12)."
+     ],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Rema brings this chapter to explain a hard aggadah. The Gemara says that when the moon complained, Hashem made it smaller, and said, \"Bring an atonement for Me, that I made the moon smaller\" (<i>Chullin</i> 60b); this, says Reish Lakish, is why the goat of Rosh Chodesh is called a sin offering <i>to Hashem</i>. The Rema writes that no reason or purpose is given for the moon's lessening, only Hashem's will, \"and it is known that the main purpose of the creation of the world is the will of Hashem, may He be exalted, as the Rav, the author of the Moreh, wrote in Part Three, chapter 13.\" \"Bring an atonement for Me,\" then, means: believe that I renewed the world by My will. The Rosh Chodesh offering, brought \"to Hashem,\" makes known His power in His world, against the philosophers who said the world was without beginning, with nothing in it that could have been otherwise (<i>Toras HaOlah</i> 3:22). That is this chapter's closing teaching: we do not seek the purpose of His will, for there is nothing there but will alone."
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "Before the Rambam, the <i>Chovos HaLevavos</i> made this very consideration a path to humility: \"When the wise of heart who understands considers the worth of the speaking creatures, and the worth of the speaking creatures beside the globe of the earth, and the globe of the earth beside the sphere of the moon, and the sphere of the moon beside the highest sphere, and all of it as nothing beside the greatness of the Creator, blessed be He, he humbles himself and is lowly before his Creator, as it says, <i>What is man that You should remember him?</i>\" (<i>Chovos HaLevavos</i> 6:5; <i>Tehillim</i> 8:5). The <i>Tov HaLevanon</i>, explaining these words, brings the Rambam's measures from this chapter, the eight thousand seven hundred years to the eighth sphere and the seven thousand and twenty-four to the seventh, to show how great the distances are of which the <i>Chovos HaLevavos</i> speaks. What the Rambam sets out as astronomy, the <i>Chovos HaLevavos</i> teaches as a way of serving Hashem: the more a man sees of the size of the world, the smaller he knows himself to be."
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "The <i>Meshech Chochmah</i> explains the words of Yeshayahu by this chapter: <i>So that you may know and believe Me, and understand that I am He; before Me no god was formed, and after Me there shall be none</i> (<i>Yeshayahu</i> 43:10). Why does the pasuk say both <i>believe</i> and <i>understand</i>? <i>Before Me no god was formed</i> speaks of something existing before the Creator, such as a first matter. Against that there is no demonstration, so the pasuk calls for <i>believe</i>. <i>After Me there shall be none</i> speaks of something coming to be like the Creator, which is impossible in itself, \"and Hashem is not described as able over all of these, as is made clear in the Moreh, Part Three, chapter 15\"; so it calls for <i>understand</i>, for the mind sees it (<i>Meshech Chochmah</i>, haftarah of <i>Bereishis</i>)."
+     ],
+     [
+      "The <i>Gur Aryeh</i> (the Maharal) explains Chazal's saying, <i>Everything is in the hands of Heaven except the fear of Heaven</i> (<i>Berachos</i> 33b), by this chapter. \"Some explain,\" he writes, that the wise have already shown (Moreh 3:15) that the impossible has a fixed nature, and that the impossible is to join two opposites in one subject. Why could Hashem not make a man fear Him? A man made to fear sin by Hashem would be two opposites in one: \"For being one who fears sin means that he fears sin of himself ... and if the Holy One, blessed be He, made him so, he is not one who fears sin\" (<i>Gur Aryeh</i> on <i>Devarim</i> 10:12). The fear of Heaven is left in man's hands, then, not because Hashem's power stops there, but because a fear that Hashem made would not be fear at all."
+     ]
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Malbim reads the words of Tehillim by this chapter. <i>They say, Hashem does not see, and the God of Yaakov does not understand</i> (<i>Tehillim</i> 94:7) names two groups of deniers, as the Rambam describes them here. One group says <i>He does not see</i>: He does not watch over particular things, for these are known by the senses, though they do not deny that He knows in general. The other says <i>He does not understand</i>: He knows nothing at all. Their proof is the one the Rambam brings: the righteous are crushed and the wicked rejoice (<i>Tehillim</i> 94:3-6). The psalmist answers, <i>He who planted the ear, shall He not hear? He who formed the eye, shall He not see?</i> (<i>Tehillim</i> 94:9). The One who made the senses knows all that they know, and more; this is the answer the Rambam gives below (Moreh 3:19) (Malbim on <i>Tehillim</i> 94:7-10)."
+     ],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [
+      "The Meshech Chochmah finds this chapter's difference between man and the animals in the Shema. <i>You shall love Hashem your God with all your heart, with all your soul and with all your might</i> (<i>Devarim</i> 6:5): the word <i>me'od</i> is the extra, and man's extra over the other creatures is that he risks himself and bears what harms his body, cold, heat and the roads, for the sake of a good to come, while an animal pulls back from whatever is against its nature with no eye to the future. We are told, then, to love Hashem with this very advantage: even when He punishes, a man should feel that it is all for a good to come, for the forgiveness of a sin, to refine his body, or for other things hidden in providence (<i>Meshech Chochmah</i>, <i>Va'eschanan</i> on <i>Devarim</i> 6:5, explaining the Sifrei: with every measure, even the measure of retribution). This is the Moreh's point that what reaches man is never abandonment to chance but judgment, and that man's standing is not that of the beast."
+     ],
+     [
+      "A later writer builds on these words. The Ohr Sameach notes that Chazal disagree whether <i>tza'ar ba'alei chaim</i> is from the Torah: R' Yosi HaGelili holds that one need not unload an animal carrying more than its load, so the pain of animals is only forbidden by the Rabbis (<i>Bava Metzia</i> 32b). He then sends the reader to what the Moreh writes here, where it is about pain caused directly, with the hands, as the angel's question to Bilam shows, <i>Why have you struck your donkey?</i> (<i>Ohr Sameach</i>, <i>Hilchos Shabbos</i> 25:26). <i>Sefer Chassidim</i> too takes the pasuk of Bilam as the source for the Torah's ban on causing an animal pain for nothing (<i>Sefer Chassidim</i> 666)."
+     ],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "The Tosafos Yom Tov answers the Ra'avad's objection (above, note 23) from the Mishnah itself. R' Akiva says, \"All is foreseen, and permission is given\" (<i>Avos</i> 3:15). The <i>tanna</i> too raised the question and left it unanswered: he puts \"all is foreseen\" first, though free choice is the foundation of the Torah, only to point out that Hashem's foreknowledge does not contradict man's choice; and he gives no answer, since there is none for us to give. In the same way the Mishnah says that whoever looks into what is above and what is below, it would be better for him had he not come into the world (<i>Chagigah</i> 11b); the <i>tanna</i> forbade looking into these things, and in saying so he too woke men's hearts to the question. Rabbi Shimon bar Yochai, on Kayin and Hevel, says, \"It is hard to say it, and the mouth cannot explain it,\" and compares it to two wrestlers before a king who could have parted them, and did not, until one killed the other (<i>Bereishis Rabbah</i> 22:9). He too pointed to the question and did not explain it. The Rambam, then, did follow the way of the wise and of the <i>tanna'im</i> (<i>Tosafos Yom Tov</i> on <i>Avos</i> 3:15)."
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "The Malbim reads a pasuk by this parable: <i>He Who fashions their hearts together, Who understands all their deeds</i> (<i>Tehillim</i> 33:15). The pasuk does not mean that Hashem watches men's deeds as they come, as an onlooker learns the clock. He fashioned their hearts, and as the Maker He knew, at the moment of fashioning, every deed that would come from them; and since He fashioned them all <i>together</i>, with one fashioning, His knowledge of them is one, not new, not many and not changing (<i>Malbim</i> on <i>Tehillim</i> 33:15). The Gemara reads the same pasuk of the Day of Judgment: all who come into the world pass before Him like sheep, \"and they are all surveyed with one look\" (<i>Rosh Hashanah</i> 18a)."
+     ],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     []
+    ],
+    [
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  }
+ },
+ "schema_record": {
+  "title": "Insights on the Guide for the Perplexed",
+  "heTitle": "עיונים על מורה נבוכים",
+  "categories": [
+   "Jewish Thought",
+   "Rishonim",
+   "Commentary"
+  ],
+  "dependence": "Commentary",
+  "base_text_titles": [
+   "Guide for the Perplexed"
+  ],
+  "sofer_language": "en",
+  "sofer_import": "Sofer",
+  "authors": [
+   {
+    "he": "סופר",
+    "en": "Sofer"
+   }
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ],
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "match_templates": [
+      {
+       "term_slugs": [
+        "introduction-of-ibn-tibon"
+       ]
+      }
+     ],
+     "titles": [
+      {
+       "lang": "he",
+       "text": "פתיחת אבן תיבון",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Introduction of Ibn Tibon",
+       "primary": true
+      }
+     ],
+     "title": "Introduction of Ibn Tibon",
+     "heTitle": "פתיחת אבן תיבון",
+     "heSectionNames": [
+      "פסקה"
+     ],
+     "key": "Introduction of Ibn Tibon"
+    },
+    {
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ],
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "match_templates": [
+      {
+       "term_slugs": [
+        "letter-to-r-joseph-son-of-judah"
+       ]
+      }
+     ],
+     "titles": [
+      {
+       "lang": "he",
+       "text": "איגרת אל ר' יוסף ש\"ץ ב\"ר יהודה",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Letter to R Joseph son of Judah",
+       "primary": true
+      }
+     ],
+     "title": "Letter to R Joseph son of Judah",
+     "heTitle": "איגרת אל ר' יוסף ש\"ץ ב\"ר יהודה",
+     "heSectionNames": [
+      "פסקה"
+     ],
+     "key": "Letter to R Joseph son of Judah"
+    },
+    {
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ],
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "match_templates": [
+      {
+       "term_slugs": [
+        "prefatory-remarks"
+       ]
+      }
+     ],
+     "titles": [
+      {
+       "lang": "he",
+       "text": "פתיחת הרמב\"ם",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Prefatory Remarks",
+       "primary": true
+      }
+     ],
+     "title": "Prefatory Remarks",
+     "heTitle": "פתיחת הרמב\"ם",
+     "heSectionNames": [
+      "פסקה"
+     ],
+     "key": "Prefatory Remarks"
+    },
+    {
+     "nodes": [
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 2,
+       "addressTypes": [
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Paragraph",
+        "Comment"
+       ],
+       "match_templates": [
+        {
+         "term_slugs": [
+          "introduction"
+         ]
+        }
+       ],
+       "titles": [
+        {
+         "lang": "he",
+         "text": "הקדמה",
+         "primary": true
+        },
+        {
+         "lang": "en",
+         "text": "Introduction",
+         "primary": true
+        }
+       ],
+       "title": "Introduction",
+       "heTitle": "הקדמה",
+       "heSectionNames": [
+        "פסקה"
+       ],
+       "key": "Introduction"
+      },
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 3,
+       "addressTypes": [
+        "Perek",
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Chapter",
+        "Paragraph",
+        "Comment"
+       ],
+       "default": true,
+       "title": "",
+       "heTitle": "",
+       "heSectionNames": [
+        "פרק",
+        "פסקה"
+       ],
+       "key": "default"
+      }
+     ],
+     "nodeType": "SchemaNode",
+     "match_templates": [
+      {
+       "term_slugs": [
+        "part-1"
+       ]
+      }
+     ],
+     "numeric_equivalent": 1,
+     "titles": [
+      {
+       "lang": "he",
+       "text": "חלק א'",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Part 1",
+       "primary": true
+      }
+     ],
+     "title": "Part 1",
+     "heTitle": "חלק א'",
+     "key": "Part 1"
+    },
+    {
+     "nodes": [
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 2,
+       "addressTypes": [
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Paragraph",
+        "Comment"
+       ],
+       "match_templates": [
+        {
+         "term_slugs": [
+          "introduction"
+         ]
+        }
+       ],
+       "titles": [
+        {
+         "text": "Introduction",
+         "lang": "en",
+         "primary": true
+        },
+        {
+         "text": "הקדמה",
+         "lang": "he",
+         "primary": true
+        }
+       ],
+       "title": "Introduction",
+       "heTitle": "הקדמה",
+       "heSectionNames": [
+        "פסקה"
+       ],
+       "key": "Part 2 Introduction"
+      },
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 3,
+       "addressTypes": [
+        "Perek",
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Chapter",
+        "Paragraph",
+        "Comment"
+       ],
+       "default": true,
+       "title": "",
+       "heTitle": "",
+       "heSectionNames": [
+        "פרק",
+        "פסקה"
+       ],
+       "key": "default"
+      }
+     ],
+     "nodeType": "SchemaNode",
+     "match_templates": [
+      {
+       "term_slugs": [
+        "part-2"
+       ]
+      }
+     ],
+     "numeric_equivalent": 2,
+     "titles": [
+      {
+       "lang": "he",
+       "text": "חלק ב'",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Part 2",
+       "primary": true
+      }
+     ],
+     "title": "Part 2",
+     "heTitle": "חלק ב'",
+     "key": "Part 2"
+    },
+    {
+     "nodes": [
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 2,
+       "addressTypes": [
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Paragraph",
+        "Comment"
+       ],
+       "match_templates": [
+        {
+         "term_slugs": [
+          "introduction"
+         ]
+        }
+       ],
+       "titles": [
+        {
+         "text": "Introduction",
+         "lang": "en",
+         "primary": true
+        },
+        {
+         "text": "הקדמה",
+         "lang": "he",
+         "primary": true
+        }
+       ],
+       "title": "Introduction",
+       "heTitle": "הקדמה",
+       "heSectionNames": [
+        "פסקה"
+       ],
+       "key": "Part 3 Introduction"
+      },
+      {
+       "nodeType": "JaggedArrayNode",
+       "depth": 3,
+       "addressTypes": [
+        "Perek",
+        "Integer",
+        "Integer"
+       ],
+       "sectionNames": [
+        "Chapter",
+        "Paragraph",
+        "Comment"
+       ],
+       "default": true,
+       "title": "",
+       "heTitle": "",
+       "heSectionNames": [
+        "פרק",
+        "פסקה"
+       ],
+       "key": "default"
+      }
+     ],
+     "nodeType": "SchemaNode",
+     "match_templates": [
+      {
+       "term_slugs": [
+        "part-3"
+       ]
+      }
+     ],
+     "numeric_equivalent": 3,
+     "titles": [
+      {
+       "lang": "he",
+       "text": "חלק ג'",
+       "primary": true
+      },
+      {
+       "lang": "en",
+       "text": "Part 3",
+       "primary": true
+      }
+     ],
+     "title": "Part 3",
+     "heTitle": "חלק ג'",
+     "key": "Part 3"
+    }
+   ],
+   "nodeType": "SchemaNode",
+   "match_templates": [
+    {
+     "term_slugs": [
+      "sefer",
+      "guide-for-the-perplexed1"
+     ]
+    },
+    {
+     "term_slugs": [
+      "guide-for-the-perplexed1"
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "text": "Insights on the Guide for the Perplexed",
+     "lang": "en",
+     "primary": true
+    },
+    {
+     "text": "עיונים על מורה נבוכים",
+     "lang": "he",
+     "primary": true
+    }
+   ],
+   "title": "Guide for the Perplexed",
+   "heTitle": "מורה נבוכים",
+   "key": "Insights on the Guide for the Perplexed"
+  }
+ }
+}
