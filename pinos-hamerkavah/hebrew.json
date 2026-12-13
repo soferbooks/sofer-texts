@@ -3,7 +3,6 @@
  "heTitle": "ספר פנות המרכבה",
  "categories": [
   "Kabbalah",
-  "Otzaria",
   "רמחל"
  ],
  "sectionNames": [
@@ -136,7 +135,7 @@
  "direction": "rtl",
  "versionTitle": "Pinot HaMerkavah, corrected by Sofer",
  "versionTitleInHebrew": "פנות המרכבה, מוגה על ידי סופר",
- "versionSource": "Otzaria library; corrected by Sofer (soferbooks.com)",
+ "versionSource": "On Your Way (ובלכתך בדרך, mobile.tora.ws); corrected by Sofer (soferbooks.com)",
  "license": "CC-BY-SA",
  "status": "locked",
  "isSource": true,
