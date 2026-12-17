@@ -15,7 +15,8 @@ per edition, the text shaped as Sefaria's own edition of that book, so it can be
 | Targumim with their additions in bold (תרגומים, התוספות באות מודגשת) | [targumim-additions-in-bold](targumim-additions-in-bold) | Onkelos, Yonasan on the Torah and on Nevi'im, the Yerushalmi, and the Targumim on Iyov, Mishlei, Tehillim, Rus and Divrei HaYamim, in public-domain texts, with every word that is not a plain translation of the pasuk in bold: what the Targum adds, and where it explains rather than translates. How each word is decided: [RULES.md](targumim-additions-in-bold/RULES.md). |
 | Sofer Tanach (תנ״ך סופר) | [sofer-tanach](sofer-tanach) | Miqra according to the Masorah, with the corrections we made. One file per sefer. |
 | Tanach in the printed tradition (נוסח הדפוסים) | [tanach-printed-tradition](tanach-printed-tradition) | The same text with the readings of the printed Chumashim, after the Minchas Shai, where they differ from the manuscripts. |
-| Talmud Yerushalmi, Shekalim (ירושלמי שקלים) | [shekalim-vilna](shekalim-vilna) | The text of the Vilna Shas's page, checked word by word against two scans of it, abbreviations written out, punctuated. The letters only here. |
+| Talmud Yerushalmi, Shekalim (ירושלמי שקלים) | [shekalim-vilna](shekalim-vilna) | The text of the Vilna Shas's page, checked word by word against two scans of it, abbreviations written out, punctuated, with nikud. |
+| Sefer Kiddush, nusach Edot HaMizrach (ברכון נוסח עדות המזרח) | [sefer-kiddush-edot-hamizrach](sefer-kiddush-edot-hamizrach) | A birkon for Shabbos and Yom Tov: Kiddush, Birkas Hamazon, zemiros, Havdalah and the mishnayos for the meals. |
 | Aderet Eliyahu on Nach (אדרת אליהו על נ״ך), the Gra | [aderet-eliyahu-on-nach](aderet-eliyahu-on-nach) | The Vilna 1871 text from Dicta's library, arranged by sefer, perek and pasuk. |
 
 ## Licence
