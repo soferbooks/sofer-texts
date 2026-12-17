@@ -12,12 +12,17 @@ per edition, the text shaped as Sefaria's own edition of that book, so it can be
 | Sefer HaHiggayon (ספר ההגיון), the Ramchal | [sefer-hahiggayon](sefer-hahiggayon) | `hebrew.json`: the Jerusalem 1948 text with its own nikud (public domain), its vowel and typing errors corrected, abbreviations written out, and sources added in round brackets. `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - translated with AI and checked phrase by phrase against the Hebrew. |
 | Pinot HaMerkavah (פנות המרכבה), the Ramchal | [pinos-hamerkavah](pinos-hamerkavah) | `hebrew.json`: the text from On Your Way (ובלכתך בדרך), checked and corrected, with sources added in round brackets (the letters only here; our nikud began as Dicta's Nakdan's). `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - with 417 notes (as footnotes) and the book's charts, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-pinot-hamerkavah.json`: our insights on it, a short commentary in English, each on its passage (`schema_record` is its index record). |
 | Moreh Nevuchim (מורה נבוכים), the Rambam, Ibn Tibbon's translation | [moreh-nevuchim](moreh-nevuchim) | In progress: Part Two whole and Part Three so far (the introduction and chapters 1–21). `hebrew.json`: Ibn Tibbon's Hebrew as Sefaria has it, those parts checked and corrected (the letters only here). `english.json`: an elucidated translation in classic English with footnotes and charts, translated with AI and checked phrase by phrase against the Hebrew; the other parts empty. `insights-on-the-guide-for-the-perplexed.json`: our insights on it, each on its passage. |
+| Targumim with their additions in bold (תרגומים, התוספות באות מודגשת) | [targumim-additions-in-bold](targumim-additions-in-bold) | Onkelos, Yonasan on the Torah and on Nevi'im, the Yerushalmi, and the Targumim on Iyov, Mishlei, Tehillim, Rus and Divrei HaYamim, in public-domain texts, with every word that is not a plain translation of the pasuk in bold: what the Targum adds, and where it explains rather than translates. How each word is decided: [RULES.md](targumim-additions-in-bold/RULES.md). |
+| Sofer Tanach (תנ״ך סופר) | [sofer-tanach](sofer-tanach) | Miqra according to the Masorah, with the corrections we made. One file per sefer. |
+| Tanach in the printed tradition (נוסח הדפוסים) | [tanach-printed-tradition](tanach-printed-tradition) | The same text with the readings of the printed Chumashim, after the Minchas Shai, where they differ from the manuscripts. |
+| Talmud Yerushalmi, Shekalim (ירושלמי שקלים) | [shekalim-vilna](shekalim-vilna) | The text of the Vilna Shas's page, checked word by word against two scans of it, abbreviations written out, punctuated. The letters only here. |
+| Aderet Eliyahu on Nach (אדרת אליהו על נ״ך), the Gra | [aderet-eliyahu-on-nach](aderet-eliyahu-on-nach) | The Vilna 1871 text from Dicta's library, arranged by sefer, perek and pasuk. |
 
 ## Licence
 
 All are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): free to share and adapt,
-also commercially, with credit to "Sofer (soferbooks.com)" and under the same licence. The Hebrew base text
-(Livorno 1842) is in the public domain. The books are divided into the printed book's own simanim by their heading lines.
+also commercially, with credit to "Sofer (soferbooks.com)" and under the same licence. The base texts are in the public domain, except Miqra according to the Masorah and Dicta's text of Aderet Eliyahu,
+which are themselves CC BY-SA. The Livorno 1842 text of Moreh BeEtzba is in the public domain. The books are divided into the printed book's own simanim by their heading lines.
 
 The nikud began as Dicta's Nakdan's (dicta.org.il), used with their permission, and was corrected by Sofer.
 
