@@ -27,6 +27,7 @@ Our own editions of the Hebrew and Aramaic: corrected, vowelled or marked.
 | Sofer Tanach (תנ״ך סופר) | [sofer-tanach](sofer-tanach) | Miqra according to the Masorah, with the corrections we made. One file per sefer. |
 | Tanach in the printed tradition (נוסח הדפוסים) | [tanach-printed-tradition](tanach-printed-tradition) | The same text with the readings of the printed Chumashim, after the Minchas Shai, where they differ from the manuscripts. |
 | Talmud Yerushalmi, Shekalim (ירושלמי שקלים) | [shekalim-vilna](shekalim-vilna) | The text of the Vilna Shas's page, checked word by word against two scans of it, abbreviations written out, punctuated, with nikud. |
+| Talmud Yerushalmi in paragraphs (ירושלמי בפסקאות) | [yerushalmi-paragraphs](yerushalmi-paragraphs) | Where each halacha of twelve masechtos divides into paragraphs (question, answer, the next opinion), marked by the words around each place, in every free edition at Sefaria. |
 | Sefer Kiddush, nusach Edot HaMizrach (ברכון נוסח עדות המזרח) | [sefer-kiddush-edot-hamizrach](sefer-kiddush-edot-hamizrach) | A birkon for Shabbos and Yom Tov: Kiddush, Birkas Hamazon, zemiros, Havdalah and the mishnayos for the meals. |
 | Aderet Eliyahu on Nach (אדרת אליהו על נ״ך), the Gra | [aderet-eliyahu-on-nach](aderet-eliyahu-on-nach) | The Vilna 1871 text from Dicta's library, arranged by sefer, perek and pasuk. |
 
