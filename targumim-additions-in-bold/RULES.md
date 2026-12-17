@@ -8,6 +8,10 @@ The text of each Targum is a public-domain edition. The bold is ours. Most of it
 written for Onkelos and used for every Targum. A computer program marks the words that no rule covers. The rules
 were checked on pesukim of Onkelos word by word, and a word the editor marked by hand is printed as marked.
 
+**This edition was made with the help of a resource from CAL, the Comprehensive Aramaic Lexicon
+([cal.huc.edu](https://cal.huc.edu)):** its word-by-word matching of Onkelos with the words of the Torah, which
+CAL kindly shared with us.
+
 Corrections are welcome: open an issue, or write through the contact form on soferbooks.com.
 
 ## Bold
