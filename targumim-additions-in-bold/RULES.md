@@ -22,10 +22,13 @@ Corrections are welcome: open an issue, or write through the contact form on sof
   For example, "came" said as "went in" (בא → עול), "heavy" or "great" as "strong" (כבד, גדול → תקיף), "touched" as
   "came near" (נגע → קרב), "cut off" as "destroyed" (נכרת → ישתיצי), "be put to death" as "be killed" (יומת →
   יתקטל), "a stranger" as "a layman" (זר → חילוני), "a gerah" and "an eifah" by the measures of the Targum's own day
-  (מעין, מכילא), "a smell of pleasing" as "with favour" (ניחוח → רעוא).
+  (מעין, מכילא), "a smell of pleasing" as "with favour" (ניחוח → רעוא), "brought" as "brought in" (הביא → אעיל),
+  "sojourn" as "convert" (יגור → יתגייר; the stranger himself, גר → גיורא, is plain), "burned" (anger) as "was
+  strong" (חרה → תקיף), "a shekel" as "a sela" (שקל → סלע), a place by its later name (שנער → בבל, קדש → רקם,
+  שור → חגרא).
 - **A word that is not the Targum's usual one for that word of the pasuk**: קהל, which Onkelos almost always says
   as קהלא, said as כנשתא; "took" (a person), usually נסב, said as דבר ("led"); "live", usually חיי, said as קיים
-  ("endure").
+  ("endure"); "please", usually כען, said as בבעו; "good", usually טב, said as תקין ("right").
 - **"With" for the pasuk's "to"** (אל → עם).
 - **"When" (כַּד)** where it begins a phrase the Targum adds. **"That is with" (דְּעִם)** where it is added, as in
   "בְּרִיתִי יַעֲקוֹב" → קְיָמִי דְעִם יַעֲקוֹב.
@@ -35,7 +38,7 @@ Corrections are welcome: open an issue, or write through the contact form on sof
 - **The Targum's ordinary Aramaic word for the same thing**, even where it is not the same root as the Hebrew:
   עדה → כנשתא, אל → לות, פי → מימרא ("by the word of"), נשיא, אלוף → רבא, משפחה → זרעיתא, עון, חטא → חובא,
   נשבע → קיים, ברית, חק → קיימא, אהל → משכנא, לכהן → לשמשא, אף → רוגזא, בעצם היום → בכרן יומא, אסף, קבץ → כנש,
-  צאן → ענא, נא → כען, צרעת → סגירו.
+  צאן → ענא, נא → כען, צרעת → סגירו, עבד → פלח, ממחרת → ביומא דבתרוהי, אדם → אנשא, ענה → אתיב.
 - **The same root in both languages**, after the letters that change between Hebrew and Aramaic (ארץ → ארעא,
   זהב → דהב).
 - **Two Aramaic words for one Hebrew word**: "to fight" said as אַגָּחָא קְרָב, "an enemy" as בְּעֵל דְּבָבָא.
