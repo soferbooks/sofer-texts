@@ -23,10 +23,10 @@ Corrections are welcome: open an issue, or write through the contact form on sof
 - **The words of reverence** where the pasuk does not have them: מֵימְרָא ("His word"), שְׁכִינְתָּא, אִתְגְּלִי ("was
   revealed"), יְקָרָא ("glory").
 - **A word that means something other than the pasuk's word**, even where the Targum always says it that way.
-  For example, "came" said as "went in" (בא → עול), "heavy" or "great" as "strong" (כבד, גדול → תקיף), "touched" as
+  For example, "heavy" or "great" as "strong" (כבד, גדול → תקיף), "touched" as
   "came near" (נגע → קרב), "cut off" as "destroyed" (נכרת → ישתיצי), "be put to death" as "be killed" (יומת →
   יתקטל), "a stranger" as "a layman" (זר → חילוני), "a gerah" and "an eifah" by the measures of the Targum's own day
-  (מעין, מכילא), "a smell of pleasing" as "with favour" (ניחוח → רעוא), "brought" as "brought in" (הביא → אעיל),
+  (מעין, מכילא), "a smell of pleasing" as "with favour" (ניחוח → רעוא),
   "sojourn" as "convert" (יגור → יתגייר; the stranger himself, גר → גיורא, is plain), "burned" (anger) as "was
   strong" (חרה → תקיף), "a shekel" as "a sela" (שקל → סלע), a place by its later name (שנער → בבל, קדש → רקם,
   שור → חגרא).
@@ -39,6 +39,8 @@ Corrections are welcome: open an issue, or write through the contact form on sof
 
 ## Plain (not bold)
 
+- **"Came" and "brought" said as "went in" and "brought in"** (בא → עול, הביא → אעיל): Onkelos puts עלל where the
+  pasuk means coming in and אתא where it means coming to. That is precision, not another meaning.
 - **The Targum's ordinary Aramaic word for the same thing**, even where it is not the same root as the Hebrew:
   עדה → כנשתא, אל → לות, פי → מימרא ("by the word of"), נשיא, אלוף → רבא, משפחה → זרעיתא, עון, חטא → חובא,
   נשבע → קיים, ברית, חק → קיימא, אהל → משכנא, לכהן → לשמשא, אף → רוגזא, בעצם היום → בכרן יומא, אסף, קבץ → כנש,

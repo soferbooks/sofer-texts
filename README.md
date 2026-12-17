@@ -6,12 +6,23 @@ Sefaria and other libraries.
 Each folder is one sefer, in [Sefaria's export format](https://github.com/Sefaria/Sefaria-Export) (one JSON file
 per edition, the text shaped as Sefaria's own edition of that book, so it can be imported beside it).
 
+## Translations
+
+Each has our English beside the Hebrew we checked (`english.json`, `hebrew.json`).
+
 | Sefer | Files | What we did |
 |---|---|---|
 | Moreh BeEtzba (מורה באצבע), the Chida | [moreh-beetzba](moreh-beetzba) | `hebrew.json`: the Livorno 1842 text, vowelled (Dicta's Nakdan, checked word by word), with typing errors corrected (checked against Hebrew Wikisource's copy of the same printing), abbreviations written out, and sources added in round brackets (every quoted pasuk, Chazal, Zohar line and named book, each checked). `english.json`: a complete translation into contemporary English (modern Sefardi pronunciation), translated with AI and checked passage by passage against the Hebrew, with the same sources. |
 | Sefer HaHiggayon (ספר ההגיון), the Ramchal | [sefer-hahiggayon](sefer-hahiggayon) | `hebrew.json`: the Jerusalem 1948 text with its own nikud (public domain), its vowel and typing errors corrected, abbreviations written out, and sources added in round brackets. `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - translated with AI and checked phrase by phrase against the Hebrew. |
 | Pinot HaMerkavah (פנות המרכבה), the Ramchal | [pinos-hamerkavah](pinos-hamerkavah) | `hebrew.json`: the text from On Your Way (ובלכתך בדרך), checked and corrected, vowelled (Dicta's Nakdan, corrected by Sofer), with sources added in round brackets. `english.json`: an elucidated translation in classic English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - with 417 notes (as footnotes) and the book's charts, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-pinot-hamerkavah.json`: our insights on it, a short commentary in English, each on its passage (`schema_record` is its index record). |
 | Moreh Nevuchim (מורה נבוכים), the Rambam, Ibn Tibbon's translation | [moreh-nevuchim](moreh-nevuchim) | In progress: Part Two whole and Part Three so far (the introduction and chapters 1–21). `hebrew.json`: Ibn Tibbon's Hebrew as Sefaria has it, those parts checked and corrected (the letters only here). `english.json`: an elucidated translation in classic English with footnotes and charts, translated with AI and checked phrase by phrase against the Hebrew; the other parts empty. `insights-on-the-guide-for-the-perplexed.json`: our insights on it, each on its passage. |
+
+## Hebrew texts
+
+Our own editions of the Hebrew and Aramaic: corrected, vowelled or marked.
+
+| Sefer | Files | What we did |
+|---|---|---|
 | Targumim with their additions in bold (תרגומים, התוספות באות מודגשת) | [targumim-additions-in-bold](targumim-additions-in-bold) | Onkelos, Yonasan on the Torah and on Nevi'im, the Yerushalmi, and the Targumim on Iyov, Mishlei, Tehillim, Rus and Divrei HaYamim, in public-domain texts, with every word that is not a plain translation of the pasuk in bold: what the Targum adds, and where it explains rather than translates. How each word is decided: [RULES.md](targumim-additions-in-bold/RULES.md). Made with the help of a resource from CAL, the Comprehensive Aramaic Lexicon ([cal.huc.edu](https://cal.huc.edu)). |
 | Sofer Tanach (תנ״ך סופר) | [sofer-tanach](sofer-tanach) | Miqra according to the Masorah, with the corrections we made. One file per sefer. |
 | Tanach in the printed tradition (נוסח הדפוסים) | [tanach-printed-tradition](tanach-printed-tradition) | The same text with the readings of the printed Chumashim, after the Minchas Shai, where they differ from the manuscripts. |
