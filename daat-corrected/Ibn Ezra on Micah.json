@@ -1,14 +1,14 @@
 {
   "language": "he",
   "title": "Ibn Ezra on Micah",
-  "versionSource": "The text from Daat (http://www.daat.ac.il/daat/olam_hatanah/mefaresh.asp?book=20&perek=1&mefaresh=ezra), corrected by Sofer (soferbooks.com)",
+  "versionSource": "The text from Daat (http://www.daat.ac.il/daat/olam_hatanah/mefaresh.asp?book=20&perek=1&mefaresh=ezra), by way of Sefaria; corrected by Sofer (soferbooks.com)",
   "versionTitle": "Daat, corrected by Sofer",
   "actualLanguage": "he",
   "languageFamilyName": "hebrew",
   "isSource": true,
   "isPrimary": true,
   "direction": "rtl",
-  "license": "CC-BY-SA",
+  "license": "Public Domain",
   "heTitle": "אבן עזרא על מיכה",
   "categories": [
     "Tanakh",

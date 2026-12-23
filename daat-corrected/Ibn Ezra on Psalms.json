@@ -1,14 +1,14 @@
 {
   "language": "he",
   "title": "Ibn Ezra on Psalms",
-  "versionSource": "The text from Daat (http://www.daat.ac.il/he-il/tanach/parshanut_hamikra/full-text/eben-ezra/tehilim), corrected by Sofer (soferbooks.com)",
+  "versionSource": "The text from Daat (http://www.daat.ac.il/he-il/tanach/parshanut_hamikra/full-text/eben-ezra/tehilim), by way of Sefaria; corrected by Sofer (soferbooks.com)",
   "versionTitle": "Daat, corrected by Sofer",
   "actualLanguage": "he",
   "languageFamilyName": "hebrew",
   "isSource": true,
   "isPrimary": true,
   "direction": "rtl",
-  "license": "CC-BY-SA",
+  "license": "Public Domain",
   "heTitle": "אבן עזרא על תהילים",
   "categories": [
     "Tanakh",

@@ -1,14 +1,14 @@
 {
   "language": "he",
   "title": "Bereshit Rabbah",
-  "versionSource": "The text from Daat (http://www.daat.ac.il/daat/tanach/raba1/1.htm), corrected by Sofer (soferbooks.com)",
+  "versionSource": "The text from Daat (http://www.daat.ac.il/daat/tanach/raba1/1.htm), by way of Sefaria; corrected by Sofer (soferbooks.com)",
   "versionTitle": "Daat, corrected by Sofer",
   "actualLanguage": "he",
   "languageFamilyName": "hebrew",
   "isSource": true,
   "isPrimary": true,
   "direction": "rtl",
-  "license": "CC-BY-SA",
+  "license": "Public Domain",
   "versionTitleInHebrew": "בראשית רבה, דעת",
   "heTitle": "בראשית רבה",
   "categories": [
