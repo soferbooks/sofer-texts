@@ -44,7 +44,7 @@ Corrections are welcome: open an issue, or write through the contact form on sof
 - **The Targum's ordinary Aramaic word for the same thing**, even where it is not the same root as the Hebrew:
   עדה → כנשתא, אל → לות, פי → מימרא ("by the word of"), נשיא, אלוף → רבא, משפחה → זרעיתא, עון, חטא → חובא,
   נשבע → קיים, ברית, חק → קיימא, אהל → משכנא, לכהן → לשמשא, אף → רוגזא, בעצם היום → בכרן יומא, אסף, קבץ → כנש,
-  צאן → ענא, נא → כען, צרעת → סגירו, עבד → פלח, ממחרת → ביומא דבתרוהי, אדם → אנשא, ענה → אתיב.
+  עיר, ערים → קרתא, קרוין ("your gates" said as "your cities", שעריך → קרויך, is bold), צאן → ענא, נא → כען, צרעת → סגירו, עבד → פלח, ממחרת → ביומא דבתרוהי, אדם → אנשא, ענה → אתיב.
 - **The same root in both languages**, after the letters that change between Hebrew and Aramaic (ארץ → ארעא,
   זהב → דהב).
 - **Two Aramaic words for one Hebrew word**: "to fight" said as אַגָּחָא קְרָב, "an enemy" as בְּעֵל דְּבָבָא.
@@ -54,3 +54,23 @@ Corrections are welcome: open an issue, or write through the contact form on sof
 - **"When" (כַּד)** for the pasuk's כִּי or כַּאֲשֶׁר, or for its ב ("בְּדַבֵּר" → כַּד מַלִּיל). **"That is with" (דְּעִם)**
   for the pasuk's אֲשֶׁר אִתּוֹ.
 - **A man's mouth** (פום), and "saying" (לְמֵימַר).
+
+## Targum Yonasan on Nevi'im
+
+The rules above are Onkelos's. Yonasan is judged by his own usage: a word is plain when it is his regular word for that word
+of the pasuk, or for that meaning of it, even where the same word is bold in Onkelos ("as Hashem lives", חי → קיים; "slain",
+חלל → קטילין; "idols", גלולים → טעוותא; "revenge", נקמה → פורענותא). It is bold when he passes over his ordinary word for
+another ("struck", mostly מחא, said as קטל, "killed"; "bread", לחמא, said as מזונא; "fled", ערק, said as אפך; "on that day",
+יומא, said as עידנא), where he adds, and where he explains a figure
+of speech, even if he always explains it so (the daughter of Tzion as כנישתא, shepherds as פרנסיא). Where he has no usage of his own to go by, Onkelos's rules are followed.
+
+Joining words put in between the pasuk's words ("is", "was", "there is", "from": הוא, אנון, הוה, אית, מן) are bold: how the words
+join is itself an explanation. מן is plain where it is only the pasuk's own מ written apart (מפרי → מן פירי).
+
+## The Targumim of Kesuvim and Yonasan on the Torah
+
+Each (Mishlei, Divrei Hayamim, Iyov, Tehillim; the five books of the Torah) is judged by its own usage, as Yonasan on Nevi'im
+is. A phrase or midrash added is bold, its small words too; a word of it that renders the pasuk's own word stays plain.
+
+In all of these the words were settled by the rules and a program taught by them, and what they left unsure was decided with
+the help of AI; no scholar has gone over them word by word yet. Corrections are welcome.
