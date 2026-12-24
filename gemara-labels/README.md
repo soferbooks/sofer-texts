@@ -16,7 +16,7 @@ One JSON file for each masechta, one label on a line. In each perek (`perakim`):
 | `types` | `type`: `statement`, `question`, `answer`, `kushya` (קושיא), `terutz` (תירוץ), `proof` (ראיה). `kind`: the finer kind, below. `status: hava_amina`: an initial suggestion |
 | `aggadah` | Stretches of aggadah, each as one piece (the types inside it are also in `types`) |
 | `marks` | The closing words `teiku` (תיקו) and `tiyuvta` (תיובתא) |
-| `sources` | `source`: `mishnah`, `beraisa`, `memra`, `gemara` (סתמא דגמרא). A beraisa has `parallels`: similar wording found in the Tosefta, Mechilta, Sifra, Sifrei or Yerushalmi, with the place |
+| `sources` | `source`: `mishnah`, `beraisa`, `memra`, `gemara` (סתמא דגמרא). A beraisa has `parallels`: similar wording found in the Tosefta, Mechilta, Sifra, Sifrei or Yerushalmi, with the place. `by: reference`: the place is one that a scholar or Mesoras HaShas names for that page, and the wording there was found alike; `by: wording`: found by the wording alone |
 | `pesukim` | Pesukim quoted |
 | `sages` | Each name: `sage`, `generation`, `place_of_sage` (`bavel`, `eretz_yisrael`). `group`: Beis Shammai or Beis Hillel. `place_by: title`: his place is not recorded and was taken from the title (Rav or Rabbi) |
 
@@ -63,7 +63,7 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 ## In numbers
 
 104,942 passages (67% sure; 8,423 gone over by an AI reader), 887 stretches of aggadah, 84,361 names of sages
-(93% with a generation), 17,178 pesukim, 11,076 beraisos, 4,598 of them with a sure parallel.
+(93% with a generation), 17,178 pesukim, 11,076 beraisos, 6,096 of them with a sure parallel.
 
 ## Made with
 
@@ -71,6 +71,9 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 - The program: Dicta's BEREL 3.0 language model (Apache 2.0), taught on our reviewed pages, with hints from existing study aids; none of
   their words are here.
 - Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision in `sages.json`) and Sefaria's topics.
+- Where to look for parallels: Mesoras HaShas and other links in Sefaria's library, Lieberman's Masoret HaTosefta and Tosefta Kifshutah (CC BY), and a
+  modern commentary on the Yerushalmi; from all these only the places were taken. The Yerushalmi was also searched in the Venice and Mechon Mamre
+  texts, whose spelling is nearer to the Gemara's.
 - The wording of the parallels: the Tosefta, ed. Lieberman (CC BY) and Vilna; the Yerushalmi, ed. Guggenheimer (CC BY); the Mechilta and Sifrei
   Bamidbar from Wikisource (CC BY-SA); the Sifra (Venice 1545), Sifrei Devarim, Sifrei Zuta, Mechilta of Rabbi Shimon bar Yochai and Midrash
   Tannaim, in the public domain.
