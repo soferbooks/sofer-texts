@@ -69,7 +69,7 @@ join is itself an explanation. מן is plain where it is only the pasuk's own מ
 
 ## The Targumim of Kesuvim and Yonasan on the Torah
 
-Each (Mishlei, Divrei Hayamim, Iyov, Tehillim; the five books of the Torah) is judged by its own usage, as Yonasan on Nevi'im
+Each (Mishlei, Divrei Hayamim, Iyov, Tehillim, Rus; the five books of the Torah) is judged by its own usage, as Yonasan on Nevi'im
 is. A phrase or midrash added is bold, its small words too; a word of it that renders the pasuk's own word stays plain.
 
 In all of these the words were settled by the rules and a program taught by them, and what they left unsure was decided with
