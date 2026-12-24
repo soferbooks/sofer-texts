@@ -35,7 +35,7 @@ After the parts of the Gemara's discussion in Rav Shmuel HaNagid's Mevo HaTalmud
 
 | Type | Kinds |
 |---|---|
-| statement | `shemaata` (a halacha; the usual one), `perush`, `maaseh`, `hagadah`, `hilchesa`, `hatzrachah`, `shitah` |
+| statement | `mishnah` (each Mishnah, whole), `shemaata` (a halacha; the usual one), `perush`, `maaseh`, `hagadah`, `hilchesa`, `hatzrachah`, `shitah` |
 | question, answer | `perush` (מאי, מאי טעמא; the usual ones); `sheelah` and `teshuvah` (a doubt in halacha: איבעיא להו) |
 | kushya | `kushya`, `rumya` (ורמינהי), `iskafta` (מתקיף לה) |
 | terutz | `piruk`, `shinuy` (הא מני רבי פלוני היא), `hatzrachah` |
@@ -63,8 +63,13 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 
 ## In numbers
 
-104,078 passages (98% sure; about 20,000 gone over by an AI reader), 3,701 stretches of aggadah (2,872 of them sure),
-84,361 names of sages (95% with a generation), 17,178 pesukim, 11,154 beraisos, 6,137 of them with a sure parallel.
+107,550 passages (98% sure; about 20,000 gone over by an AI reader), 3,701 stretches of aggadah (2,872 of them sure),
+84,873 names of sages (95% with a generation), 17,178 pesukim, 11,154 beraisos, 6,137 of them with a sure parallel.
+
+Version 1.5 (2026-12-24): each Mishnah is now a `statement` (before, it had a source and no type). A beraisa of several opinions is a `statement`
+for each; where it is brought as a proof, only the opinion that proves is `proof`. A difficulty raised from a beraisa stays whole. Rabban Gamliel
+was missing and is now named: with nothing added he is the one of Yavneh (Tosafos, Niddah 6b), and the places where that is disputed are not
+`sure`; so were many places of Hillel and Shammai, and a few of Rebbi, Rabbi Afes and Rabbi Mona. The table above was measured before these changes.
 
 Version 1.4 (2026-12-24): the 12,358 passages the program was not sure of were each read by an AI reader with Rashi, Tosafos and the
 Rishonim on the page; those the reader found clear are now `sure`, the others stay doubtful. The table above measures the program, before this

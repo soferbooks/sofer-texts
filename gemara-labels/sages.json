@@ -1,6 +1,6 @@
 {
  "license": "CC BY-SA 4.0",
- "sources": "Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision given for each) and Sefaria's topics. Those with only a code and a place: learned from the books on the sages and the Rabbinic Citation Network (Satlow and Sperling), and checked against the sages beside them in the Gemara.",
+ "sources": "Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision given for each) and Sefaria's topics.",
  "scale": "Tannaim: Sefaria's T2..T6 are generations 1..5 here; T1 is the time before them. Amoraim: the same count.",
  "code": "T1-T5 tannaim, A0 the generation between, A1-A8 amoraim, Z1-Z5 zugos, on the scale of Hebrew Wikipedia; 'A2 / A4': the two sources differ.",
  "sages": [
@@ -449,7 +449,7 @@
   {
    "name": "רבי יהודה הנשיא",
    "id": "רבי יהודה הנשיא",
-   "times": 1245,
+   "times": 1258,
    "wikipedia": {
     "page": "רבי יהודה הנשיא",
     "generation": "תנא ה׳",
@@ -563,7 +563,7 @@
   {
    "name": "רבן שמעון בן גמליאל דאושא",
    "id": "רבן שמעון בן גמליאל",
-   "times": 799,
+   "times": 800,
    "wikipedia": {
     "page": "רבן שמעון בן גמליאל",
     "generation": "תנא ד׳",
@@ -722,6 +722,27 @@
    "place": [
     "bavel"
    ]
+  },
+  {
+   "name": "רבן גמליאל דיבנה",
+   "id": "רבן גמליאל דיבנה",
+   "times": 515,
+   "wikipedia": {
+    "page": "רבן גמליאל דיבנה",
+    "generation": "תנא ב׳",
+    "revision": 44313017
+   },
+   "academy": "בית הלל, דור שני לתנאים",
+   "sefaria": {
+    "topic": "rabban-gamliel",
+    "generation": "T3",
+    "same_scale": "תנא ב׳"
+   },
+   "kind": "tanna",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "T2"
   },
   {
    "name": "רבי חנינא בר חמא",
@@ -1407,27 +1428,6 @@
    "code": "A6"
   },
   {
-   "name": "רבן גמליאל דיבנה",
-   "id": "רבן גמליאל דיבנה",
-   "times": 186,
-   "wikipedia": {
-    "page": "רבן גמליאל דיבנה",
-    "generation": "תנא ב׳",
-    "revision": 44313017
-   },
-   "academy": "בית הלל, דור שני לתנאים",
-   "sefaria": {
-    "topic": "rabban-gamliel-b-rabbi-(iii)",
-    "generation": "TA",
-    "same_scale": "אמורא דור המעבר"
-   },
-   "kind": "tanna",
-   "place": [
-    "eretz_yisrael"
-   ],
-   "code": "T2"
-  },
-  {
    "name": "רבי יעקב (אמורא)",
    "id": "רבי יעקב",
    "times": 177,
@@ -1714,6 +1714,27 @@
    "code": "A3"
   },
   {
+   "name": "הלל הזקן",
+   "id": "הלל הזקן",
+   "times": 117,
+   "wikipedia": {
+    "page": "הלל הזקן",
+    "generation": null,
+    "revision": 44400065
+   },
+   "academy": "בית הלל",
+   "sefaria": {
+    "topic": "hillel",
+    "generation": "Z5",
+    "same_scale": "זוגות ה׳"
+   },
+   "kind": "tanna",
+   "place": [
+    "bavel"
+   ],
+   "code": "Z5"
+  },
+  {
    "name": "רב מתנה",
    "id": "רב מתנה",
    "times": 117,
@@ -1943,6 +1964,27 @@
     "eretz_yisrael"
    ],
    "code": "A2-A3"
+  },
+  {
+   "name": "שמאי",
+   "id": "שמאי הזקן",
+   "times": 103,
+   "wikipedia": {
+    "page": "שמאי הזקן",
+    "generation": null,
+    "revision": 44093157
+   },
+   "academy": "בית שמאי",
+   "sefaria": {
+    "topic": "shammai",
+    "generation": "Z5",
+    "same_scale": "זוגות ה׳"
+   },
+   "kind": "zugos",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "Z5"
   },
   {
    "name": "רב משרשיא",
@@ -2662,27 +2704,6 @@
    "code": "A2-A3"
   },
   {
-   "name": "הלל הזקן",
-   "id": "הלל הזקן",
-   "times": 46,
-   "wikipedia": {
-    "page": "הלל הזקן",
-    "generation": null,
-    "revision": 44400065
-   },
-   "academy": "בית הלל",
-   "sefaria": {
-    "topic": "hillel",
-    "generation": "Z5",
-    "same_scale": "זוגות ה׳"
-   },
-   "kind": "tanna",
-   "place": [
-    "bavel"
-   ],
-   "code": "Z5"
-  },
-  {
    "name": "רב יצחק בר יוסף",
    "id": "רב יצחק בר יוסף",
    "times": 45,
@@ -2776,34 +2797,9 @@
    "code": "A2-A3"
   },
   {
-   "name": "שמאי",
-   "id": "שמאי הזקן",
-   "times": 42,
-   "wikipedia": {
-    "page": "שמאי הזקן",
-    "generation": null,
-    "revision": 44093157
-   },
-   "academy": "בית שמאי",
-   "sefaria": {
-    "topic": "shammai",
-    "generation": "Z5",
-    "same_scale": "זוגות ה׳"
-   },
-   "kind": "zugos",
-   "place": [
-    "eretz_yisrael"
-   ],
-   "code": "Z5"
-  },
-  {
    "name": "רב אדא בר מתנה",
    "id": "רב אדא בר מתנא",
-   "times": 41,
-   "code": "A4-A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 41
   },
   {
    "name": "רבי חנינא בר פפא",
@@ -2850,11 +2846,7 @@
   {
    "name": "רב יוסף בר מניומי",
    "id": "רב יוסף בר מניומי",
-   "times": 37,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 37
   },
   {
    "name": "רב שמואל בר רב יצחק",
@@ -2970,12 +2962,7 @@
   {
    "name": "רבה בר מרי",
    "id": "רבא בר מרי",
-   "times": 36,
-   "code": "A3-A4",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 36
   },
   {
    "name": "רבי חייא בר יוסף",
@@ -3002,11 +2989,7 @@
   {
    "name": "רבי סימאי",
    "id": "רבי סימאי",
-   "times": 36,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 36
   },
   {
    "name": "רבי שמעון בן גמליאל",
@@ -3196,11 +3179,7 @@
   {
    "name": "רבה בר שמואל",
    "id": "רבא בר שמואל",
-   "times": 34,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 34
   },
   {
    "name": "רבי זריקא",
@@ -3226,21 +3205,12 @@
   {
    "name": "רבי חייא בר אבין",
    "id": "רבי חייא בר אבין",
-   "times": 34,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 34
   },
   {
    "name": "רבי שילא",
    "id": "רבי שילא",
-   "times": 34,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 34
   },
   {
    "name": "רבי תנחום",
@@ -3470,11 +3440,7 @@
   {
    "name": "רב מרדכי",
    "id": "רב מרדכי",
-   "times": 30,
-   "code": "A6-A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 30
   },
   {
    "name": "רבי שמלאי",
@@ -3533,7 +3499,7 @@
    "place": [
     "bavel"
    ],
-   "code": "A1 / A3"
+   "code": "A1"
   },
   {
    "name": "רבי אבא בר זבדא",
@@ -3610,12 +3576,7 @@
   {
    "name": "רב שמן בר אבא",
    "id": "רב שמן בר אבא",
-   "times": 28,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 28
   },
   {
    "name": "רבי צדוק",
@@ -3646,11 +3607,7 @@
   {
    "name": "רב מלכיא",
    "id": "רב מלכיא",
-   "times": 27,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 27
   },
   {
    "name": "רב עוירא",
@@ -3863,11 +3820,8 @@
     "generation": "A5",
     "same_scale": "אמורא ה׳"
    },
-   "kind": "tanna",
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "kind": "amora",
+   "code": "A5"
   },
   {
    "name": "רבי יוחנן בן ברוקא",
@@ -4033,11 +3987,7 @@
   {
    "name": "רב שימי בר חייא",
    "id": "רב שימי בר חייא",
-   "times": 23,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 23
   },
   {
    "name": "רבה בר רב שילא",
@@ -4102,11 +4052,7 @@
   {
    "name": "מר זוטרא בר רב נחמן",
    "id": "מר זוטרא בר נחמן",
-   "times": 22,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 22
   },
   {
    "name": "רב יוסף בר חמא",
@@ -4126,11 +4072,7 @@
   {
    "name": "רב שרביא",
    "id": "רב שרביא",
-   "times": 22,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 22
   },
   {
    "name": "רבי נחוניא בן הקנה",
@@ -4268,11 +4210,7 @@
   {
    "name": "מר זוטרא בר רב מרי",
    "id": "מר זוטרא בר מרי",
-   "times": 20,
-   "code": "A6-A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 20
   },
   {
    "name": "רב אחא בר רב אויא",
@@ -4303,17 +4241,12 @@
    "kind": "savora",
    "place": [
     "bavel"
-   ],
-   "code": "A7"
+   ]
   },
   {
    "name": "רב זוטרא בר טוביה",
    "id": "רב זוטרא בר טוביא",
-   "times": 20,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 20
   },
   {
    "name": "רבי אלעזר הקפר",
@@ -4425,11 +4358,7 @@
   {
    "name": "רב חנא",
    "id": "רב חנא",
-   "times": 19,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 19
   },
   {
    "name": "רב יהודה בר רב שמואל בר שילת",
@@ -4469,11 +4398,7 @@
   {
    "name": "רב שמעיה",
    "id": "רב שמעיא",
-   "times": 19,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 19
   },
   {
    "name": "רבי שמעון בר רבי",
@@ -4498,11 +4423,7 @@
   {
    "name": "מר קשישא בר רב חסדא",
    "id": "מר קשישא בר חסדא",
-   "times": 18,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 18
   },
   {
    "name": "רב חביבא",
@@ -4576,11 +4497,8 @@
     "generation": "A5",
     "same_scale": "אמורא ה׳"
    },
-   "kind": "tanna",
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "kind": "amora",
+   "code": "A5"
   },
   {
    "name": "רבי אליעזר הגדול",
@@ -4660,11 +4578,7 @@
   {
    "name": "מר בר רב יוסף",
    "id": "מר בר יוסף",
-   "times": 17,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 17
   },
   {
    "name": "רב ברונא",
@@ -4699,21 +4613,12 @@
   {
    "name": "רבי אבא בר רבי חייא בר אבא",
    "id": "רבי אבא בר חייא בר אבא",
-   "times": 17,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 17
   },
   {
    "name": "רבי חנין",
    "id": "רבי חנין",
-   "times": 17,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 17
   },
   {
    "name": "רבי יצחק בר נחמני",
@@ -4853,11 +4758,7 @@
   {
    "name": "רב פפא בר שמואל",
    "id": "רב פפא בר שמואל",
-   "times": 15,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 15
   },
   {
    "name": "רב שמואל בר יצחק",
@@ -4940,11 +4841,7 @@
   {
    "name": "רבי חנן",
    "id": "רבי חנן",
-   "times": 15,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 15
   },
   {
    "name": "רבי יהודה בר רבי חייא",
@@ -5085,12 +4982,7 @@
   {
    "name": "רב נתן בר אושעיא",
    "id": "רב נתן בר אושעיא",
-   "times": 14,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 14
   },
   {
    "name": "רבה בר רב חנן",
@@ -5401,11 +5293,7 @@
   {
    "name": "רבי יעקב בר אחא",
    "id": "רבי יעקב בר אחא",
-   "times": 13,
-   "code": "A3-A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 13
   },
   {
    "name": "רבי ירמיה בן אלעזר",
@@ -5432,6 +5320,27 @@
    ],
    "dispute": true,
    "code": "T3 / T4"
+  },
+  {
+   "name": "רבן גמליאל הזקן",
+   "id": "רבן גמליאל הזקן",
+   "times": 13,
+   "wikipedia": {
+    "page": "רבן גמליאל הזקן",
+    "generation": "תנא א׳",
+    "revision": 42278384
+   },
+   "academy": "בית הלל",
+   "sefaria": {
+    "topic": "rabban-gamliel-hazaken-(i)",
+    "generation": "T1",
+    "same_scale": "תנא א׳"
+   },
+   "kind": "tanna",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "T1"
   },
   {
    "name": "אבא מרי",
@@ -5488,11 +5397,7 @@
   {
    "name": "רב טביומי",
    "id": "רב טביומי",
-   "times": 12,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 12
   },
   {
    "name": "רב יעקב",
@@ -5520,6 +5425,26 @@
     "bavel"
    ],
    "code": "A3"
+  },
+  {
+   "name": "רבי אפס",
+   "id": "רבי אפס",
+   "times": 12,
+   "wikipedia": {
+    "page": "רבי אפס",
+    "generation": "אמורא א׳",
+    "revision": 42232882
+   },
+   "sefaria": {
+    "topic": "rabbi-aphes",
+    "generation": "A1",
+    "same_scale": "אמורא א׳"
+   },
+   "kind": "amora",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "A1"
   },
   {
    "name": "רבי זעירא",
@@ -5566,11 +5491,7 @@
   {
    "name": "רבי יהודה בן אגרא",
    "id": "רבי יהודא בר אגרא",
-   "times": 12,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 12
   },
   {
    "name": "רבי יוסי בר רבי יהודה",
@@ -5613,6 +5534,11 @@
     "eretz_yisrael"
    ],
    "code": "T5"
+  },
+  {
+   "name": "רבי מונא",
+   "id": "רבי מונא",
+   "times": 12
   },
   {
    "name": "רמי",
@@ -5668,12 +5594,7 @@
   {
    "name": "רב אידי",
    "id": "רב אידי",
-   "times": 11,
-   "code": "A3-A4",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 11
   },
   {
    "name": "רב דימי בר יוסף",
@@ -5708,11 +5629,7 @@
   {
    "name": "רב יימר בר שלמיא",
    "id": "רב יימר בר שלמיא",
-   "times": 11,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 11
   },
   {
    "name": "רב יצחק בר אבודימי",
@@ -5743,11 +5660,7 @@
   {
    "name": "רב מנשה",
    "id": "רב מנשא",
-   "times": 11,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 11
   },
   {
    "name": "רב מרי בר רחל",
@@ -5782,38 +5695,22 @@
   {
    "name": "רב שימי",
    "id": "רב שימי",
-   "times": 11,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 11
   },
   {
    "name": "רב שימי מנהרדעא",
    "id": "רב שימי מנהרדעא",
-   "times": 11,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 11
   },
   {
    "name": "רב תחליפא",
    "id": "רב תחליפא",
-   "times": 11,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 11
   },
   {
    "name": "רב תחליפא בר מערבא",
    "id": "רב תחליפא בר מערבא",
-   "times": 11,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 11
   },
   {
    "name": "רבא בר עולא",
@@ -6010,11 +5907,7 @@
   {
    "name": "מר בר אמימר",
    "id": "מר בר אמימר",
-   "times": 10,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 10
   },
   {
    "name": "רב אחא בר רב",
@@ -6066,12 +5959,7 @@
   {
    "name": "רב יהודה בר רבי חייא",
    "id": "רב יהודא בר חייא",
-   "times": 10,
-   "code": "A1",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 10
   },
   {
    "name": "רב יוסף בר רבא",
@@ -6428,11 +6316,7 @@
   {
    "name": "רב חייא בר רב הונא",
    "id": "רב חייא בר הונא",
-   "times": 9,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 9
   },
   {
    "name": "רב חלקיה בר טובי",
@@ -6452,29 +6336,17 @@
   {
    "name": "רב חנילאי בר אידי",
    "id": "רב חנילאי בר אידי",
-   "times": 9,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 9
   },
   {
    "name": "רב ירמיה מדיפתי",
    "id": "רב ירמיא מדפתי",
-   "times": 9,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 9
   },
   {
    "name": "רב ירמיה מדפתי",
    "id": "רב ירמיא מדפתי",
-   "times": 9,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 9
   },
   {
    "name": "רב נחמיה בר רב יוסף",
@@ -6499,11 +6371,7 @@
   {
    "name": "רב תחליפא בר אבימי",
    "id": "רב תחליפא בר אבימי",
-   "times": 9,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 9
   },
   {
    "name": "רבא בר רב שילא",
@@ -6616,11 +6484,7 @@
   {
    "name": "רבי יהודה בן לקיש",
    "id": "רבי יהודא בר לקיש",
-   "times": 9,
-   "code": "T6",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 9
   },
   {
    "name": "רבי יוסי בר זבידא",
@@ -6667,12 +6531,7 @@
   {
    "name": "רבי ירמיה בר תחליפא",
    "id": "רבי ירמיא בר תחליפא",
-   "times": 9,
-   "code": "A3-A4",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 9
   },
   {
    "name": "רבי פפייס",
@@ -6778,20 +6637,12 @@
   {
    "name": "מר יהודה",
    "id": "מר יהודא",
-   "times": 8,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 8
   },
   {
    "name": "מרי בר מר",
    "id": "מרי בר מר",
-   "times": 8,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 8
   },
   {
    "name": "נחום איש גם זו",
@@ -6888,20 +6739,12 @@
   {
    "name": "רב יצחק בר רב משרשיא",
    "id": "רב יצחק בר משרשיא",
-   "times": 8,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 8
   },
   {
    "name": "רב מנשיא בר גדא",
    "id": "רב מנשיא בר גדא",
-   "times": 8,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 8
   },
   {
    "name": "רב עוקבא",
@@ -6911,11 +6754,7 @@
   {
    "name": "רב עיליש",
    "id": "רב עיליש",
-   "times": 8,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 8
   },
   {
    "name": "רב עינא",
@@ -7082,6 +6921,27 @@
    "code": "A2 / A3"
   },
   {
+   "name": "רבן גמליאל בר רבי",
+   "id": "רבן גמליאל ברבי",
+   "times": 8,
+   "wikipedia": {
+    "page": "רבן גמליאל ברבי",
+    "generation": "אמורא דור המעבר",
+    "revision": 42560250
+   },
+   "academy": "תנאי ארץ ישראל",
+   "sefaria": {
+    "topic": "rabban-gamliel-b-rabbi-(iii)",
+    "generation": "TA",
+    "same_scale": "אמורא דור המעבר"
+   },
+   "kind": "amora",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "A0"
+  },
+  {
    "name": "אבא בר מרתא",
    "id": "אבא בר מרתא",
    "times": 7,
@@ -7132,11 +6992,7 @@
   {
    "name": "רב אחא בר מניומי",
    "id": "רב אחא בר מניומי",
-   "times": 7,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 7
   },
   {
    "name": "רב הונא בר נתן",
@@ -7230,20 +7086,12 @@
   {
    "name": "רב נחומי בר זכריה",
    "id": "רב נחומי בר זכריא",
-   "times": 7,
-   "code": "A4-A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 7
   },
   {
    "name": "רב סמא בר רב אשי",
    "id": "רב סמא בר אשי",
-   "times": 7,
-   "code": "A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 7
   },
   {
    "name": "רב שמואל בר רב יהודה",
@@ -7366,11 +7214,7 @@
   {
    "name": "רבי לוי בר חמא",
    "id": "רבי לוי בר חמא",
-   "times": 7,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 7
   },
   {
    "name": "רבי סימון",
@@ -7428,27 +7272,6 @@
    "times": 7
   },
   {
-   "name": "רבן גמליאל הזקן",
-   "id": "רבן גמליאל הזקן",
-   "times": 7,
-   "wikipedia": {
-    "page": "רבן גמליאל הזקן",
-    "generation": "תנא א׳",
-    "revision": 42278384
-   },
-   "academy": "בית הלל",
-   "sefaria": {
-    "topic": "rabban-gamliel-hazaken-(i)",
-    "generation": "T1",
-    "same_scale": "תנא א׳"
-   },
-   "kind": "tanna",
-   "place": [
-    "eretz_yisrael"
-   ],
-   "code": "T1"
-  },
-  {
    "name": "רב אויא סבא",
    "id": "רב אויא",
    "times": 6,
@@ -7473,29 +7296,17 @@
     "generation": null,
     "revision": 41414143
    },
-   "kind": "amora",
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "kind": "amora"
   },
   {
    "name": "רב אחא בר תחליפא",
    "id": "רב אחא בר תחליפא",
-   "times": 6,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב דימי בר חיננא",
    "id": "רב דימי בר חיננא",
-   "times": 6,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב המנונא סבא",
@@ -7564,29 +7375,17 @@
   {
    "name": "רב טובי בר קיסנא",
    "id": "רב טובי בר קיסנא",
-   "times": 6,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב מנשיא",
    "id": "רב מנשיא",
-   "times": 6,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב מנשיא בר תחליפא",
    "id": "רב מנשיא בר תחליפא",
-   "times": 6,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב נתן",
@@ -7596,11 +7395,7 @@
   {
    "name": "רב נתן בר אמי",
    "id": "רב נתן בר אמי",
-   "times": 6,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רב עמרם חסידא",
@@ -7625,11 +7420,7 @@
     "topic": "rav-rechumi",
     "generation": null,
     "same_scale": null
-   },
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   }
   },
   {
    "name": "רב שמואל",
@@ -7640,11 +7431,7 @@
   {
    "name": "רב שמואל בר אחא",
    "id": "רב שמואל בר אחא",
-   "times": 6,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רבה בר חנה",
@@ -7671,21 +7458,12 @@
   {
    "name": "רבה בר נתן",
    "id": "רבא בר נתן",
-   "times": 6,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 6
   },
   {
    "name": "רבה בר שימי",
    "id": "רבא בר שימי",
-   "times": 6,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "רבי אבא בר פפא",
@@ -7884,11 +7662,7 @@
   {
    "name": "רבינא בר שילא",
    "id": "רבינא בר שילא",
-   "times": 6,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 6
   },
   {
    "name": "אבא בר אבא",
@@ -7960,11 +7734,7 @@
   {
    "name": "רב אדא בר רב יצחק",
    "id": "רב אדא בר יצחק",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב אושעיא מנהרדעא",
@@ -7974,11 +7744,7 @@
   {
    "name": "רב אחא סבא",
    "id": "רב אחא סבא",
-   "times": 5,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב בא",
@@ -7993,11 +7759,7 @@
   {
    "name": "רב דניאל בר רב קטינא",
    "id": "רב דניאל בר קטינא",
-   "times": 5,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב הונא בר רב יהודה",
@@ -8076,20 +7838,12 @@
   {
    "name": "רב חנן בר אבא",
    "id": "רב חנן בר אבא",
-   "times": 5,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב חנן בר רב חסדא",
    "id": "רב חנן בר חסדא",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב חנן בר רבה",
@@ -8114,11 +7868,7 @@
   {
    "name": "רב טובי בר מתנה",
    "id": "רב טובי בר מתנא",
-   "times": 5,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב יהודה בר אמי",
@@ -8128,29 +7878,17 @@
   {
    "name": "רב מניומי בר רב נחומי",
    "id": "רב מניומי בר נחומי",
-   "times": 5,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב פפא בר אבא",
    "id": "רב פפא בר אבא",
-   "times": 5,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב שמואל בר ביסנא",
    "id": "רב שמואל בר ביסנא",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רב שמואל בר נחמני",
@@ -8217,11 +7955,7 @@
   {
    "name": "רבא בר רבה בר רב הונא",
    "id": "רבא בר רבא בר הונא",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רבא בר שמואל",
@@ -8231,11 +7965,7 @@
   {
    "name": "רבה בר חיננא סבא",
    "id": "רבא בר חיננא סבא",
-   "times": 5,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רבה בר רב אדא",
@@ -8270,11 +8000,7 @@
   {
    "name": "רבי אחא בר פפא",
    "id": "רבי אחא בר פפא",
-   "times": 5,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי אליעזר הקפר",
@@ -8301,11 +8027,7 @@
   {
    "name": "רבי אלעזר בן אנטיגנוס",
    "id": "רבי אלעזר בר אנטיגנוס",
-   "times": 5,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי אלעזר בן צדוק",
@@ -8350,11 +8072,7 @@
   {
    "name": "רבי חנא",
    "id": "רבי חנא",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי חנינא בר אבין",
@@ -8389,11 +8107,7 @@
   {
    "name": "רבי יהושע בן בתירא",
    "id": "רבי יהושע בר בתירא",
-   "times": 5,
-   "code": "T3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי יהושע בן פרחיה",
@@ -8483,20 +8197,12 @@
   {
    "name": "רבי מרינוס",
    "id": "רבי מרינוס",
-   "times": 5,
-   "code": "T6",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי פנחס",
    "id": "רבי פנחס",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבי שמעון איש המצפה",
@@ -8553,20 +8259,12 @@
   {
    "name": "רבי שפטיה",
    "id": "רבי שפטיא",
-   "times": 5,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 5
   },
   {
    "name": "רבין בר חיננא",
    "id": "רבין בר חיננא",
-   "times": 5,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 5
   },
   {
    "name": "רבנא אשי",
@@ -8605,20 +8303,12 @@
   {
    "name": "מר ינוקא",
    "id": "מר ינוקא",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "עולא בר רב",
    "id": "עולא בר",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב אבא",
@@ -8676,11 +8366,7 @@
   {
    "name": "רב איקא בר רב אמי",
    "id": "רב איקא בר אמי",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב הונא בר רב איקא",
@@ -8702,20 +8388,12 @@
   {
    "name": "רב זוטרא בר טוביא",
    "id": "רב זוטרא בר טוביא",
-   "times": 4,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב חיננא בר רבא מפשרוניא",
    "id": "רב חיננא בר רבא מפשרוניא",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב חמא בר עוקבא",
@@ -8747,11 +8425,7 @@
   {
    "name": "רב חנן מנהרדעא",
    "id": "רב חנן מנהרדעא",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב יהודה בר זבידא",
@@ -8807,11 +8481,7 @@
   {
    "name": "רב יצחק בר אמי",
    "id": "רב יצחק בר אמי",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב יצחק בר חנניה",
@@ -8851,11 +8521,7 @@
   {
    "name": "רב פנחס בר רב אמי",
    "id": "רב פנחס בר אמי",
-   "times": 4,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רב שמואל בר איניא",
@@ -8865,11 +8531,7 @@
   {
    "name": "רב שמן",
    "id": "רב שמן",
-   "times": 4,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רבא בר אדא",
@@ -8915,11 +8577,7 @@
   {
    "name": "רבה בר ליואי",
    "id": "רבא בר ליואי",
-   "times": 4,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רבה בר רב נחמן",
@@ -9047,11 +8705,8 @@
     "generation": "A5",
     "same_scale": "אמורא ה׳"
    },
-   "kind": "tanna",
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "kind": "amora",
+   "code": "A5"
   },
   {
    "name": "רבי אלעזר בר רבי צדוק",
@@ -9076,11 +8731,7 @@
   {
    "name": "רבי אלעזר מהגרוניא",
    "id": "רבי אלעזר מהגרוניא",
-   "times": 4,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רבי אמי בר טביומי",
@@ -9090,11 +8741,7 @@
   {
    "name": "רבי בנימין",
    "id": "רבי בנימין",
-   "times": 4,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 4
   },
   {
    "name": "רבי הלל",
@@ -9140,11 +8787,7 @@
   {
    "name": "רבי יאשיה דמן אושא",
    "id": "רבי יאשיא דמן אושא",
-   "times": 4,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 4
   },
   {
    "name": "רבי יהודה בר חביבא",
@@ -9164,11 +8807,7 @@
   {
    "name": "רבי יהושע בן קפוסאי",
    "id": "רבי יהושע בר קפוסאי",
-   "times": 4,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 4
   },
   {
    "name": "רבי יהושע בר ממל",
@@ -9337,11 +8976,7 @@
   {
    "name": "רבי נתן בר יוסף",
    "id": "רבי נתן בר יוסף",
-   "times": 4,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 4
   },
   {
    "name": "רבי ספרא",
@@ -9406,11 +9041,7 @@
   {
    "name": "רבין בר שמואל",
    "id": "רבין בר שמואל",
-   "times": 4,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "רבן יוחנן",
@@ -9420,11 +9051,7 @@
   {
    "name": "רבנא עוקבא",
    "id": "רבנא עוקבא",
-   "times": 4,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 4
   },
   {
    "name": "שמעון העמסוני",
@@ -9562,11 +9189,7 @@
   {
    "name": "מר בר חייא",
    "id": "מר בר חייא",
-   "times": 3,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "מר בר מחווניתא",
@@ -9596,12 +9219,7 @@
   {
    "name": "רב אחא בר רב עוירא",
    "id": "רב אחא בר עוירא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רב אחדבוי",
@@ -9611,65 +9229,37 @@
   {
    "name": "רב אחי",
    "id": "רב אחי",
-   "times": 3,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב אסי בר נתן",
    "id": "רב אסי בר נתן",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב גידל בר מנשיא",
    "id": "רב גידל בר מנשיא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב הונא בר ביזנא",
    "id": "רב הונא בר ביזנא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב הונא בר סחורה",
    "id": "רב הונא בר סחורא",
-   "times": 3,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב הונא בר רב נחמן",
    "id": "רב הונא בר נחמן",
-   "times": 3,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב הונא בר רב קטינא",
    "id": "רב הונא בר קטינא",
-   "times": 3,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב זוטרא",
@@ -9760,11 +9350,7 @@
   {
    "name": "רב חמא בר בוזי",
    "id": "רב חמא בר בוזי",
-   "times": 3,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב חמא בר חנינא",
@@ -9791,11 +9377,7 @@
   {
    "name": "רב חנא בר אדא",
    "id": "רב חנא בר אדא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב חנא בר קטינא",
@@ -9810,11 +9392,7 @@
   {
    "name": "רב חנינא בר רב איקא",
    "id": "רב חנינא בר איקא",
-   "times": 3,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב חנניה בר אבין",
@@ -9844,11 +9422,7 @@
   {
    "name": "רב יהודה בר אושעיא",
    "id": "רב יהודא בר אושעיא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב יהושע",
@@ -9868,29 +9442,17 @@
   {
    "name": "רב יוסף בר שמעיה",
    "id": "רב יוסף בר שמעיא",
-   "times": 3,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב יעקב בר אבא",
    "id": "רב יעקב בר אבא",
-   "times": 3,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב יצחק בר אבין",
    "id": "רב יצחק בר אבין",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב יצחק בר ביסנא",
@@ -9910,20 +9472,12 @@
   {
    "name": "רב מנשיא בר ירמיה",
    "id": "רב מנשיא בר ירמיא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב נחמיה",
    "id": "רב נחמיא",
-   "times": 3,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב נחמן בר כהן",
@@ -9938,47 +9492,27 @@
   {
    "name": "רב נתן בר אבא",
    "id": "רב נתן בר אבא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב סמא",
    "id": "רב סמא",
-   "times": 3,
-   "code": "A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב ענן בר תחליפא",
    "id": "רב ענן בר תחליפא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב פפא בר רב אחא בר אדא",
    "id": "רב פפא בר אחא בר אדא",
-   "times": 3,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב פפא סבא",
    "id": "רב פפא סבא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רב רחבה",
@@ -9993,11 +9527,7 @@
   {
    "name": "רב שמואל בר זוטרא",
    "id": "רב שמואל בר זוטרא",
-   "times": 3,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רבא בר אהינא",
@@ -10022,11 +9552,7 @@
   {
    "name": "רבא בר רב אדא",
    "id": "רבא בר אדא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רבה בר אבהו",
@@ -10046,11 +9572,7 @@
   {
    "name": "רבה בר לימא",
    "id": "רבא בר לימא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רבה בר תחליפא",
@@ -10060,11 +9582,7 @@
   {
    "name": "רבי אבא בר יעקב",
    "id": "רבי אבא בר יעקב",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי אבין בר חייא",
@@ -10243,11 +9761,7 @@
   {
    "name": "רבי יהודה בן גמליאל",
    "id": "רבי יהודא בר גמליאל",
-   "times": 3,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יהודה בר זבינא",
@@ -10304,20 +9818,12 @@
   {
    "name": "רבי יוחנן בן שאול",
    "id": "רבי יוחנן בר שאול",
-   "times": 3,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יונתן בן עמרם",
    "id": "רבי יונתן בר עמרם",
-   "times": 3,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יוסי בן זמרא",
@@ -10337,20 +9843,12 @@
   {
    "name": "רבי יוסי בן נהוראי",
    "id": "רבי יוסי בר נהוראי",
-   "times": 3,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יוסי בר אבא",
    "id": "רבי יוסי בר אבא",
-   "times": 3,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יוסי בר זבדא",
@@ -10360,11 +9858,7 @@
   {
    "name": "רבי יעקב בר אבא",
    "id": "רבי יעקב בר אבא",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "רבי יעקב בר בת",
@@ -10389,11 +9883,7 @@
   {
    "name": "רבי לוי בר לחמא",
    "id": "רבי לוי בר לחמא",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי מאיר בן פקועה",
@@ -10408,11 +9898,7 @@
   {
    "name": "רבי מתון",
    "id": "רבי מתון",
-   "times": 3,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי עוירא",
@@ -10493,11 +9979,7 @@
   {
    "name": "רבי שמעון בן שזורי",
    "id": "רבי שמעון בר שזורי",
-   "times": 3,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 3
   },
   {
    "name": "רבי שמעון בר נחמני",
@@ -10552,11 +10034,7 @@
   {
    "name": "רמי בר שמואל",
    "id": "רמי בר שמואל",
-   "times": 3,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 3
   },
   {
    "name": "שמעון הפקולי",
@@ -10766,11 +10244,7 @@
   {
    "name": "מר בר רב אחא בר רבא",
    "id": "מר בר אחא בר רבא",
-   "times": 2,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "מר בר רב נחמיה",
@@ -10840,11 +10314,7 @@
   {
    "name": "רב אחא בר ביזנא",
    "id": "רב אחא בר ביזנא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב אחא בר בר חנה",
@@ -10871,20 +10341,12 @@
   {
    "name": "רב אחא בר עולא",
    "id": "רב אחא בר עולא",
-   "times": 2,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב אחא בר פנחס",
    "id": "רב אחא בר פנחס",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב אחא בר פפא",
@@ -10894,20 +10356,12 @@
   {
    "name": "רב אחא בר רב אשי",
    "id": "רב אחא בר אשי",
-   "times": 2,
-   "code": "A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב אחא בר רב קטינא",
    "id": "רב אחא בר קטינא",
-   "times": 2,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב אחא בר רבה",
@@ -10978,11 +10432,7 @@
   {
    "name": "רב דימי בר שישנא",
    "id": "רב דימי בר שישנא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב הונא בר חנינא",
@@ -11081,11 +10531,7 @@
   {
    "name": "רב חנא בר יהודה",
    "id": "רב חנא בר יהודא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב חנא בר רב קטינא",
@@ -11105,11 +10551,7 @@
   {
    "name": "רב חנין בר רב ייבא",
    "id": "רב חנין בר ייבא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב חנינא בר שילא",
@@ -11129,11 +10571,7 @@
   {
    "name": "רב חנניה בר שילא",
    "id": "רב חנניא בר שילא",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב טובי",
@@ -11153,11 +10591,7 @@
   {
    "name": "רב יוסף בר אבדימי",
    "id": "רב יוסף בר אבדימי",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב יוסף בר אמי",
@@ -11177,11 +10611,7 @@
   {
    "name": "רב יוסף בר רב נחוניא",
    "id": "רב יוסף בר נחוניא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב יוסף בר רבה",
@@ -11223,11 +10653,7 @@
   {
    "name": "רב יימר סבא",
    "id": "רב יימר סבא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב ינאי",
@@ -11303,11 +10729,7 @@
   {
    "name": "רב מניומי בר חלקיה",
    "id": "רב מניומי בר חלקיא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב מנשיא בר יעקב",
@@ -11317,11 +10739,7 @@
   {
    "name": "רב מנשיא בר שגובלי",
    "id": "רב מנשיא בר שגובלי",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב משרשיא בר רב אידי",
@@ -11331,11 +10749,7 @@
   {
    "name": "רב נחומי בר אדא",
    "id": "רב נחומי בר אדא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב נחמן בר חסדא",
@@ -11373,11 +10787,7 @@
   {
    "name": "רב סמא בר רב אסי",
    "id": "רב סמא בר אסי",
-   "times": 2,
-   "code": "A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב סמא בר רבא",
@@ -11398,20 +10808,12 @@
   {
    "name": "רב עולא בר אבא",
    "id": "רב עולא בר אבא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב עינא סבא",
    "id": "רב עינא סבא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב עמרם בר ר\"ש בר אבא",
@@ -11421,20 +10823,12 @@
   {
    "name": "רב ענן בר חייא",
    "id": "רב ענן בר חייא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב פפא בר רב חנן",
    "id": "רב פפא בר חנן",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב רבא",
@@ -11453,29 +10847,17 @@
   {
    "name": "רב שמואל בר אידי",
    "id": "רב שמואל בר אידי",
-   "times": 2,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב שמואל בר בר חנה",
    "id": "רב שמואל בר בר חנא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב שמואל בר רבה בר בר חנה",
    "id": "רב שמואל בר רבא בר בר חנא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רב שמואל בר רבי אבהו",
@@ -11491,8 +10873,7 @@
    "kind": "savora",
    "place": [
     "bavel"
-   ],
-   "code": "A7"
+   ]
   },
   {
    "name": "רב שמעיה בר זירא",
@@ -11616,20 +10997,12 @@
   {
    "name": "רבה בר חנינא",
    "id": "רבא בר חנינא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רבה בר מתנה",
    "id": "רבא בר מתנא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רבה בר עופרן",
@@ -11679,11 +11052,7 @@
   {
    "name": "רבי אבא בר זוטרא",
    "id": "רבי אבא בר זוטרא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי אבא בר שמואל",
@@ -11723,11 +11092,7 @@
   {
    "name": "רבי אייבו בר נגרי",
    "id": "רבי אייבו בר נגרי",
-   "times": 2,
-   "code": "A3-A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי אליעזר בן דורדיא",
@@ -11861,11 +11226,7 @@
   {
    "name": "רבי אלעזר בר מניומי",
    "id": "רבי אלעזר בר מניומי",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רבי אלעזר בר רבי שמעון",
@@ -11952,11 +11313,7 @@
   {
    "name": "רבי הלל בר רבי שמואל בר נחמני",
    "id": "רבי הלל בר שמואל בר נחמן",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי חגי",
@@ -12014,11 +11371,7 @@
   {
    "name": "רבי חייא בר פפא",
    "id": "רבי חייא בר פפא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי חייא בר רב אשי",
@@ -12136,11 +11489,7 @@
   {
    "name": "רבי חנינא בר יוסף",
    "id": "רבי חנינא בר יוסף",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי חנינא בר רב איקא",
@@ -12165,11 +11514,7 @@
   {
    "name": "רבי יהודה בן לוי",
    "id": "רבי יהודא בר לוי",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יהודה בן נקוסא",
@@ -12232,11 +11577,7 @@
   {
    "name": "רבי יהודה בנו של רבן יוחנן בן זכאי",
    "id": "רבי יהודא בר יוחנן בר זכאי",
-   "times": 2,
-   "code": "T3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יהודה בר זבדי",
@@ -12246,11 +11587,7 @@
   {
    "name": "רבי יהודה בר חנינא",
    "id": "רבי יהודא בר חנינא",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יהודה בר ליואי",
@@ -12260,11 +11597,7 @@
   {
    "name": "רבי יהודה בר מספרתא",
    "id": "רבי יהודא בר מספרתא",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יהודה בר נחמני",
@@ -12285,11 +11618,7 @@
   {
    "name": "רבי יהודה בר שילא",
    "id": "רבי יהודא בר שילא",
-   "times": 2,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יהודה ברבי חנינא",
@@ -12325,11 +11654,7 @@
   {
    "name": "רבי יוחנן בן אלעזר",
    "id": "רבי יוחנן בר אלעזר",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יוחנן בן בתירא",
@@ -12359,11 +11684,7 @@
   {
    "name": "רבי יוסי בן יהושע",
    "id": "רבי יוסי בר יהושע",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יוסי בן יועזר איש צרידה",
@@ -12485,11 +11806,7 @@
   {
    "name": "רבי יעקב בר נחמני",
    "id": "רבי יעקב בר נחמן",
-   "times": 2,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יצחק איש כפר",
@@ -12515,11 +11832,7 @@
   {
    "name": "רבי יצחק בן פנחס",
    "id": "רבי יצחק בר פנחס",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי יצחק בר אדא",
@@ -12561,11 +11874,7 @@
   {
    "name": "רבי ישמעאל בן זירוד",
    "id": "רבי ישמעאל בר זירוד",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי ישמעאל בן פאבי",
@@ -12625,20 +11934,12 @@
   {
    "name": "רבי נתן בר טובי",
    "id": "רבי נתן בר טובי",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי עולא",
    "id": "רבי עולא",
-   "times": 2,
-   "code": "A5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי פנחס בן חמא",
@@ -12670,20 +11971,12 @@
   {
    "name": "רבי שמואל בר נדב",
    "id": "רבי שמואל בר נדב",
-   "times": 2,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי שמואל בר נתן",
    "id": "רבי שמואל בר נתן",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 2
   },
   {
    "name": "רבי שמעון בן איסי בן לקוניא",
@@ -12797,27 +12090,6 @@
    "code": "A3"
   },
   {
-   "name": "רבן גמליאל בר רבי",
-   "id": "רבן גמליאל ברבי",
-   "times": 2,
-   "wikipedia": {
-    "page": "רבן גמליאל ברבי",
-    "generation": "אמורא דור המעבר",
-    "revision": 42560250
-   },
-   "academy": "תנאי ארץ ישראל",
-   "sefaria": {
-    "topic": "rabban-gamliel",
-    "generation": "T3",
-    "same_scale": "תנא ב׳"
-   },
-   "kind": "amora",
-   "place": [
-    "eretz_yisrael"
-   ],
-   "code": "A0"
-  },
-  {
    "name": "רבנא נחמיה",
    "id": "רבנא נחמיא",
    "times": 2
@@ -12825,11 +12097,7 @@
   {
    "name": "רמי בר פפא",
    "id": "רמי בר פפא",
-   "times": 2,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 2
   },
   {
    "name": "שמואל בר רב יצחק",
@@ -12866,11 +12134,7 @@
   {
    "name": "אבא בר חמא",
    "id": "אבא בר חמא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "אבא בר חנן",
@@ -12992,11 +12256,7 @@
   {
    "name": "אביי בר הונא",
    "id": "אביי בר הונא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "אביי בר רבי אבהו",
@@ -13054,11 +12314,7 @@
   {
    "name": "אדא בר חבו",
    "id": "אדא בר חבו",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "איסי בן מנחם",
@@ -13520,11 +12776,7 @@
   {
    "name": "רב אדא בר חמא",
    "id": "רב אדא בר חמא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אדא בר נתן",
@@ -13539,11 +12791,7 @@
   {
    "name": "רב אדא בר רב אויא",
    "id": "רב אדא בר אויא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אדא בר רב איקא",
@@ -13613,11 +12861,7 @@
   {
    "name": "רב אחא בר חנא",
    "id": "רב אחא בר חנא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אחא בר עוא",
@@ -13664,11 +12908,7 @@
   {
    "name": "רב אחא בר רב אחא",
    "id": "רב אחא בר אחא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אחא בר רב איקא בר אחתיה",
@@ -13690,11 +12930,7 @@
   {
    "name": "רב אחא בר רב חייא",
    "id": "רב אחא בר חייא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אחא בר רב ייבא",
@@ -13741,11 +12977,7 @@
   {
    "name": "רב אחדבוי בר רב מתנה",
    "id": "רב אחדבוי בר מתנא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אחי ברבי חנינא",
@@ -13765,11 +12997,7 @@
   {
    "name": "רב אידי בר רב איקא",
    "id": "רב אידי בר איקא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אידי בר שישא",
@@ -13804,20 +13032,12 @@
   {
    "name": "רב איקא מפשרוניא",
    "id": "רב איקא מפשרוניא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אליקים",
    "id": "רב אליקים",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אמי בר אדא",
@@ -13827,20 +13047,12 @@
   {
    "name": "רב אסי בר חייא",
    "id": "רב אסי בר חייא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אסי בר חמא",
    "id": "רב אסי בר חמא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אסי ברבי חנינא",
@@ -13850,11 +13062,7 @@
   {
    "name": "רב אשי בר אבין",
    "id": "רב אשי בר אבין",
-   "times": 1,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב אשי מהגרוניא",
@@ -13879,11 +13087,7 @@
   {
    "name": "רב גדא",
    "id": "רב גדא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב גידל בר מנשה מבירי",
@@ -13893,20 +13097,12 @@
   {
    "name": "רב גידל דמן נרש",
    "id": "רב גידל דמן נרש",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב דימי בר אבא",
    "id": "רב דימי בר אבא",
-   "times": 1,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב דימי בר חמא",
@@ -13929,11 +13125,7 @@
   {
    "name": "רב דימי בר ליואי",
    "id": "רב דימי בר ליואי",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב דימי דמן חיפא",
@@ -13968,74 +13160,42 @@
   {
    "name": "רב הונא בר אחא",
    "id": "רב הונא בר אחא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר אידי",
    "id": "רב הונא בר אידי",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר אמי",
    "id": "רב הונא בר אמי",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר אשי",
    "id": "רב הונא בר אשי",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר ברכיה",
    "id": "רב הונא בר ברכיא",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר חלוב",
    "id": "רב הונא בר חלוב",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר ירמיה",
    "id": "רב הונא בר ירמיא",
-   "times": 1,
-   "code": "A2-A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר מניומי",
    "id": "רב הונא בר מניומי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר נירא",
@@ -14075,20 +13235,12 @@
   {
    "name": "רב הונא בר רב פנחס",
    "id": "רב הונא בר פנחס",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר רבא",
    "id": "רב הונא בר רבא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב הונא בר רבי יהושע",
@@ -14138,11 +13290,7 @@
   {
    "name": "רב הונא ציפוראה",
    "id": "רב הונא ציפוראא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב הינק",
@@ -14156,17 +13304,12 @@
    "kind": "amora / tanna",
    "place": [
     "eretz_yisrael"
-   ],
-   "code": "A3"
+   ]
   },
   {
    "name": "רב המנונא בר רב יוסף",
    "id": "רב המנונא בר יוסף",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב המנונא בר רבא מפשרוניא",
@@ -14176,11 +13319,7 @@
   {
    "name": "רב המנונא זוטא",
    "id": "רב המנונא זוטא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב זבדי",
@@ -14225,11 +13364,7 @@
   {
    "name": "רב חביבא בר רבא",
    "id": "רב חביבא בר רבא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חגי",
@@ -14256,11 +13391,7 @@
   {
    "name": "רב חזקיה",
    "id": "רב חזקיא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חייא אריכא",
@@ -14285,12 +13416,7 @@
   {
    "name": "רב חייא בר יהודה",
    "id": "רב חייא בר יהודא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב חייא בר עמרם",
@@ -14325,11 +13451,7 @@
   {
    "name": "רב חייא בר רב ייבא",
    "id": "רב חייא בר ייבא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חייא בר רב יצחק",
@@ -14344,11 +13466,7 @@
   {
    "name": "רב חייא בר רב מתנה",
    "id": "רב חייא בר מתנא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חייא בר רב נחמן",
@@ -14373,11 +13491,7 @@
   {
    "name": "רב חיננא בר יהודה",
    "id": "רב חיננא בר יהודא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חיננא בר רב כהנא",
@@ -14407,11 +13521,7 @@
   {
    "name": "רב חיננא סבא",
    "id": "רב חיננא סבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב חלקיה בר רב אויא",
@@ -14456,11 +13566,7 @@
   {
    "name": "רב חנין בר אשי",
    "id": "רב חנין בר אשי",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חנין בר ביזנא",
@@ -14480,11 +13586,7 @@
   {
    "name": "רב חנינא בר אבדימי",
    "id": "רב חנינא בר אבדימי",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חנינא בר כהנא",
@@ -14519,11 +13621,7 @@
   {
    "name": "רב חנינא בר רב קטינא",
    "id": "רב חנינא בר קטינא",
-   "times": 1,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חנן בר רב",
@@ -14533,29 +13631,17 @@
   {
    "name": "רב חנן בר רב קטינא",
    "id": "רב חנן בר קטינא",
-   "times": 1,
-   "code": "A3-A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חנן בר תחליפא",
    "id": "רב חנן בר תחליפא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חננא בר חייא",
    "id": "רב חננא בר חייא",
-   "times": 1,
-   "code": "A2-A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב חננא בר רב אידי",
@@ -14590,11 +13676,7 @@
   {
    "name": "רב טביומי בר קיסנא",
    "id": "רב טביומי בר קיסנא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב טבלא",
@@ -14624,11 +13706,7 @@
   {
    "name": "רב טובי בר רב נחמיה",
    "id": "רב טובי בר נחמיא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב טובי בר רב קטינא",
@@ -14648,11 +13726,7 @@
   {
    "name": "רב יהודה בר אביי",
    "id": "רב יהודא בר אביי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב יהודה בר אחותאי",
@@ -14662,11 +13736,7 @@
   {
    "name": "רב יהודה בר אידי",
    "id": "רב יהודא בר אידי",
-   "times": 1,
-   "code": "A2-A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יהודה בר אישתתא",
@@ -14691,12 +13761,7 @@
   {
    "name": "רב יהודה בר יצחק",
    "id": "רב יהודא בר יצחק",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב יהודה בר ישמעאל",
@@ -14763,11 +13828,7 @@
   {
    "name": "רב יהודה מהגרוניא",
    "id": "רב יהודא מהגרוניא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יהודה מנהרדעא",
@@ -14777,11 +13838,7 @@
   {
    "name": "רב יהושע בר אבא",
    "id": "רב יהושע בר אבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יונתן",
@@ -14822,11 +13879,7 @@
   {
    "name": "רב יוסי בר אבא",
    "id": "רב יוסי בר אבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יוסף בר דוסאי",
@@ -14836,11 +13889,7 @@
   {
    "name": "רב יוסף בר חבו",
    "id": "רב יוסף בר חבו",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב יוסף בר חנינא",
@@ -14855,11 +13904,7 @@
   {
    "name": "רב יוסף בר רב שמואל",
    "id": "רב יוסף בר שמואל",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יוסף בר רב שמעיה",
@@ -14884,11 +13929,7 @@
   {
    "name": "רב ייבא בר יוסי",
    "id": "רב ייבא בר יוסי",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יימר בר ר'",
@@ -14908,20 +13949,12 @@
   {
    "name": "רב יימר מדפתי",
    "id": "רב יימר מדפתי",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יעקב בר אבוה",
    "id": "רב יעקב בר אבוא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יעקב בר אחא",
@@ -14941,11 +13974,7 @@
   {
    "name": "רב יעקב בר רב אחא בר יעקב",
    "id": "רב יעקב בר אחא בר יעקב",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יצחק בן אלעזר",
@@ -14984,11 +14013,7 @@
   {
    "name": "רב יצחק בר בר חנה",
    "id": "רב יצחק בר בר חנא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב יצחק בר גיורי",
@@ -15102,20 +14127,12 @@
   {
    "name": "רב כהנא בר רב חיננא סבא",
    "id": "רב כהנא בר חיננא סבא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב כהנא בר רב נחוניא",
    "id": "רב כהנא בר נחוניא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב כהנא בר רב נחמיה",
@@ -15125,11 +14142,7 @@
   {
    "name": "רב כהנא בר רב נתן",
    "id": "רב כהנא בר נתן",
-   "times": 1,
-   "code": "A5-A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב מישא",
@@ -15139,11 +14152,7 @@
   {
    "name": "רב מנחם איש כפר",
    "id": "רב מנחם איש כפר",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב מני",
@@ -15190,11 +14199,7 @@
   {
    "name": "רב מרי בר אבוה",
    "id": "רב מרי בר אבוא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב מרי בר איסור",
@@ -15209,11 +14214,7 @@
   {
    "name": "רב מרי בר חמא",
    "id": "רב מרי בר חמא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב מרי בר מר",
@@ -15228,11 +14229,7 @@
   {
    "name": "רב מרי בר רב ביזנא",
    "id": "רב מרי בר ביזנא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב מרי בר רב הונא בר רבי ירמיה בר אבא",
@@ -15257,11 +14254,7 @@
   {
    "name": "רב משרשיא בר רב אמי",
    "id": "רב משרשיא בר אמי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב משרשיא בר רב דימי",
@@ -15306,11 +14299,7 @@
   {
    "name": "רב נחמיה בר רב יהושע",
    "id": "רב נחמיא בר יהושע",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב נחמן בן עמרם",
@@ -15335,21 +14324,12 @@
   {
    "name": "רב נחמן בר אושעיא",
    "id": "רב נחמן בר אושעיא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב נחמן בר אושפזתי",
    "id": "רב נחמן בר אושפזתי",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב נחמן בר אמי",
@@ -15435,11 +14415,7 @@
   {
    "name": "רב נתן בר אבין",
    "id": "רב נתן בר אבין",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב נתן בר אסיא",
@@ -15464,11 +14440,7 @@
   {
    "name": "רב סמא בר רב ייבא",
    "id": "רב סמא בר ייבא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב סמא בר רב ירמיה",
@@ -15478,20 +14450,12 @@
   {
    "name": "רב סמא בר רב מרי",
    "id": "רב סמא בר מרי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב סמא בר רב משרשיא",
    "id": "רב סמא בר משרשיא",
-   "times": 1,
-   "code": "A6",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב סמא בר רקתא",
@@ -15506,11 +14470,7 @@
   {
    "name": "רב עוירא סבא",
    "id": "רב עוירא סבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב עולא בר רב אידי",
@@ -15535,11 +14495,7 @@
   {
    "name": "רב ענן בר רבא",
    "id": "רב ענן בר רבא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב פנחס בר אמי",
@@ -15549,11 +14505,7 @@
   {
    "name": "רב פנחס בר רב חסדא",
    "id": "רב פנחס בר חסדא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב פנחס בר רב מרי",
@@ -15573,29 +14525,17 @@
   {
    "name": "רב פפא בר רב חנין",
    "id": "רב פפא בר חנין",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב פפא בר רב יוסף",
    "id": "רב פפא בר יוסף",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב פפא בר רב נחמן",
    "id": "רב פפא בר נחמן",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב רמי",
@@ -15605,20 +14545,12 @@
   {
    "name": "רב שייא",
    "id": "רב שייא",
-   "times": 1,
-   "code": "A7",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שילא בר אבינא",
    "id": "רב שילא בר אבינא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שימי בר אבא",
@@ -15633,11 +14565,7 @@
   {
    "name": "רב שימי בר אדא",
    "id": "רב שימי בר אדא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שימי בר אשי מהגרוניא",
@@ -15647,20 +14575,12 @@
   {
    "name": "רב שימי בר זירי",
    "id": "רב שימי בר זירי",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שימי בר חזקיה",
    "id": "רב שימי בר חזקיא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שימי בר חייא בר בריה",
@@ -15731,11 +14651,7 @@
   {
    "name": "רב שמואל בר ייבא",
    "id": "רב שמואל בר ייבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רב שמואל בר יעקב",
@@ -15745,11 +14661,7 @@
   {
    "name": "רב שמואל בר מרתא",
    "id": "רב שמואל בר מרתא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שמואל בר נחמן",
@@ -15800,29 +14712,17 @@
   {
    "name": "רב שמואל בר רב קטינא",
    "id": "רב שמואל בר קטינא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שמואל בר שבא",
    "id": "רב שמואל בר שבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שמואל בר שימי",
    "id": "רב שמואל בר שימי",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב שמואל מדפתי",
@@ -15832,11 +14732,7 @@
   {
    "name": "רב שמעון בר זירא",
    "id": "רב שמעון בר זירא",
-   "times": 1,
-   "code": "A5",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב ששת בר רב יהושע",
@@ -15866,11 +14762,7 @@
   {
    "name": "רב תחליפא בר אבינא",
    "id": "רב תחליפא בר אבינא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רב תחליפא בר גזא",
@@ -15910,11 +14802,7 @@
   {
    "name": "רבא בר אבא",
    "id": "רבא בר אבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבא בר אבוה",
@@ -16112,20 +15000,12 @@
   {
    "name": "רבא בר שירא",
    "id": "רבא בר שירא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבא בר שרשום",
    "id": "רבא בר שרשום",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבא בר תחליפא",
@@ -16187,11 +15067,7 @@
   {
    "name": "רבה בר ברונא",
    "id": "רבא בר ברונא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבה בר זבדא",
@@ -16253,8 +15129,7 @@
    "kind": "savora",
    "place": [
     "bavel"
-   ],
-   "code": "A2"
+   ]
   },
   {
    "name": "רבה בר יוסף בר חמא",
@@ -16446,11 +15321,7 @@
   {
    "name": "רבי אבא דמן חיפא",
    "id": "רבי אבא דמן חיפא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אבא דמן קסרי",
@@ -16538,11 +15409,7 @@
   {
    "name": "רבי אבין בר רב אחא",
    "id": "רבי אבין בר אחא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אבין בר רב הונא",
@@ -16572,11 +15439,7 @@
   {
    "name": "רבי אדא בר פפא",
    "id": "רבי אדא בר פפא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אדא דמן יפו",
@@ -16621,12 +15484,7 @@
   {
    "name": "רבי אחא בר אבא בר אחא",
    "id": "רבי אחא בר אבא בר אחא",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אחא בר אדא",
@@ -16641,11 +15499,7 @@
   {
    "name": "רבי אחא בר רב נחמן",
    "id": "רבי אחא בר נחמן",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אחא ברבי יאשיה",
@@ -16730,11 +15584,7 @@
   {
    "name": "רבי אליעזר בן מלאי",
    "id": "רבי אליעזר בר מלאי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אליעזר בן פדת",
@@ -16750,11 +15600,8 @@
     "generation": "A5",
     "same_scale": "אמורא ה׳"
    },
-   "kind": "tanna",
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "kind": "amora",
+   "code": "A5"
   },
   {
    "name": "רבי אליעזר בר שמעון",
@@ -16878,11 +15725,7 @@
   {
    "name": "רבי אלעזר דמן ננוה",
    "id": "רבי אלעזר דמן ננוא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אלעזר דמן רומה",
@@ -16922,11 +15765,7 @@
   {
    "name": "רבי אמי בר חייא",
    "id": "רבי אמי בר חייא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי אמי בר מתנה",
@@ -16946,11 +15785,7 @@
   {
    "name": "רבי אסי בר חנינא",
    "id": "רבי אסי בר חנינא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ביבי",
@@ -17213,11 +16048,7 @@
   {
    "name": "רבי חלפתא דמן הונא",
    "id": "רבי חלפתא דמן הונא",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי חמא בר אושעיא",
@@ -17272,20 +16103,12 @@
   {
    "name": "רבי חנא בר שאינה",
    "id": "רבי חנא בר שאינא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי חנילאי",
    "id": "רבי חנילאי",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי חנילאי בר אידי",
@@ -17371,11 +16194,7 @@
   {
    "name": "רבי חנן בן פיטום",
    "id": "רבי חנן בר פיטום",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי חנן בר מולדה",
@@ -17422,9 +16241,25 @@
    ]
   },
   {
-   "name": "רבי חנניה בנו של רבן",
-   "id": "רבי חנניא בר",
-   "times": 1
+   "name": "רבי חנניה בנו של רבן גמליאל",
+   "id": "רבי חנינא בן גמליאל",
+   "times": 1,
+   "wikipedia": {
+    "page": "רבי חנינא בן גמליאל",
+    "generation": "תנא ג׳–ד׳",
+    "revision": 42278782
+   },
+   "active": "ארץ ישראל",
+   "sefaria": {
+    "topic": "rabbi-hanina-b-gamliel",
+    "generation": "T4",
+    "same_scale": "תנא ג׳"
+   },
+   "kind": "tanna",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "T3-T4"
   },
   {
    "name": "רבי חנניה בר מניומי",
@@ -17474,11 +16309,7 @@
   {
    "name": "רבי יהודה בן יאיר",
    "id": "רבי יהודא בר יאיר",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בן נורי",
@@ -17488,11 +16319,7 @@
   {
    "name": "רבי יהודה בן נחמיה",
    "id": "רבי יהודא בר נחמיא",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בן נחמני",
@@ -17513,29 +16340,17 @@
   {
    "name": "רבי יהודה בן ספרא",
    "id": "רבי יהודא בר ספרא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בן רבי שמעון",
    "id": "רבי יהודא בר שמעון",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בן שילא",
    "id": "רבי יהודא בר שילא",
-   "times": 1,
-   "code": "A4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בן שמעון",
@@ -17565,11 +16380,7 @@
   {
    "name": "רבי יהודה בר אמי",
    "id": "רבי יהודא בר אמי",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בר ביזנא",
@@ -17584,11 +16395,7 @@
   {
    "name": "רבי יהודה בר מערבא",
    "id": "רבי יהודא בר מערבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בר ר\"ש בן פזי",
@@ -17628,11 +16435,7 @@
   {
    "name": "רבי יהודה בר רבי שמעון",
    "id": "רבי יהודא בר שמעון",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה בר שילת",
@@ -17710,11 +16513,7 @@
   {
    "name": "רבי יהודה ברבי שמעון",
    "id": "רבי יהודא בר שמעון",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהודה נפחא",
@@ -17744,11 +16543,7 @@
   {
    "name": "רבי יהושע בן עוזאה",
    "id": "רבי יהושע בר עוזאא",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יהושע בן פתר",
@@ -17861,20 +16656,12 @@
   {
    "name": "רבי יונתן בן יוסי בן לקוניא",
    "id": "רבי יונתן בר יוסי בר לקוניא",
-   "times": 1,
-   "code": "T6",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יונתן בן עכינאי",
    "id": "רבי יונתן בר עכינאי",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יונתן בן עסמיי",
@@ -18016,11 +16803,7 @@
   {
    "name": "רבי יוסי בר אבהו",
    "id": "רבי יוסי בר אבהו",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יוסי בר אסיין",
@@ -18030,11 +16813,7 @@
   {
    "name": "רבי יוסי בר הונא",
    "id": "רבי יוסי בר הונא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יוסי בר זבילא",
@@ -18054,11 +16833,7 @@
   {
    "name": "רבי יוסי בר נתן",
    "id": "רבי יוסי בר נתן",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יוסי בר קיסמא",
@@ -18108,11 +16883,7 @@
   {
    "name": "רבי יוסי ברבי אלעזר ברבי שמעון",
    "id": "רבי יוסי בר אלעזר בר שמעון",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יוסי ברבי רצונך",
@@ -18172,11 +16943,7 @@
   {
    "name": "רבי ינאי בר רבי ינאי סבא",
    "id": "רבי ינאי בר ינאי סבא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ינאי בר רבי ישמעאל",
@@ -18268,11 +17035,7 @@
   {
    "name": "רבי יצחק בן חלוב",
    "id": "רבי יצחק בר חלוב",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי יצחק בן חקלא",
@@ -18428,29 +17191,17 @@
   {
    "name": "רבי ישמעאל בן יהוצדק",
    "id": "רבי ישמעאל בר יהוצדק",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ישמעאל בן יעקב דמן צור",
    "id": "רבי ישמעאל בר יעקב דמן צור",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ישמעאל בן לוגא",
    "id": "רבי ישמעאל בר לוגא",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ישמעאל בן סתריאל",
@@ -18481,11 +17232,7 @@
   {
    "name": "רבי ישמעאל בנו של רבי אלעזר בן עזריה",
    "id": "רבי ישמעאל בר אלעזר בר עזריא",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ישמעאל בנו של רבי יהודה בן ברוקה",
@@ -18495,12 +17242,7 @@
   {
    "name": "רבי ישמעאל בר אבא",
    "id": "רבי ישמעאל בר אבא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "bavel",
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ישמעאל בר אלישע",
@@ -18620,11 +17362,7 @@
   {
    "name": "רבי מנחם ברבי סימאי",
    "id": "רבי מנחם בר סימאי",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי מני דמן צור",
@@ -18634,11 +17372,7 @@
   {
    "name": "רבי נחום בר פפא",
    "id": "רבי נחום בר פפא",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי נחומי",
@@ -18653,11 +17387,7 @@
   {
    "name": "רבי נחוניא הגדול",
    "id": "רבי נחוניא הגדול",
-   "times": 1,
-   "code": "T4",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי נחמיה בר רבי חנילאי",
@@ -18677,20 +17407,12 @@
   {
    "name": "רבי נתן בן אבישלום",
    "id": "רבי נתן בר אבישלום",
-   "times": 1,
-   "code": "T5",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי נתן בן עמרם",
    "id": "רבי נתן בר עמרם",
-   "times": 1,
-   "code": "A1",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי נתן בר אבא",
@@ -18782,11 +17504,7 @@
   {
    "name": "רבי צדוק בן חלוקה",
    "id": "רבי צדוק בר חלוקא",
-   "times": 1,
-   "code": "A1-A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי ראובן",
@@ -18861,11 +17579,7 @@
   {
    "name": "רבי שמואל בר רבי יוסי",
    "id": "רבי שמואל בר יוסי",
-   "times": 1,
-   "code": "T6",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי שמואל בר רבי יצחק",
@@ -18915,11 +17629,7 @@
   {
    "name": "רבי שמעון בן בתירא",
    "id": "רבי שמעון בר בתירא",
-   "times": 1,
-   "code": "T3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי שמעון בן חנניה",
@@ -18939,11 +17649,7 @@
   {
    "name": "רבי שמעון בן יעקב דמן צור",
    "id": "רבי שמעון בר יעקב דמן צור",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי שמעון בן לוי",
@@ -18963,11 +17669,7 @@
   {
    "name": "רבי שמעון בן קיסמא",
    "id": "רבי שמעון בר קיסמא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבי שמעון בן רבי יוסי בן לקוניא",
@@ -19239,11 +17941,7 @@
   {
    "name": "רבי תנחום דמן פרוד",
    "id": "רבי תנחום דמן פרוד",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבין בר אבא",
@@ -19273,11 +17971,7 @@
   {
    "name": "רבין בר רב חסדא",
    "id": "רבין בר חסדא",
-   "times": 1,
-   "code": "A3",
-   "place": [
-    "eretz_yisrael"
-   ]
+   "times": 1
   },
   {
    "name": "רבין בר שבא",
@@ -19292,11 +17986,7 @@
   {
    "name": "רבינא בר סילא",
    "id": "רבינא בר סילא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רבינא בר קיסי",
@@ -19314,9 +18004,25 @@
    "times": 1
   },
   {
-   "name": "רבן גמליאל ברבי כרשב\"ג",
-   "id": "רבן גמליאל בר כרשב\"ג",
-   "times": 1
+   "name": "רבן גמליאל בנו של רבי",
+   "id": "רבן גמליאל ברבי",
+   "times": 1,
+   "wikipedia": {
+    "page": "רבן גמליאל ברבי",
+    "generation": "אמורא דור המעבר",
+    "revision": 42560250
+   },
+   "academy": "תנאי ארץ ישראל",
+   "sefaria": {
+    "topic": "rabban-gamliel-b-rabbi-(iii)",
+    "generation": "TA",
+    "same_scale": "אמורא דור המעבר"
+   },
+   "kind": "amora",
+   "place": [
+    "eretz_yisrael"
+   ],
+   "code": "A0"
   },
   {
    "name": "רבן יוחנן בן מתיא",
@@ -19361,11 +18067,7 @@
   {
    "name": "רמי בר רב יהודה",
    "id": "רמי בר יהודא",
-   "times": 1,
-   "code": "A2",
-   "place": [
-    "bavel"
-   ]
+   "times": 1
   },
   {
    "name": "רמי בר רבי ייבא",
