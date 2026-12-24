@@ -14,7 +14,7 @@ One JSON file for each masechta, one label on a line. In each perek (`perakim`):
 | List | What it holds |
 |---|---|
 | `types` | `type`: `statement`, `question`, `answer`, `kushya` (קושיא), `terutz` (תירוץ), `proof` (ראיה). `kind`: the finer kind, below. `status: hava_amina`: an initial suggestion |
-| `aggadah` | Stretches of aggadah, each as one piece (the types inside it are also in `types`) |
+| `aggadah` | Stretches of aggadah, each as one piece (the types inside it are also in `types`). `sure`: the Ein Yaakov prints it; the others go on from such a piece |
 | `marks` | The closing words `teiku` (תיקו) and `tiyuvta` (תיובתא) |
 | `sources` | `source`: `mishnah`, `beraisa`, `memra`, `gemara` (סתמא דגמרא). A beraisa has `parallels`: similar wording found in the Tosefta, Mechilta, Sifra, Sifrei or Yerushalmi, with the place. `by: reference`: the place is one that a scholar or Mesoras HaShas names for that page, and the wording there was found alike; `by: wording`: found by the wording alone |
 | `pesukim` | Pesukim quoted |
@@ -47,8 +47,8 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 
 | | Right |
 |---|---|
-| Type | 90% |
-| Type, where it says it is sure | 95% |
+| Type | 89% |
+| Type, where it says it is sure (9 passages in 10) | 93% |
 | Where a passage begins | 94% |
 | Source (by words) | 92% |
 | Kind (measured on 220 of the passages) | 86% |
@@ -59,19 +59,22 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 - Sages: on 173 names in a blind test, 94% found and rightly identified; of the "sure" ones 99%.
 - A **parallel** is similar wording, not proof that it is the very beraisa. Of the "sure" ones about 9 in 10 were real; of the others about half.
   An empty list means only that the program found none.
-- Aggadah: checked only by looking at a sample. A story with no aggadic saying near it is not marked, since the program cannot tell it
-  from a case that came before a dayan; it has the kind `maaseh`.
+- Aggadah follows the Ein Yaakov, which in Berachos has some halacha too. A story it does not print has the kind `maaseh`.
 
 ## In numbers
 
-104,942 passages (67% sure; 8,423 gone over by an AI reader), 887 stretches of aggadah, 84,361 names of sages
-(95% with a generation), 17,178 pesukim, 11,076 beraisos, 6,096 of them with a sure parallel.
+105,149 passages (88% sure, 89% of the Gemara's words; 8,423 gone over by an AI reader), 3,705 stretches of aggadah (2,866 of them sure),
+84,361 names of sages (95% with a generation), 17,178 pesukim, 11,154 beraisos, 6,137 of them with a sure parallel.
+
+Version 1.3 (2026-12-24): `sure` in `types` now means at least 80% sure on average over the passage (before: 90% of every word), so
+that most of a page can be coloured; aggadah now follows the Ein Yaakov; all the types and sources were made anew.
 
 ## Made with
 
 - The text: Wikisource's Talmud Bavli (CC BY-SA), from Sefaria.
 - The program: Dicta's BEREL 3.0 language model (Apache 2.0), taught on our reviewed pages, with hints from existing study aids; none of
   their words are here.
+- Aggadah: the text of the Ein Yaakov (Daat, public domain), from Sefaria's library.
 - Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision in `sages.json`) and Sefaria's topics; for about 330 lesser-known sages, facts learned from the
   Rabbinic Citation Network (Satlow and Sperling) and checked against the sages beside them in the Gemara.
 - Where to look for parallels: Mesoras HaShas and other links in Sefaria's library, Lieberman's Masoret HaTosefta and Tosefta Kifshutah (CC BY), and a
