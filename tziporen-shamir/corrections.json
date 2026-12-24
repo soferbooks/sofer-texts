@@ -1,0 +1,255 @@
+{
+ "book": "Tziporen Shamir",
+ "he_book": "צפורן שמיר",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Tziporen Shamir 4:26",
+   "text": "וענייה ברכו",
+   "fix": "ועניית ברכו",
+   "evidence": "the old print has ועניית, as in 4.49"
+  },
+  {
+   "place": "Tziporen Shamir 4:57",
+   "text": "ומצותינו ולימודיו",
+   "fix": "ומצותינו ולימודינו",
+   "evidence": "\"our\", as the three words before it"
+  },
+  {
+   "place": "Tziporen Shamir 4:57",
+   "text": "נתפזרו על בין הקליפות",
+   "fix": "נתפזרו על ידינו בין הקליפות",
+   "evidence": "the old print has נתפזרו ע״י בין; our text lost the י"
+  },
+  {
+   "place": "Tziporen Shamir 11:1",
+   "text": "התעוררות קדוש",
+   "fix": "התעוררות קדושה",
+   "evidence": "the other print: קדושה"
+  },
+  {
+   "place": "Tziporen Shamir 15:1",
+   "text": "עמו",
+   "fix": "עצמו",
+   "evidence": "another print has עצמו, and so the sense"
+  },
+  {
+   "place": "Tziporen Shamir 40:1",
+   "text": "בתפלה י״ח",
+   "fix": "בתפלת י״ח",
+   "evidence": "another print has בתפלת"
+  },
+  {
+   "place": "Tziporen Shamir 41:1",
+   "text": "קמי כלא",
+   "fix": "קמיה כלא",
+   "evidence": "as in 4.4, the words of the Zohar"
+  },
+  {
+   "place": "Tziporen Shamir 42:1",
+   "text": "שבועות שוא",
+   "fix": "שבועת שוא",
+   "evidence": "the old print has שבועת, and so אחת דוחה"
+  },
+  {
+   "place": "Tziporen Shamir 52:1",
+   "text": "וכל פעל נפש",
+   "fix": "וכל בעל נפש",
+   "evidence": "another print has בעל, and so the sense"
+  },
+  {
+   "place": "Tziporen Shamir 68:1",
+   "text": "כמנהג רבינו האר״י",
+   "fix": "כמנהג רבינו האר״י זכר צדיק לברכה",
+   "evidence": "the old print has זצ״ל, lost in our text"
+  },
+  {
+   "place": "Tziporen Shamir 69:2",
+   "text": "קמח סלה",
+   "fix": "קמח סלת",
+   "evidence": "another print has סלת, the words of Genesis 18:6"
+  },
+  {
+   "place": "Tziporen Shamir 81:1",
+   "text": "נתאב ונאלח",
+   "fix": "נתעב ונאלח",
+   "evidence": "the old print has נתעב, the words of Job 15:16"
+  },
+  {
+   "place": "Tziporen Shamir 111:1",
+   "text": "ולו יחם",
+   "fix": "ולא יחם",
+   "evidence": "the old print has ולא, as the verse"
+  },
+  {
+   "place": "Tziporen Shamir 125:2",
+   "text": "שבת פיזר ענוה",
+   "fix": "שבת פיזור ענוה",
+   "evidence": "the old print has פיזור, a noun like the other two, and 127 opens with it"
+  },
+  {
+   "place": "Tziporen Shamir 147:1",
+   "text": "ואמר שירה",
+   "fix": "ואומר שירה",
+   "evidence": "the old print has ואומר"
+  },
+  {
+   "place": "Tziporen Shamir 156:2",
+   "text": "וארוממנהו",
+   "fix": "וארממנהו",
+   "evidence": "the verse, Exodus 15:2, is written without a vav"
+  },
+  {
+   "place": "Tziporen Shamir 159:1",
+   "text": "ממדה אכזריות",
+   "fix": "ממדת אכזריות",
+   "evidence": "the other print has ממדת, and the sense needs it"
+  },
+  {
+   "place": "Tziporen Shamir 165:1",
+   "text": "אוי לא אוי",
+   "fix": "אוי לו אוי",
+   "evidence": "a slip for לו: \"woe to him, woe to his soul\""
+  },
+  {
+   "place": "Tziporen Shamir 173:1",
+   "text": "בעת המחלוקה",
+   "fix": "בעת המחלוקת",
+   "evidence": "the old print has המחלוקת; המחלוקה is not a word"
+  },
+  {
+   "place": "Tziporen Shamir 187:1",
+   "text": "לאקריב להו",
+   "fix": "דאקריב להו",
+   "evidence": "the old print has דאקריב, \"that he has offered\"; the Zohar: קרבנא דפלניא דקריב"
+  },
+  {
+   "place": "Tziporen Shamir 203:1",
+   "text": "ודמו החלו עולין",
+   "fix": "ודמו כאלו עולין",
+   "evidence": "the old print has כאלו, \"as if\"; החלו is a slip"
+  },
+  {
+   "place": "Tziporen Shamir 206:2",
+   "text": "ואם מאולי לא",
+   "fix": "ואם אולי לא",
+   "evidence": "the old print has אולי"
+  },
+  {
+   "place": "Tziporen Shamir 206:5",
+   "text": "וחבט",
+   "fix": "והבט",
+   "evidence": "a slip: the same prayer in the Edot HaMizrach machzor has והבט באפרו"
+  },
+  {
+   "place": "Tziporen Shamir 206:5",
+   "text": "וכל מדות רעות",
+   "fix": "וכל גזרות רעות",
+   "evidence": "the old print has גזירות, and the sense needs it: evil decrees are turned to good"
+  },
+  {
+   "place": "Tziporen Shamir 206:14",
+   "text": "זרע אהובך אברהם",
+   "fix": "זרע אהוביך אברהם",
+   "evidence": "the old print has אהוביך, of the three fathers"
+  },
+  {
+   "place": "Tziporen Shamir 206:16",
+   "text": "שיר למעלות",
+   "fix": "שיר המעלות",
+   "evidence": "Psalms 130:1; the other print has המעלות"
+  },
+  {
+   "place": "Tziporen Shamir 206:20",
+   "text": "דתיבה",
+   "fix": "לתיבה",
+   "evidence": "the other print and Siddur Sefard (Hakafot 7) have לתיבה"
+  },
+  {
+   "place": "Tziporen Shamir 206:28",
+   "text": "לתהלה לשם",
+   "fix": "לתהלה ולשם",
+   "evidence": "the old print has ולשם, and so the pasuk"
+  },
+  {
+   "place": "Tziporen Shamir 206:35",
+   "text": "הדומות",
+   "fix": "הרומזת",
+   "evidence": "as in all the other hakafot; Siddur Sefard (Hakafot 67) has הרומזת here"
+  },
+  {
+   "place": "Tziporen Shamir 206:35",
+   "text": "ותזכנו שלא נלך",
+   "fix": "ותזכנו לכבוד התורה ולומדיה ולהחזיק ולאמץ ברכים כושלות הני ברכי דרבנן דשלהי ותזכנו שלא נלך",
+   "evidence": "a line of the old print, skipped in ours between the two ותזכנו"
+  },
+  {
+   "place": "Tziporen Shamir 206:37",
+   "text": "עדות יסוד",
+   "fix": "ערות יסוד",
+   "evidence": "Habakkuk 3:13; the other print has ערות"
+  },
+  {
+   "place": "Tziporen Shamir 206:38",
+   "text": "סור מדע",
+   "fix": "סור מרע",
+   "evidence": "Psalms 34:15; the other print has מרע"
+  },
+  {
+   "place": "Tziporen Shamir 206:43",
+   "text": "בהעלתינו על לבנינו",
+   "fix": "בהעלתינו על לבבינו",
+   "evidence": "\"bringing up on the heart\"; Siddur Sefard (Hakafot 98) has לבבנו"
+  },
+  {
+   "place": "Tziporen Shamir 206:45",
+   "text": "וישוב הכל לאיתנו ולא ידח",
+   "fix": "וישוב הכל לאיתנו הראשון ולא ידח",
+   "evidence": "a word skipped: the other print has it"
+  },
+  {
+   "place": "Tziporen Shamir 210:2",
+   "text": "חרצי משתיירין",
+   "fix": "חרצי משתריין",
+   "evidence": "Daniel 5:6, משתרין; two letters changed places"
+  },
+  {
+   "place": "Tziporen Shamir 211:1",
+   "text": "מידי זכרה",
+   "fix": "מידי זכרך",
+   "evidence": "the Rosh's words as Reshit Chochmah (Gate of Fear 12) quotes them: מידי זכרך"
+  },
+  {
+   "place": "Tziporen Shamir 213:1",
+   "text": "אלמלא",
+   "fix": "אלמא",
+   "evidence": "\"thus we see\"; אלמלא (\"were it not\") gives no sense here"
+  },
+  {
+   "place": "Tziporen Shamir 214:1",
+   "text": "הבריות",
+   "fix": "הברית",
+   "evidence": "Reshit Chochmah there (Gate of Fear 5:27) speaks of the blemish of the covenant, not of people"
+  },
+  {
+   "place": "Tziporen Shamir 215:1",
+   "text": "אפר",
+   "fix": "אחר",
+   "evidence": "the other print; \"pursue after the Torah\""
+  },
+  {
+   "place": "Tziporen Shamir 218:3",
+   "text": "ששת ימי השבוע",
+   "fix": "ששת ימי השבוע ימי אב״ג להשאיר הארה משבת שעברה וימי דה״ו להכנת הארה משבת הבאה",
+   "evidence": "a line of the old print, skipped in ours; it explains the \"three and three\""
+  },
+  {
+   "place": "Tziporen Shamir 218:4",
+   "text": "כמו הנחש",
+   "fix": "כמו הנפש",
+   "evidence": "the other print; \"body like nefesh and ruach\", as he has just said"
+  }
+ ]
+}

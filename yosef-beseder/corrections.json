@@ -1,0 +1,51 @@
+{
+ "book": "Yosef BeSeder",
+ "he_book": "יוסף בסדר",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Yosef BeSeder 1:9",
+   "text": "כאשרי יחלנו",
+   "fix": "כאשר יחלנו",
+   "evidence": "a yod doubled in print: the pasuk, Tehillim 33:22"
+  },
+  {
+   "place": "Yosef BeSeder 2:6",
+   "text": "אם נתחייבו בהם",
+   "fix": "אם נתחייבנו בהם",
+   "evidence": "a nun dropped: \"ואם נתחייבנו חטאת\" in the like prayer, Moreh BeEtzba 175 and Sansan LeYair 1:5"
+  },
+  {
+   "place": "Yosef BeSeder 2:16",
+   "text": "ופצנו והצלנו",
+   "fix": "ופצנו והצילנו",
+   "evidence": "\"ופצנו והצילנו\" in the like prayer, Kaf Achat 21:4"
+  },
+  {
+   "place": "Yosef BeSeder 2:16",
+   "text": "ותנא לפניך",
+   "fix": "ותבא לפניך",
+   "evidence": "nun for beit, letters this print mixes: \"תבא לפניך\""
+  },
+  {
+   "place": "Yosef BeSeder 2:16",
+   "text": "חום ורחם",
+   "fix": "חוס ורחם",
+   "evidence": "final mem for samech: \"ותחוס ותרחם\" in the like prayer, Kaf Achat 21:4"
+  },
+  {
+   "place": "Yosef BeSeder 2:16",
+   "text": "מ״ציל פ״ודה",
+   "fix": "מ״ציל י״שר פ״ודה",
+   "evidence": "the Name רח״ש תמי״ף beside it needs the yod; the same prayer in Kaf Achat 4:3 and 6:2 has מציל ישר פודה"
+  },
+  {
+   "place": "Yosef BeSeder 4:2",
+   "text": "והצלחנו",
+   "fix": "והצלתנו",
+   "evidence": "chet for tav: \"You saved us,\" beside \"ומלטתנו\""
+  }
+ ]
+}

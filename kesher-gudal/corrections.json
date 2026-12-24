@@ -1,0 +1,159 @@
+{
+ "book": "Kesher Gudal",
+ "he_book": "קשר גודל",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Kesher Gudal 6:1",
+   "text": "הוא ימין לעשות",
+   "fix": "הוא יכוין לעשות",
+   "evidence": "the old print (page 129 of the scan) has יכוין clearly; כו was read as מ"
+  },
+  {
+   "place": "Kesher Gudal 7:1",
+   "text": "יראוך עם שמש",
+   "fix": "ייראוך עם שמש",
+   "evidence": "as the pasuk"
+  },
+  {
+   "place": "Kesher Gudal 7:20",
+   "text": "ברוב חסדך אבא ביתך",
+   "fix": "ברב חסדך אבוא ביתך",
+   "evidence": "as the pasuk"
+  },
+  {
+   "place": "Kesher Gudal 7:20",
+   "text": "שיכנס בבית",
+   "fix": "שנכנס בבית",
+   "evidence": "the old print has שנכנס, \"after he has entered\""
+  },
+  {
+   "place": "Kesher Gudal 7:22",
+   "text": "ומחבר",
+   "fix": "ומחזיק ברכה",
+   "evidence": "printed ומחבר for his usual ומחב״ר"
+  },
+  {
+   "place": "Kesher Gudal 7:25",
+   "text": "במ״א",
+   "fix": "בקונטרס אחרון",
+   "evidence": "a slip for בק״א: Kaf HaChaim 51:2 names the Kuntres Acharon of Machzik Berachah"
+  },
+  {
+   "place": "Kesher Gudal 7:34",
+   "text": "שקראוה",
+   "fix": "שקראוהו",
+   "evidence": "printed שקראוה; so Kaf HaChaim 51:25 quotes it"
+  },
+  {
+   "place": "Kesher Gudal 7:34",
+   "text": "מולה",
+   "fix": "עולה",
+   "evidence": "printed מולה; the other print and Kaf HaChaim 51:25 have עולה"
+  },
+  {
+   "place": "Kesher Gudal 7:35",
+   "text": "פסוק דזמרה",
+   "fix": "פסוקי דזמרה",
+   "evidence": "the old print has פסוקי"
+  },
+  {
+   "place": "Kesher Gudal 7:36",
+   "text": "פני יהושע ס״ה",
+   "fix": "פני יהושע סימן ה׳",
+   "evidence": "ס״ה stands for סי׳ ה׳: Kaf HaChaim 53:13 cites his responsa, Orach Chaim, siman 5"
+  },
+  {
+   "place": "Kesher Gudal 7:39",
+   "text": "כונת",
+   "fix": "כונות",
+   "evidence": "the old print has כונות: the Kavanot of the Arizal"
+  },
+  {
+   "place": "Kesher Gudal 8:1",
+   "text": "כהדא שרין",
+   "fix": "כחדא שרין",
+   "evidence": "ה for ח: the Aramaic is כחדא שריין, \"dwell as one\""
+  },
+  {
+   "place": "Kesher Gudal 9:9",
+   "text": "ראשונות כונה",
+   "fix": "ראשונות כונת",
+   "evidence": "construct, \"the intention of Amen\", as in the second half of the line"
+  },
+  {
+   "place": "Kesher Gudal 9:17",
+   "text": "ברכות. ט״ו",
+   "fix": "ברכות. ט״ז",
+   "evidence": "ט״ו names nothing here; this is the Taz, siman 122:1, who lets him stop as he wishes"
+  },
+  {
+   "place": "Kesher Gudal 9:26",
+   "text": "מהריט״ז",
+   "fix": "מהריט״ץ",
+   "evidence": "ז for ץ: Kaf HaChaim 284:2 cites this ruling from Maharitatz, siman 73"
+  },
+  {
+   "place": "Kesher Gudal 9:26",
+   "text": "בין הבוחר בתורה כו׳",
+   "fix": "בין אשר בחר כו׳",
+   "evidence": "the old print has \"בין אשר בחר כו׳ ובין הבוחר בתורה\""
+  },
+  {
+   "place": "Kesher Gudal 10:8",
+   "text": "קרית חנ״ד",
+   "fix": "קרית חנה דוד",
+   "evidence": "the title of the book, so in Kaf HaChayim 59:32"
+  },
+  {
+   "place": "Kesher Gudal 16:12",
+   "text": "תשובת הלקט",
+   "fix": "תשובת הלכות קטנות",
+   "evidence": "הלק״ט: the ruling is Halachot Ketanot, part 1, siman 73 (seen)"
+  },
+  {
+   "place": "Kesher Gudal 17:1",
+   "text": "לסתום",
+   "fix": "לחתום",
+   "evidence": "so the other print; \"to conclude\", not \"to close up\""
+  },
+  {
+   "place": "Kesher Gudal 17:12",
+   "text": "ענשו מאד",
+   "fix": "ענשו גדול מאד",
+   "evidence": "the old print has גדול (seen); our text dropped it"
+  },
+  {
+   "place": "Kesher Gudal 17:19",
+   "text": "ס״ץ",
+   "fix": "שליח צבור",
+   "evidence": "misprint for ש״ץ, as in Birkei Yosef 123"
+  },
+  {
+   "place": "Kesher Gudal 22:11",
+   "text": "סי׳ ק״א",
+   "fix": "סי׳ ק״ח",
+   "evidence": "another old print has ק״ח, where the laws of the make-up prayer are (Orach Chaim 108)"
+  },
+  {
+   "place": "Kesher Gudal 22:16",
+   "text": "בשניהם שניה",
+   "fix": "בשניה שניה",
+   "evidence": "“in both” gives no sense: the other print has בשניה, and so Berachot 26b"
+  },
+  {
+   "place": "Kesher Gudal 22:18",
+   "text": "וטעה קודם",
+   "fix": "וטעם קודם",
+   "evidence": "“tasted”, not “erred”: Birkei Yosef 108, and Orach Chaim 294:1"
+  },
+  {
+   "place": "Kesher Gudal 22:18",
+   "text": "טעה ונתחייב",
+   "fix": "טעם ונתחייב",
+   "evidence": "the same: Birkei Yosef there, אלא דבמה שטעם אח״כ נתחייב בתפלה"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "book": "Kaf Achat",
+ "he_book": "כף אחת",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Kaf Achat 1:2",
+   "text": "לתתפלל",
+   "fix": "להתפלל",
+   "evidence": "a slip of the print, tav for heh: no such word"
+  },
+  {
+   "place": "Kaf Achat 1:3",
+   "text": "כאמת",
+   "fix": "באמת",
+   "evidence": "a slip of the print, kaf for bet: \"to serve You in truth\", as he writes in 7.2 and 8.4"
+  },
+  {
+   "place": "Kaf Achat 2:2",
+   "text": "ועל נכסיו בכל צדקותיו",
+   "fix": "ועל נכסיו ככל צדקותיו",
+   "evidence": "a slip of the print, bet for kaf: the other print has ככל, as he writes \"ככל צדקותיך\" in 4.3 and 8.2"
+  },
+  {
+   "place": "Kaf Achat 8:4",
+   "text": "ונאכל לשבוע",
+   "fix": "ונאכל לשובע",
+   "evidence": "two letters changed places in the print: the other print has לשובע, and Mishlei 13:25"
+  },
+  {
+   "place": "Kaf Achat 8:4",
+   "text": "באהבתיך ותורתך",
+   "fix": "באהבתך ותורתך",
+   "evidence": "a yud too many: the other print and the Machzor have באהבתך"
+  },
+  {
+   "place": "Kaf Achat 8:5",
+   "text": "והבריאות",
+   "fix": "והבריאים",
+   "evidence": "a slip of the print: the Machzor has והבריאים, and he himself in Tziporen Shamir 206"
+  },
+  {
+   "place": "Kaf Achat 8:5",
+   "text": "ותשים ליראתך",
+   "fix": "ותשיב ליראתך",
+   "evidence": "a slip of the print, mem for bet: the Machzor has ותשיב"
+  },
+  {
+   "place": "Kaf Achat 8:5",
+   "text": "שמחנו בתיקונו והשב כהנים",
+   "fix": "שמחנו בתיקונו והשב שכינתך לתוכו והשב כהנים",
+   "evidence": "a clause skipped between two והשב: the other print has it, the siddur, and he himself in 25.25 and in Tziporen Shamir 206"
+  },
+  {
+   "place": "Kaf Achat 10:1",
+   "text": "למי שיש פחד",
+   "fix": "למי שיש לו פחד",
+   "evidence": "a word left out: the other print has לו"
+  },
+  {
+   "place": "Kaf Achat 16:2",
+   "text": "די חרמנא ודי נחרם. די אסרנו ודי ננסר",
+   "fix": "די חרמנא ודי נחרם. די אסרנו ודי נאסר",
+   "evidence": "a slip of the print, nun for alef: \"ודי נאסר\" in every text of Kol Nidrei"
+  },
+  {
+   "place": "Kaf Achat 17:3",
+   "text": "גחל",
+   "fix": "נחל",
+   "evidence": "a slip of the print, gimel for nun: the other print has נחל"
+  },
+  {
+   "place": "Kaf Achat 17:3",
+   "text": "וכמנהגם",
+   "fix": "ובמנהגם",
+   "evidence": "a slip of the print, kaf for bet: \"הבוחר בנביאים טובים ובמנהגיהם הטובים\" in the siddurim"
+  },
+  {
+   "place": "Kaf Achat 19:4",
+   "text": "חידושי תודה",
+   "fix": "חידושי תורה",
+   "evidence": "a slip of the print, dalet for resh"
+  },
+  {
+   "place": "Kaf Achat 19:4",
+   "text": "סודי תודה",
+   "fix": "סודי תורה",
+   "evidence": "a slip of the print, dalet for resh"
+  },
+  {
+   "place": "Kaf Achat 19:11",
+   "text": "להעריך",
+   "fix": "להאריך",
+   "evidence": "a slip of the print, ayin for alef: the other print has להאריך"
+  },
+  {
+   "place": "Kaf Achat 19:13",
+   "text": "אמרנו דת",
+   "fix": "אמרנו דברי תורה",
+   "evidence": "ד״ת printed without its mark: words of Torah at the table (Avot 3:3)"
+  },
+  {
+   "place": "Kaf Achat 19:16",
+   "text": "ומוררים",
+   "fix": "ומורים",
+   "evidence": "a resh too many: \"סוררים ומורים היינו\" in this confession in the Machzor (Edot HaMizrach)"
+  },
+  {
+   "place": "Kaf Achat 19:19",
+   "text": "צערנו בפני",
+   "fix": "צעדנו בפני",
+   "evidence": "a slip of the print, resh for dalet: \"we caused pain before one greater\" has no sense, and he has said it already"
+  },
+  {
+   "place": "Kaf Achat 19:20",
+   "text": "ופשעינו האריך",
+   "fix": "ופשעינו האריכו",
+   "evidence": "a vav left out: the other print has האריכו"
+  },
+  {
+   "place": "Kaf Achat 20:4",
+   "text": "והטה אליו",
+   "fix": "והטה אלינו",
+   "evidence": "another print: אלינו, \"to us\", as the request needs"
+  },
+  {
+   "place": "Kaf Achat 20:4",
+   "text": "יודע לעיני הבל",
+   "fix": "יודע לעיני הכל",
+   "evidence": "Tziporen Shamir 206:23, the same prayer: יודע לעיני הכל טובך וחסדך עמנו"
+  },
+  {
+   "place": "Kaf Achat 20:9",
+   "text": "לבשי בגרי תפארת״ך ירושל״ם",
+   "fix": "לבשי בגדי תפארת״ך ירושל״ם",
+   "evidence": "בגרי is a scanner's slip: Isaiah 52:1"
+  },
+  {
+   "place": "Kaf Achat 20:9",
+   "text": "ואשר קללנו וכתבנו",
+   "fix": "ואשר קלקלנו וכתבנו",
+   "evidence": "the old print: ואשר קלקלנו וכתבנו קמיעות; קללנו stands just before, of father and mother"
+  },
+  {
+   "place": "Kaf Achat 20:9",
+   "text": "בשם מ״ח",
+   "fix": "בשם מ״ה",
+   "evidence": "the old print: בשם מ״ה, the Name of Tiferet, this week's attribute"
+  },
+  {
+   "place": "Kaf Achat 20:12",
+   "text": "כל חוז״י",
+   "fix": "כל חוז״י בך",
+   "evidence": "the old print: וישמחו כל חוז״י בך, a play on חוסי בך (Psalms 5:12)"
+  },
+  {
+   "place": "Kaf Achat 20:17",
+   "text": "הי׳ חסדים",
+   "fix": "ה׳ חסדים",
+   "evidence": "five Kindnesses, as ה׳ גבורות beside it"
+  },
+  {
+   "place": "Kaf Achat 21:2",
+   "text": "יודך",
+   "fix": "יודוך",
+   "evidence": "the words of the Amidah, printed in full in 25.22: וכל החיים יודוך סלה"
+  },
+  {
+   "place": "Kaf Achat 21:4",
+   "text": "שנדרנו",
+   "fix": "שנדדנו",
+   "evidence": "a scanner's slip: שנדדנו below, and Yosef BeSeder 2:16"
+  },
+  {
+   "place": "Kaf Achat 22:5",
+   "text": "עד של יברך",
+   "fix": "עד שיברך",
+   "evidence": "a scanner's slip"
+  },
+  {
+   "place": "Kaf Achat 25:5",
+   "text": "ותגאלגו",
+   "fix": "ותגאלנו",
+   "evidence": "a scanner's slip, ג for נ"
+  },
+  {
+   "place": "Kaf Achat 25:7",
+   "text": "הצבור",
+   "fix": "הגבור",
+   "evidence": "a scanner's slip: \"the great, the mighty and the awesome\" (Nehemiah 9:32, and the Amidah)"
+  },
+  {
+   "place": "Kaf Achat 25:14",
+   "text": "כמדבר",
+   "fix": "במדבר",
+   "evidence": "a scanner's slip, כ for ב; another print: במדבר"
+  },
+  {
+   "place": "Kaf Achat 25:14",
+   "text": "לבדו יהיה האדם",
+   "fix": "לבדו יחיה האדם",
+   "evidence": "a slip: Deuteronomy 8:3"
+  },
+  {
+   "place": "Kaf Achat 25:16",
+   "text": "אלא מעתה שהשותו",
+   "fix": "אלא טעתה שהשותו",
+   "evidence": "a slip, מ for ט: the words of the Rambam, אלא טעתה שהשותו"
+  },
+  {
+   "place": "Kaf Achat 25:17",
+   "text": "ופשעינו",
+   "fix": "ופשענו",
+   "evidence": "a slip: חטאנו עוינו ופשענו, as at the end of the passage"
+  },
+  {
+   "place": "Kaf Achat 25:24",
+   "text": "אזכרני",
+   "fix": "אזכרכי",
+   "evidence": "a scanner's slip, נ for כ: Psalms 137:6"
+  }
+ ]
+}

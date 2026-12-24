@@ -1,0 +1,57 @@
+{
+ "book": "Sansan LeYair",
+ "he_book": "סנסן ליאיר",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Sansan LeYair 1:18",
+   "text": "אלא ברכב",
+   "fix": "אלה ברכב",
+   "evidence": "a letter misprinted: the pasuk, Tehillim 20:8, and the other print"
+  },
+  {
+   "place": "Sansan LeYair 2:9",
+   "text": "ורחמיך גמורים",
+   "fix": "ורחמים גמורים",
+   "evidence": "final kaf for final mem: \"רחמים גמורים ופשוטים,\" and the other print"
+  },
+  {
+   "place": "Sansan LeYair 2:12",
+   "text": "ומגבעות",
+   "fix": "ומגבינות",
+   "evidence": "\"hats\" cannot be: gentiles' cheeses, even curdled with herbs, Yoreh De'ah 115:2"
+  },
+  {
+   "place": "Sansan LeYair 2:19",
+   "text": "מנחה עד חצי",
+   "fix": "מנחה מתחיל חצי",
+   "evidence": "the other print: מתחיל חצי שעה אחר חצות, as Orach Chaim 233:1"
+  },
+  {
+   "place": "Sansan LeYair 3:13",
+   "text": "ובתודתו",
+   "fix": "ובתורתו",
+   "evidence": "dalet for resh: \"in him and in his Torah\""
+  },
+  {
+   "place": "Sansan LeYair 3:13",
+   "text": "שבתודה",
+   "fix": "שבתורה",
+   "evidence": "dalet for resh: \"all the commandments that are in the Torah\""
+  },
+  {
+   "place": "Sansan LeYair 3:13",
+   "text": "הנני יי",
+   "fix": "חנני יי",
+   "evidence": "he for chet: the pasuk, Tehillim 86:3"
+  },
+  {
+   "place": "Sansan LeYair 3:13",
+   "text": "בני למול",
+   "fix": "בני למוהל",
+   "evidence": "the other print; \"אותו\" that follows needs it"
+  }
+ ]
+}
