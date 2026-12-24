@@ -28,6 +28,7 @@ Our own editions of the Hebrew and Aramaic: corrected, vowelled or marked.
 | Tanach in the printed tradition (נוסח הדפוסים) | [tanach-printed-tradition](tanach-printed-tradition) | The same text with the readings of the printed Chumashim, after the Minchas Shai, where they differ from the manuscripts. |
 | Talmud Yerushalmi, Shekalim (ירושלמי שקלים) | [shekalim-vilna](shekalim-vilna) | The text of the Vilna Shas's page, checked word by word against two scans of it, abbreviations written out, punctuated, with nikud. |
 | Talmud Yerushalmi in paragraphs (ירושלמי בפסקאות) | [yerushalmi-paragraphs](yerushalmi-paragraphs) | Where each halacha of twelve masechtos divides into paragraphs (question, answer, the next opinion), marked by the words around each place, in every free edition at Sefaria. |
+| The Gemara's labels (תוויות לש״ס בבלי) | [gemara-labels](gemara-labels) | Every passage of the Talmud Bavli labelled: question, answer, difficulty and so on; Mishnah, beraisa (with parallels), memra or the Gemara itself; and the sages named, with generation and place. Made by a program that learned from pages reviewed by AI, not checked by a talmid chacham; each label says whether it is sure. Its own format, not Sefaria's. |
 | Sefer Kiddush, nusach Edot HaMizrach (ברכון נוסח עדות המזרח) | [sefer-kiddush-edot-hamizrach](sefer-kiddush-edot-hamizrach) | A birkon for Shabbos and Yom Tov: Kiddush, Birkas Hamazon, zemiros, Havdalah and the mishnayos for the meals. |
 | Aderet Eliyahu on Nach (אדרת אליהו על נ״ך), the Gra | [aderet-eliyahu-on-nach](aderet-eliyahu-on-nach) | The Vilna 1871 text from Dicta's library, arranged by sefer, perek and pasuk. |
 | Midrash Rabbah, Ibn Ezra and Rashbam from Daat, corrected (מדרש רבה, אבן עזרא ורשב״ם, מאתר דעת) | [daat-corrected](daat-corrected) | The texts of [Daat](https://www.daat.ac.il) with typing errors corrected; abbreviations written out and sources added in places. Midrash Rabbah on the Torah (five sefarim), Ibn Ezra on eleven sefarim of Nach, Rashbam on Shemos to Devarim. The texts are public domain (Vayikra, Bamidbar and Devarim Rabbah from Daat's own pages, the rest by way of Sefaria) and stay so: the licence below does not apply to this folder. Please credit Daat. |
@@ -35,7 +36,7 @@ Our own editions of the Hebrew and Aramaic: corrected, vowelled or marked.
 ## Licence
 
 All except `daat-corrected` (public domain) are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): free to share and adapt,
-also commercially, with credit to "Sofer (soferbooks.com)" and under the same licence. The base texts are in the public domain, except Miqra according to the Masorah and Dicta's text of Aderet Eliyahu,
+also commercially, with credit to "Sofer (soferbooks.com)" and under the same licence. The base texts are in the public domain, except Miqra according to the Masorah, Dicta's text of Aderet Eliyahu and the Gemara of the labels (Wikisource),
 which are themselves CC BY-SA. The Livorno 1842 text of Moreh BeEtzba is in the public domain. The books are divided into the printed book's own simanim by their heading lines.
 
 The nikud began as Dicta's Nakdan's (dicta.org.il), used with their permission, and was corrected by Sofer.
