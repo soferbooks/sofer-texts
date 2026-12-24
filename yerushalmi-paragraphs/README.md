@@ -1,7 +1,9 @@
 # Talmud Yerushalmi in paragraphs (ירושלמי בפסקאות)
 
-Where each halacha of the Yerushalmi divides into paragraphs: question, answer, the next opinion. Twelve masechtos
-(Berakhot, Peah, Shekalim, Yoma, Sukkah, Rosh Hashanah, Beitzah, Taanit, Megillah, Moed Katan, Chagigah, Sanhedrin).
+Where each halacha of the Yerushalmi divides into paragraphs: question, answer, the next opinion. All 39 masechtos.
+In twelve (Berakhot, Peah, Shekalim, Yoma, Sukkah, Rosh Hashanah, Beitzah, Taanit, Megillah, Moed Katan, Chagigah,
+Sanhedrin) the places were set by people. In the other 27 a program that learned from those twelve found them
+(`"found_by": "program"`): tried on masechtos it had not seen, 84% of its places were theirs and it found 78% of theirs.
 The divisions follow the flow of the text: where a question, an answer or another opinion begins.
 
 One file per masechta. `cuts` gives, for each of Sefaria's segments ("perek:halacha:segment"), the places a new
