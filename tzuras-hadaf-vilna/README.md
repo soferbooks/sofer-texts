@@ -4,7 +4,7 @@ What stands on every line of the classic Vilna daf: the Gemara, Rashi and Tosafo
 (Pesachim from 99b, Bava Basra from 29a), the Ran on Nedarim, the Mefaresh on Tamid, and the second Rashi (רש״י כתב יד) of Menachos and
 Bechoros. Every line begins and ends with the word it begins and ends with in the Vilna.
 
-5,177 amudim, 35 masechtos whole and Nazir from 17a. **Not here yet:** Nazir 2a-16b and Niddah.
+All 37 masechtos, 5,350 amudim.
 
 ## The files
 
@@ -23,7 +23,7 @@ Bechoros. Every line begins and ends with the word it begins and ends with in th
 | `gemara`, `rashi`, `tosafos` | the lines, from the top of the amud down |
 | `rashbam`, `ran`, `mefaresh` | the same, where the Vilna has them |
 | `rashi_ktav_yad` | the second Rashi, on some amudim of Menachos and Bechoros |
-| `gloss` | a הגה״ה printed in small letters beside Rashi or Tosafos (five amudim) |
+| `gloss` | a הגה״ה or a gloss ("גי׳", "גליון") printed in small letters beside Rashi or Tosafos (17 amudim, 12 of them in Niddah) |
 
 - `<b>` is a comment's opening words (דיבור המתחיל); `<big>` is the large first word of a masechta or a perek.
 - "הדרן עלך" is a line of its own.
