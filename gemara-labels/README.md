@@ -63,8 +63,12 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 
 ## In numbers
 
-105,149 passages (88% sure, 89% of the Gemara's words; 8,423 gone over by an AI reader), 3,705 stretches of aggadah (2,866 of them sure),
+104,078 passages (98% sure; about 20,000 gone over by an AI reader), 3,701 stretches of aggadah (2,872 of them sure),
 84,361 names of sages (95% with a generation), 17,178 pesukim, 11,154 beraisos, 6,137 of them with a sure parallel.
+
+Version 1.4 (2026-12-24): the 12,358 passages the program was not sure of were each read by an AI reader with Rashi, Tosafos and the
+Rishonim on the page; those the reader found clear are now `sure`, the others stay doubtful. The table above measures the program, before this
+reading. Two readers who each read the same 26 such places on their own agreed in 15 of the 16 that were called clear.
 
 Version 1.3 (2026-12-24): `sure` in `types` now means at least 80% sure on average over the passage (before: 90% of every word), so
 that most of a page can be coloured; aggadah now follows the Ein Yaakov; all the types and sources were made anew.

@@ -1,7 +1,7 @@
 {"masechta":"Megillah",
 "text":"Wikisource Talmud Bavli (CC BY-SA)",
 "license":"CC BY-SA 4.0",
-"version":"1.3",
+"version":"1.4",
 "perakim":[
 {"perek":1,
 "types":[
@@ -166,7 +166,7 @@
 {"from":"4b:20:1","to":"4b:20:16","words":"כמאן אזלא הא דאמר רבי חלבו א\"ר הונא פורים שחל להיות בשבת הכל נדחין ליום הכניסה","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"4b:20:17","to":"4b:20:25","words":"הכל נדחין סלקא דעתך והא איכא מוקפין דעבדי למחר","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"4b:20:26","to":"4b:20:31","words":"אלא כל הנדחה ידחה ליום הכניסה","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
-{"from":"4b:20:32","to":"4b:20:33","words":"כמאן כרבי","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"4b:20:32","to":"4b:20:33","words":"כמאן כרבי","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"4b:21:1","to":"4b:21:7","words":"דכולי עלמא מיהא מגילה בשבת לא קרינן","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"4b:21:8","to":"4b:21:9","words":"מאי טעמא","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"4b:21:10","to":"4b:22:6","words":"אמר רבה הכל חייבין בקריאת מגילה (ובתקיעת שופר) ואין הכל בקיאין במקרא מגילה גזירה שמא יטלנה בידו וילך אצל בקי ללמוד ויעבירנה ארבע אמות ברשות הרבים והיינו טעמא דשופר והיינו טעמא דלולב","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -179,7 +179,7 @@
 {"from":"5a:2:21","to":"5a:2:28","words":"הוה עובדא וחש ליה רב להא דרב אסי","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"5a:3:1","to":"5a:3:44","words":"ומי אמר רב הכי והאמר רב יהודה בריה דרב שמואל בר שילת משמיה דרב פורים שחל להיות בשבת ערב שבת זמנם ערב שבת זמנם והא שבת זמנם הוא אלא לאו הכי קאמר שלא בזמנם כזמנם מה זמנם אפי' ביחיד אף שלא בזמנם אפילו ביחיד","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"5a:4:1","to":"5a:4:5","words":"לא לענין מקרא מגילה בעשרה","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
-{"from":"5a:4:6","to":"5a:4:10","words":"אלא מאי ערב שבת זמנם","type":"kushya","kind":"kushya","kind_sure":false,"sure":false,"how":"read"},
+{"from":"5a:4:6","to":"5a:4:10","words":"אלא מאי ערב שבת זמנם","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"5a:4:11","to":"5a:4:26","words":"לאפוקי מדרבי דאמר הואיל ונדחו עיירות ממקומן ידחו ליום הכניסה הא קמ\"ל דערב שבת זמנם הוא:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"5a:8:1","to":"5a:8:6","words":"גמ׳ תנא עשרה בטלנין שבבית הכנסת:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"5a:9:6","to":"5a:9:6","words":"מ\"ט","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -296,7 +296,7 @@
 {"from":"7b:9:13","to":"7b:9:16","words":"ימי משתה ושמחה כתיב","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"7b:9:17","to":"7b:9:27","words":"רב אשי הוה יתיב קמיה (דרב כהנא) נגה ולא אתו רבנן","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"7b:9:28","to":"7b:9:34","words":"אמר ליה מאי טעמא לא אתו רבנן","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
-{"from":"7b:9:35","to":"7b:9:38","words":"דלמא טרידי בסעודת פורים","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"7b:9:35","to":"7b:9:38","words":"דלמא טרידי בסעודת פורים","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"7b:9:39","to":"7b:9:45","words":"אמר ליה ולא הוה אפשר למיכלה באורתא","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"7b:9:46","to":"7b:9:79","words":"אמר ליה לא שמיע ליה למר הא דאמר רבא סעודת פורים שאכלה בלילה לא יצא ידי חובתו אמר ליה (אמר רבא הכי) [אמר ליה אין] תנא מיניה ארבעין זימנין ודמי ליה כמאן דמנח בכיסיה:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"7b:11:1","to":"7b:12:4","words":"גמ׳ הא לענין מכשירי אוכל נפש זה וזה שוין מתניתין דלא כרבי יהודה","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
@@ -416,7 +416,7 @@
 {"from":"10b:13:1","to":"10b:13:11","words":"(א\"ר) לוי דבר זה מסורת בידינו מאבותינו אמוץ ואמציה אחים הוו","type":"statement","kind":"hagadah","kind_sure":false,"sure":true,"how":"read"},
 {"from":"10b:13:12","to":"10b:13:13","words":"מאי קמ\"ל","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"10b:14:1","to":"10b:14:20","words":"כי הא דא\"ר שמואל בר נחמני אמר רבי יונתן כל כלה שהיא צנועה בבית חמיה זוכה ויוצאין ממנה מלכים ונביאים","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"10b:14:21","to":"10b:14:22","words":"מנלן מתמר","type":"question","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"10b:14:21","to":"10b:14:22","words":"מנלן מתמר","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"10b:14:23","to":"10b:14:33","words":"דכתיב (בראשית לח, טו) ויראה יהודה ויחשבה לזונה כי כסתה פניה","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"10b:14:34","to":"10b:14:38","words":"משום דכסתה פניה ויחשבה לזונה","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"10b:15:1","to":"10b:15:35","words":"אלא משום דכסתה פניה בבית חמיה ולא הוה ידע לה זכתה ויצאו ממנה מלכים ונביאים מלכים מדוד נביאים דא\"ר לוי מסורת בידינו מאבותינו אמוץ ואמציה אחים היו וכתיב (ישעיהו א, א) חזון ישעיהו בן אמוץ","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
@@ -519,7 +519,7 @@
 {"from":"12b:5:24","to":"12b:5:30","words":"במתניתא תנא [בא גבריאל ועשה לה זנב]","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"12b:6:1","to":"12b:6:8","words":"ויקצף המלך מאד אמאי דלקה ביה כולי האי","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"12b:6:9","to":"12b:6:30","words":"אמר רבא שלחה ליה בר אהורייריה דאבא אבא לקבל אלפא חמרא שתי ולא רוי וההוא גברא אשתטי בחמריה מיד וחמתו בערה בו","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"12b:7:1","to":"12b:7:5","words":"ויאמר המלך לחכמים מאן חכמים","type":"question","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"12b:7:1","to":"12b:7:5","words":"ויאמר המלך לחכמים מאן חכמים","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"12b:7:6","to":"12b:7:13","words":"רבנן יודעי העתים שיודעין לעבר שנים ולקבוע חדשים","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"12b:7:14","to":"12b:8:37","words":"אמר להו דיינוה לי אמרו היכי נעביד נימא ליה קטלה למחר פסיק ליה חמריה ובעי לה מינן נימא ליה שבקה קא מזלזלה במלכותא אמרו לו מיום שחרב בית המקדש וגלינו מארצנו ניטלה עצה ממנו ואין אנו יודעין לדון דיני נפשות זיל לגבי עמון ומואב דיתבי בדוכתייהו כחמרא דיתיב על דורדייה וטעמא אמרו ליה דכתיב (ירמיהו מח, יא) שאנן מואב מנעוריו ושוקט הוא אל שמריו ולא הורק מכלי אל כלי ובגולה לא הלך על כן עמד טעמו בו וריחו לא נמר מיד והקרוב אליו כרשנא שתר אדמתא תרשיש","type":"statement","kind":"hagadah","kind_sure":false,"sure":true,"how":"read"},
 {"from":"12b:9:1","to":"12b:10:58","words":"א\"ר לוי כל פסוק זה על שום קרבנות נאמר כרשנא אמרו מלאכי השרת לפני הקב\"ה רבש\"ע כלום הקריבו לפניך כרים בני שנה כדרך שהקריבו ישראל לפניך שתר כלום הקריבו לפניך שתי תורין אדמתא כלום בנו לפניך מזבח אדמה תרשיש כלום שימשו לפניך בבגדי כהונה דכתיב בהו (שמות כח, כ) תרשיש ושהם וישפה מרס כלום מירסו בדם לפניך מרסנא כלום מירסו במנחות לפניך ממוכן כלום הכינו שלחן לפניך","type":"statement","kind":"hagadah","kind_sure":false,"sure":true,"how":"read"},
@@ -770,7 +770,7 @@
 {"from":"17a:6:4","to":"17a:6:28","words":"דתניא נמצא יוסף שפירש מאביו עשרים ושתים שנה כשם שפירש יעקב אבינו מאביו דיעקב תלתין ושיתא הויין אלא ארביסר דהוה בבית עבר לא חשיב להו","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"17a:7:1","to":"17a:7:7","words":"סוף סוף דבית לבן עשרין שנין הויין","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"17a:7:8","to":"17a:7:13","words":"אלא משום דאשתהי באורחא תרתין שנין","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
-{"from":"17a:7:14","to":"17a:8:4","words":"דתניא יצא מארם נהרים ובא לו לסכות ועשה שם שמונה עשר חודש שנאמר (בראשית לג, יז) ויעקב נסע סכותה ויבן לו בית ולמקנהו עשה סכות ובבית אל עשה ששה חדשים והקריב זבחים: הדרן עלך מגילה נקראת","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"}
+{"from":"17a:7:14","to":"17a:7:45","words":"דתניא יצא מארם נהרים ובא לו לסכות ועשה שם שמונה עשר חודש שנאמר (בראשית לג, יז) ויעקב נסע סכותה ויבן לו בית ולמקנהו עשה סכות ובבית אל עשה ששה חדשים והקריב זבחים:","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"}
 ],
 "aggadah":[
 {"from":"2b:23:1","to":"3a:9:30","sure":true},
@@ -899,7 +899,7 @@
 {"from":"17a:3:1","to":"17a:4:4","sure":false},
 {"from":"17a:4:5","to":"17a:5:11","sure":true},
 {"from":"17a:5:12","to":"17a:5:30","sure":false},
-{"from":"17a:5:31","to":"17a:8:4","sure":true}
+{"from":"17a:5:31","to":"17a:7:45","sure":true}
 ],
 "marks":[
 {"from":"2a:21:14","to":"2a:21:14","words":"תיובתא","mark":"tiyuvta"}
@@ -1377,7 +1377,7 @@
 {"from":"17a:6:4","to":"17a:6:28","words":"דתניא נמצא יוסף שפירש מאביו עשרים ושתים שנה כשם שפירש יעקב אבינו מאביו דיעקב תלתין ושיתא הויין אלא ארביסר דהוה בבית עבר לא חשיב להו","source":"beraisa","sure":true,"how":"read","parallels":[]},
 {"from":"17a:7:1","to":"17a:7:13","words":"סוף סוף דבית לבן עשרין שנין הויין אלא משום דאשתהי באורחא תרתין שנין","source":"gemara","sure":true,"how":"read"},
 {"from":"17a:7:14","to":"17a:7:45","words":"דתניא יצא מארם נהרים ובא לו לסכות ועשה שם שמונה עשר חודש שנאמר (בראשית לג, יז) ויעקב נסע סכותה ויבן לו בית ולמקנהו עשה סכות ובבית אל עשה ששה חדשים והקריב זבחים:","source":"beraisa","sure":true,"how":"read","parallels":[]},
-{"from":"17a:8:1","to":"17a:8:4","words":"הדרן עלך מגילה נקראת","source":"gemara","sure":false,"how":"read"}
+{"from":"17a:8:1","to":"17a:8:4","words":"הדרן עלך מגילה נקראת","source":"gemara","sure":false,"how":"program"}
 ],
 "pesukim":[
 {"from":"2a:8:13","to":"2a:8:18","words":"לקיים את ימי הפורים האלה בזמניהם"},
@@ -2481,7 +2481,7 @@
 {"from":"18b:9:7","to":"18b:9:26","words":"אמר רב אשי נים ולא נים תיר ולא תיר דקרו ליה ועני ולא ידע לאהדורי סברא וכי מדכרו ליה מידכר:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"18b:10:10","to":"18b:10:11","words":"היכי דמי","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"18b:10:12","to":"18b:10:23","words":"אי דקא מסדר פסוקא פסוקא וכתב לה כי כוון לבו מאי הוי","type":"answer","kind":"perush","kind_sure":true,"status":"hava_amina","sure":true,"how":"read"},
-{"from":"18b:10:24","to":"18b:10:26","words":"על פה הוא","type":"kushya","kind":"kushya","kind_sure":false,"sure":false,"how":"read"},
+{"from":"18b:10:24","to":"18b:10:26","words":"על פה הוא","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"18b:10:27","to":"18b:10:32","words":"אלא דכתב פסוקא פסוקא וקרי ליה","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"18b:11:1","to":"18b:11:24","words":"ומי יצא והאמר רבי חלבו אמר רב חמא בר גוריא אמר רב הלכה כדברי האומר כולה ואפי' למ\"ד מאיש יהודי צריכה שתהא כתובה כולה","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"18b:12:1","to":"18b:12:11","words":"אלא דמנחה מגילה קמיה וקרי לה מינה פסוקא פסוקא וכתב לה","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
@@ -2576,7 +2576,7 @@
 {"from":"21a:4:9","to":"21a:4:12","words":"זה הכלל לאתויי מאי","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"21a:4:13","to":"21a:6:14","words":"לאתויי סידור בזיכין וסלוק בזיכין וכר' יוסי דתניא רבי יוסי אומר סילק את הישנה שחרית וסידר את החדשה ערבית אין בכך כלום ומה אני מקיים ((ויקרא כד, ח) לפני ה' תמיד) שלא יהא שולחן בלא לחם:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"21a:7:7","to":"21a:7:8","words":"לאתויי מאי","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
-{"from":"21a:8:1","to":"21a:9:4","words":"לאתויי אכילת פסחים ודלא כר' אלעזר בן עזריה דתניא ואכלו את הבשר בלילה הזה א\"ר אלעזר בן עזריה נאמר כאן בלילה הזה ונאמר להלן (שמות יב, יב) ועברתי בארץ מצרים בלילה הזה מה להלן עד חצות אף כאן עד חצות: הדרן עלך הקורא למפרע","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"}
+{"from":"21a:8:1","to":"21a:8:40","words":"לאתויי אכילת פסחים ודלא כר' אלעזר בן עזריה דתניא ואכלו את הבשר בלילה הזה א\"ר אלעזר בן עזריה נאמר כאן בלילה הזה ונאמר להלן (שמות יב, יב) ועברתי בארץ מצרים בלילה הזה מה להלן עד חצות אף כאן עד חצות:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"}
 ],
 "aggadah":[
 {"from":"17a:14:1","to":"17a:16:27","sure":true},
@@ -2736,7 +2736,7 @@
 {"from":"21a:7:1","to":"21a:7:6","words":"דבר שמצותו בלילה כשר כל הלילה:","source":"mishnah","sure":true,"how":"read"},
 {"from":"21a:7:7","to":"21a:8:8","words":"לאתויי מאי לאתויי אכילת פסחים ודלא כר' אלעזר בן עזריה","source":"gemara","sure":true,"how":"read"},
 {"from":"21a:8:9","to":"21a:8:40","words":"דתניא ואכלו את הבשר בלילה הזה א\"ר אלעזר בן עזריה נאמר כאן בלילה הזה ונאמר להלן (שמות יב, יב) ועברתי בארץ מצרים בלילה הזה מה להלן עד חצות אף כאן עד חצות:","source":"beraisa","sure":true,"how":"read","parallels":[{"in":"mechilta","place":"Mekhilta DeRabbi Shimon Ben Yochai 12:12","words":"אלעזר בן עזרי' נאמר כאן בלילה הזה ונאמר למעלה בלילה הזה מה בלילה הזה האמור כאן עד חצות","share":0.78,"sure":true,"by":"wording"},{"in":"yerushalmi","place":"Jerusalem Talmud Berakhot 1:1:37","words":"אֱלִיעֶזֶר נֶאֱמַר כַּאן לַיְלָה וְנֶאֱמַר לְהַלָּן לַיְלָה. מַה לַיְלָה שֶׁנֶּאֱמַר לְהַלָּן חֲצוֹת.","share":0.51,"sure":true,"by":"reference"},{"in":"sifrei","place":"Sifrei Devarim 36:2","words":"נאמר כאן \"כתב\" ונאמר להלן (דברים כד) \"כתב\", מה להלן על הספר ובדיו אף כאן בספר ובדיו! אף אתה דן בלשון הזה,","share":0.36,"sure":false,"by":"wording"},{"in":"tosefta","place":"Tosefta Berakhot 1:12","words":"בלילות אמר ר' אלעזר בן עזריה","share":0.35,"sure":false,"by":"wording"},{"in":"sifra","place":"Sifra Vayikra Dibbura DeChovah:Section 3:8","words":"הזיה טבילה. \"אצבעו\" נאמר כאן \"אצבעו\" ונאמר להלן","share":0.36,"sure":false,"by":"wording"}]},
-{"from":"21a:9:1","to":"21a:9:4","words":"הדרן עלך הקורא למפרע","source":"gemara","sure":false,"how":"read"}
+{"from":"21a:9:1","to":"21a:9:4","words":"הדרן עלך הקורא למפרע","source":"gemara","sure":false,"how":"program"}
 ],
 "pesukim":[
 {"from":"17a:13:8","to":"17a:13:12","words":"להיות עושים את שני הימים"},
@@ -3071,7 +3071,7 @@
 {"from":"22b:10:1","to":"22b:10:23","words":"גופא רב איקלע לבבל בתענית צבור קם קרא בספרא פתח בריך חתם ולא בריך נפול כולי עלמא אאנפייהו ורב לא נפל על אנפיה","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"22b:10:24","to":"22b:10:29","words":"מ\"ט רב לא נפיל על אפיה","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"22b:11:1","to":"22b:11:39","words":"רצפה של אבנים היתה ותניא (ויקרא כו, א) ואבן משכית לא תתנו בארצכם להשתחות עליה עליה אי אתה משתחוה בארצכם אבל אתה משתחוה על אבנים של בית המקדש כדעולא דאמר עולא לא אסרה תורה אלא רצפה של אבנים בלבד","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"22b:12:1","to":"22b:12:11","words":"אי הכי מאי איריא רב אפילו כולהו נמי קמיה דרב הואי","type":"kushya","kind":"kushya","kind_sure":false,"sure":false,"how":"read"},
+{"from":"22b:12:1","to":"22b:12:11","words":"אי הכי מאי איריא רב אפילו כולהו נמי קמיה דרב הואי","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"22b:13:1","to":"22b:13:6","words":"וליזיל לגבי ציבורא ולינפול על אפיה","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"22b:13:7","to":"22b:13:10","words":"לא בעי למיטרח ציבורא","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"22b:13:11","to":"22b:13:29","words":"ואיבעית אימא רב פישוט ידים ורגלים הוה עביד וכדעולא דאמר עולא לא אסרה תורה אלא פישוט ידים ורגלים בלבד","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
@@ -3101,25 +3101,25 @@
 {"from":"23a:9:12","to":"23a:9:52","words":"אמר ליה כנגד ששה שעמדו מימינו של עזרא וששה משמאלו שנאמר (נחמיה ח, ד) ויעמוד עזרא הסופר על מגדל עץ אשר עשו לדבר ויעמוד אצלו מתתיה ושמע ועניה ואוריה וחלקיה ומעשיה על ימינו ומשמאלו פדיה ומישאל ומלכיה וחשום וחשבדנה זכריה משלם","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23a:10:1","to":"23a:10:3","words":"הני שבעה הוו","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23a:10:4","to":"23a:10:7","words":"היינו זכריה היינו משלם","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
-{"from":"23a:10:8","to":"23a:10:10","words":"ואמאי קראו משלם","type":"question","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
-{"from":"23a:10:11","to":"23a:10:12","words":"דמישלם בעובדיה","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"23a:10:8","to":"23a:10:10","words":"ואמאי קראו משלם","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
+{"from":"23a:10:11","to":"23a:10:12","words":"דמישלם בעובדיה","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23a:11:1","to":"23a:11:19","words":"ת\"ר הכל עולין למנין שבעה ואפילו קטן ואפילו אשה אבל אמרו חכמים אשה לא תקרא בתורה מפני כבוד צבור","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"23a:12:1","to":"23a:12:7","words":"איבעיא להו מפטיר מהו שיעלה למנין שבעה","type":"question","kind":"sheelah","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23a:12:8","to":"23a:12:20","words":"רב הונא ור' ירמיה בר אבא חד אמר עולה וחד אמר אינו עולה","type":"answer","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
-{"from":"23a:12:21","to":"23a:13:25","words":"מ\"ד עולה דהא קרי ומ\"ד אינו עולה כדעולא דאמר עולא מפני מה המפטיר בנביא צריך שיקרא בתורה תחלה מפני כבוד תורה וכיון דמשום כבוד תורה הוא למנינא לא סליק","type":"statement","kind":"shemaata","kind_sure":false,"sure":false,"how":"read"},
+{"from":"23a:12:21","to":"23a:13:25","words":"מ\"ד עולה דהא קרי ומ\"ד אינו עולה כדעולא דאמר עולא מפני מה המפטיר בנביא צריך שיקרא בתורה תחלה מפני כבוד תורה וכיון דמשום כבוד תורה הוא למנינא לא סליק","type":"statement","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"23a:14:1","to":"23a:14:17","words":"מיתיבי המפטיר בנביא לא יפחות מעשרים ואחד פסוקין כנגד שבעה שקראו בתורה ואם איתא עשרים וארבעה הויין","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23a:14:18","to":"23b:1:4","words":"כיון דמשום כבוד תורה הוא כנגדו נמי לא בעי","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:2:1","to":"23b:2:14","words":"מתקיף לה רבא והרי (ירמיהו ז, כא) עולותיכם ספו דלא הויין עשרין וחד וקרינן","type":"kushya","kind":"iskafta","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:2:15","to":"23b:2:18","words":"שאני התם דסליק עניינא","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:3:1","to":"23b:3:25","words":"והיכא דלא סליק עניינא לא והאמר רב שמואל בר אבא זמנין סגיאין הוה קאימנא קמיה דר' יוחנן וכי הוה קרינן עשרה פסוקי אמר לן אפסיקו","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
-{"from":"23b:3:26","to":"23b:3:45","words":"מקום שיש תורגמן שאני דתני רב תחליפא בר שמואל לא שנו אלא במקום שאין תורגמן אבל מקום שיש תורגמן פוסק:","type":"terutz","kind":"piruk","kind_sure":false,"sure":false,"how":"read"},
+{"from":"23b:3:26","to":"23b:3:45","words":"מקום שיש תורגמן שאני דתני רב תחליפא בר שמואל לא שנו אלא במקום שאין תורגמן אבל מקום שיש תורגמן פוסק:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:6:1","to":"23b:6:2","words":"גמ׳ מה\"מ","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"23b:6:3","to":"23b:6:25","words":"אמר ר' חייא בר אבא א\"ר יוחנן דאמר קרא (ויקרא כב, לב) ונקדשתי בתוך בני ישראל כל דבר שבקדושה לא יהא פחות מעשרה","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:7:1","to":"23b:7:2","words":"מאי משמע","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:7:3","to":"23b:8:19","words":"דתני ר' חייא אתיא תוך תוך כתיב הכא ונקדשתי בתוך בני ישראל וכתיב התם (במדבר טז, כא) הבדלו מתוך העדה ואתיא עדה עדה דכתיב התם (במדבר יד, כז) עד מתי לעדה הרעה הזאת מה להלן עשרה אף כאן עשרה:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:9:7","to":"23b:9:20","words":"כיון דבעי למימר עמדו יקרים עמודו שבו יקרים שבו בציר מעשרה לאו אורח ארעא:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"23b:10:8","to":"23b:10:10","words":"מאי ברכת אבלים","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"23b:10:11","to":"23b:10:29","words":"ברכת רחבה דא\"ר יצחק א\"ר יוחנן ברכת אבלים בעשרה ואין אבלים מן המנין ברכת חתנים בעשרה וחתנים מן המנין:","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"23b:10:11","to":"23b:10:29","words":"ברכת רחבה דא\"ר יצחק א\"ר יוחנן ברכת אבלים בעשרה ואין אבלים מן המנין ברכת חתנים בעשרה וחתנים מן המנין:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:11:9","to":"23b:11:18","words":"כיון דבעי למימר נברך לאלהינו בציר מעשרה לאו אורח ארעא:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"23b:12:8","to":"23b:12:8","words":"מנה\"מ","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"23b:13:1","to":"23b:13:25","words":"אמר שמואל עשרה כהנים כתובים בפרשה חד לגופיה (וחד למעוטי) ואידך הוי מיעוט אחר מיעוט ואין מיעוט אחר מיעוט אלא לרבות תשעה ישראלים וחד כהן","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -3133,7 +3133,7 @@
 {"from":"24a:6:1","to":"24a:6:13","words":"אמר אביי לא קשיא כאן בכדי שיפסוק התורגמן וכאן בכדי שלא יפסוק התורגמן","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24a:7:1","to":"24a:7:22","words":"והא עלה קתני מדלגין בנביא ואין מדלגין בתורה ועד כמה הוא מדלג עד כדי שלא יפסוק התורגמן מכלל דבתורה כלל כלל לא","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24a:8:1","to":"24a:8:11","words":"אלא אמר אביי לא קשיא כאן בענין אחד כאן בשתי עניינות","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
-{"from":"24a:8:12","to":"24a:8:25","words":"והתניא מדלגין בתורה בענין אחד ובנביא בשני עניינין כאן וכאן בכדי שלא יפסוק התורגמן","type":"proof","kind":"siyua","kind_sure":false,"sure":false,"how":"read"},
+{"from":"24a:8:12","to":"24a:8:25","words":"והתניא מדלגין בתורה בענין אחד ובנביא בשני עניינין כאן וכאן בכדי שלא יפסוק התורגמן","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24a:9:1","to":"24a:9:17","words":"תניא אידך אין מדלגין מנביא לנביא ובנביא של שנים עשר מדלג ובלבד שלא ידלג מסוף הספר לתחילתו:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"24a:14:1","to":"24a:14:2","words":"גמ׳ מ\"ט","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"24a:14:3","to":"24a:14:7","words":"רב פפא אמר משום כבוד","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -3141,7 +3141,8 @@
 {"from":"24a:15:1","to":"24a:15:2","words":"מאי בינייהו","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24a:15:3","to":"24a:15:6","words":"איכא בינייהו דעביד בחנם","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24a:16:1","to":"24a:16:18","words":"תנן ואם היה קטן אביו או רבו עוברין על ידו אי אמרת משום נצויי קטן בר נצויי הוא","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
-{"from":"24a:17:1","to":"24b:1:7","words":"אלא מאי משום כבוד קטן בר כבוד הוא אלא איכא כבוד אביו וכבוד רבו הכא נמי איכא נצויי אביו ונצויי רבו:","type":"terutz","kind":"piruk","kind_sure":false,"sure":false,"how":"read"},
+{"from":"24a:17:1","to":"24a:17:8","words":"אלא מאי משום כבוד קטן בר כבוד הוא","type":"terutz","kind":"piruk","kind_sure":false,"sure":false,"how":"read"},
+{"from":"24a:17:9","to":"24b:1:7","words":"אלא איכא כבוד אביו וכבוד רבו הכא נמי איכא נצויי אביו ונצויי רבו:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24b:2:6","to":"24b:2:16","words":"בעא מיניה עולא בר רב מאביי קטן פוחח מהו שיקרא בתורה","type":"question","kind":"sheelah","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24b:3:1","to":"24b:3:17","words":"אמר ליה ותיבעי לך ערום ערום מאי טעמא לא משום כבוד צבור הכא נמי משום כבוד צבור:","type":"answer","kind":"teshuvah","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24b:4:6","to":"24b:4:18","words":"תניא אמרו לו לרבי יהודה הרבה צפו לדרוש במרכבה ולא ראו אותה מימיהם","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
@@ -3164,7 +3165,7 @@
 {"from":"24b:14:11","to":"24b:14:18","words":"תנא אם רוב אנשי העיר מלאכתן בכך מותר:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"24b:17:1","to":"24b:17:2","words":"גמ׳ מ\"ט","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"24b:17:3","to":"24b:17:7","words":"חיישינן שמא מינות נזרקה בו:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"24b:18:8","to":"24b:18:21","words":"לימא תנינא להא דתנו רבנן תפלין מרובעות הלכה למשה מסיני ואמר רבא בתפרן ובאלכסונן","type":"proof","kind":"siyua","kind_sure":false,"sure":false,"how":"read"},
+{"from":"24b:18:8","to":"24b:18:21","words":"לימא תנינא להא דתנו רבנן תפלין מרובעות הלכה למשה מסיני ואמר רבא בתפרן ובאלכסונן","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
 {"from":"24b:19:1","to":"24b:19:7","words":"אמר רב פפא מתניתין דעבידא כי אמגוזא:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"25a:3:1","to":"25a:3:37","words":"גמ׳ בשלמא מודים מודים דמיחזי כשתי רשויות ועל טוב יזכר שמך נמי דמשמע על טוב אין ועל רע לא ותנן חייב אדם לברך על הרעה כשם שהוא מברך על הטובה אלא על קן צפור יגיעו רחמיך מ\"ט","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"25a:4:1","to":"25a:4:31","words":"פליגי בה תרי אמוראי במערבא ר' יוסי בר אבין ור' יוסי בר זבידא חד אמר מפני שמטיל קנאה במעשה בראשית וחד אמר מפני שעושה מדותיו של הקב\"ה רחמים ואינן אלא גזירות","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -3210,7 +3211,7 @@
 {"from":"25b:17:1","to":"25b:17:31","words":"אמר רב נחמן כל ליצנותא אסירא בר מליצנותא דעבודת כוכבים דשריא דכתיב (ישעיהו מו, א) כרע בל קרס נבו וכתיב (ישעיהו מו, ב) קרסו כרעו יחדיו לא יכלו מלט משא וגו'","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"25b:17:32","to":"25b:17:61","words":"ר' ינאי אמר מהכא (הושע י, ה) לעגלות בית און יגורו שכן שומרון כי אבל עליו עמו וכמריו עליו יגילו על כבודו כי גלה ממנו אל תקרי כבודו אלא כבידו","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"25b:18:1","to":"25b:18:26","words":"אמר רב הונא בר מנוח משמיה דרב אחא בריה דרב איקא שרי ליה לבר ישראל למימר ליה לעובד כוכבים שקליה לעבודת כוכבים ואנחיה בשין תיו שלו","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
-{"from":"25b:18:27","to":"25b:19:6","words":"אמר רב אשי האי מאן דסנאי שומעניה שרי ליה לבזוייה בגימ\"ל ושי\"ן האי מאן דשפיר שומעניה שרי לשבוחיה ומאן דשבחיה ינוחו לו ברכות על ראשו: הדרן עלך הקורא את המגילה עומד","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"}
+{"from":"25b:18:27","to":"25b:18:51","words":"אמר רב אשי האי מאן דסנאי שומעניה שרי ליה לבזוייה בגימ\"ל ושי\"ן האי מאן דשפיר שומעניה שרי לשבוחיה ומאן דשבחיה ינוחו לו ברכות על ראשו:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"}
 ],
 "aggadah":[
 {"from":"21a:14:1","to":"21a:14:20","sure":true},
@@ -3226,7 +3227,7 @@
 {"from":"25a:5:1","to":"25a:10:31","sure":false},
 {"from":"25a:15:7","to":"25a:16:19","sure":true},
 {"from":"25a:19:5","to":"25b:15:10","sure":true},
-{"from":"25b:16:8","to":"25b:19:6","sure":true}
+{"from":"25b:16:8","to":"25b:18:51","sure":true}
 ],
 "marks":[
 
@@ -3439,7 +3440,8 @@
 {"from":"25b:14:1","to":"25b:14:7","words":"מעשה דוד ואמנון לא נקרין ולא מתרגמין","source":"beraisa","sure":false,"how":"read","parallels":[{"in":"yerushalmi","place":"Jerusalem Talmud Megillah 4:11:1","words":"נִקְרָא וְלֹא מִיתַּרְגֵּם. בִּרְכַּת כֹּהֲנִים וּמַעֲשֵׂה דָּוִד וְאַמְנוֹן לֹא נִיקְרִין וְלֹא מִיתַּרְגְּמִין.","share":1.0,"sure":true,"by":"wording"},{"in":"tosefta","place":"Tosefta Megillah (Lieberman) 3:31","words":"ומיתרגמין, נקראין ולא מיתרגמין, לא נקראין ולא מיתרגמין. מעשה בראשית נקרא","share":0.64,"sure":true,"by":"reference"}]},
 {"from":"25b:14:8","to":"25b:14:25","words":"והא אמרת מעשה אמנון ותמר נקרא ומתרגם לא קשיא הא דכתיב אמנון בן דוד הא דכתיב אמנון סתמא","source":"gemara","sure":true,"how":"read"},
 {"from":"25b:15:1","to":"25b:16:18","words":"ת\"ר כל המקראות הכתובין בתורה לגנאי קורין אותן לשבח כגון (דברים כח, ל) ישגלנה ישכבנה (דברים כח, כז) בעפולים בטחורים (מלכים ב ו, כה) חריונים דביונים (מלכים ב יח, כז) לאכול את חוריהם ולשתות את מימי שיניהם לאכול את צואתם ולשתות את מימי רגליהם (מלכים ב י, כז) למחראות למוצאות ר' יהושע בן קרחה אומר למחראות כשמן מפני שהוא גנאי לעבודת כוכבים","source":"beraisa","sure":true,"how":"read","parallels":[{"in":"tosefta","place":"Tosefta Megillah (Lieberman) 3:40","words":"אותן בטחורים, וכגון ורבע הקב דביונים בחמשה כסף, לאכל את צאתם ולשתות את מימי רגליהם, וישימם למוצאות עד היום. ר' יהושע בן קרחה אומ' וישימם למוצאות קורין אותו ככתובו, מפני שהוא גנאה של","share":0.56,"sure":true,"by":"wording"}]},
-{"from":"25b:17:1","to":"25b:19:6","words":"אמר רב נחמן כל ליצנותא אסירא בר מליצנותא דעבודת כוכבים דשריא דכתיב (ישעיהו מו, א) כרע בל קרס נבו וכתיב (ישעיהו מו, ב) קרסו כרעו יחדיו לא יכלו מלט משא וגו' ר' ינאי אמר מהכא (הושע י, ה) לעגלות בית און יגורו שכן שומרון כי אבל עליו עמו וכמריו עליו יגילו על כבודו כי גלה ממנו אל תקרי כבודו אלא כבידו אמר רב הונא בר מנוח משמיה דרב אחא בריה דרב איקא שרי ליה לבר ישראל למימר ליה לעובד כוכבים שקליה לעבודת כוכבים ואנחיה בשין תיו שלו אמר רב אשי האי מאן דסנאי שומעניה שרי ליה לבזוייה בגימ\"ל ושי\"ן האי מאן דשפיר שומעניה שרי לשבוחיה ומאן דשבחיה ינוחו לו ברכות על ראשו: הדרן עלך הקורא את המגילה עומד","source":"memra","sure":true,"how":"read"}
+{"from":"25b:17:1","to":"25b:18:51","words":"אמר רב נחמן כל ליצנותא אסירא בר מליצנותא דעבודת כוכבים דשריא דכתיב (ישעיהו מו, א) כרע בל קרס נבו וכתיב (ישעיהו מו, ב) קרסו כרעו יחדיו לא יכלו מלט משא וגו' ר' ינאי אמר מהכא (הושע י, ה) לעגלות בית און יגורו שכן שומרון כי אבל עליו עמו וכמריו עליו יגילו על כבודו כי גלה ממנו אל תקרי כבודו אלא כבידו אמר רב הונא בר מנוח משמיה דרב אחא בריה דרב איקא שרי ליה לבר ישראל למימר ליה לעובד כוכבים שקליה לעבודת כוכבים ואנחיה בשין תיו שלו אמר רב אשי האי מאן דסנאי שומעניה שרי ליה לבזוייה בגימ\"ל ושי\"ן האי מאן דשפיר שומעניה שרי לשבוחיה ומאן דשבחיה ינוחו לו ברכות על ראשו:","source":"memra","sure":true,"how":"read"},
+{"from":"25b:19:1","to":"25b:19:6","words":"הדרן עלך הקורא את המגילה עומד","source":"gemara","sure":false,"how":"program"}
 ],
 "pesukim":[
 {"from":"21a:14:17","to":"21a:14:20","words":"ואתה פה עמד עמדי"},
@@ -3710,7 +3712,7 @@
 {"from":"27a:6:1","to":"27a:6:16","words":"תא שמע אבל מכרו תורה לא יקחו ספרים ספרים הוא דלא הא תורה בתורה שפיר דמי","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
 {"from":"27a:6:17","to":"27a:6:23","words":"מתני' דיעבד כי קא מיבעיא לן לכתחלה","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"27a:7:1","to":"27a:8:12","words":"ת\"ש גוללין ס\"ת במטפחות חומשין וחומשין במטפחות נביאים וכתובים אבל לא נביאים וכתובים במטפחות חומשין ולא חומשין במטפחות ס\"ת קתני מיהת גוללים ס\"ת במטפחות חומשין מטפחות חומשין אין מטפחות ס\"ת לא","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
-{"from":"27a:9:1","to":"27a:9:15","words":"אימא סיפא ולא חומשין במטפחות ס\"ת הא תורה בתורה ש\"ד אלא מהא ליכא למישמע מינה","type":"kushya","kind":"kushya","kind_sure":false,"sure":false,"how":"read"},
+{"from":"27a:9:1","to":"27a:9:15","words":"אימא סיפא ולא חומשין במטפחות ס\"ת הא תורה בתורה ש\"ד אלא מהא ליכא למישמע מינה","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"27a:10:1","to":"27a:10:25","words":"תא שמע מניחין ס\"ת על גבי תורה ותורה ע\"ג חומשין וחומשין ע\"ג נביאים וכתובים אבל לא נביאים וכתובים ע\"ג חומשין ולא חומשין על גבי תורה","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
 {"from":"27a:11:1","to":"27a:11:29","words":"הנחה קאמרת שאני הנחה דלא אפשר דאי לא תימא הכי מיכרך היכי כרכינן והא קא יתיב דפא אחבריה אלא כיון דלא אפשר שרי הכא נמי כיון דלא אפשר שרי","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"27a:12:1","to":"27a:12:18","words":"ת\"ש דאמר רבה בר בר חנה א\"ר יוחנן משום רשב\"ג לא ימכור אדם ס\"ת ישן ליקח בו חדש","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
@@ -3760,7 +3762,7 @@
 {"from":"28a:6:1","to":"28a:6:26","words":"שאלו תלמידיו את רבי נחוניא בן הקנה במה הארכת ימים אמר להם מימי לא נתכבדתי בקלון חברי ולא עלתה על מטתי קללת חברי וותרן בממוני הייתי","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28a:7:1","to":"28a:7:34","words":"לא נתכבדתי בקלון חברי כי הא דרב הונא דרי מרא אכתפיה אתא רב חנא בר חנילאי וקא דרי מיניה א\"ל אי רגילת דדרית במאתיך דרי ואי לא אתייקורי אנא בזילותא דידך לא ניחא לי","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28a:8:1","to":"28a:8:20","words":"ולא עלתה על מטתי קללת חברי כי הא דמר זוטרא כי הוה סליק לפורייה אמר שרי ליה לכל מאן דצערן","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
-{"from":"28a:9:1","to":"28a:9:14","words":"וותרן בממוני הייתי דאמר מר איוב וותרן בממוניה הוה שהיה מניח פרוטה לחנוני מממוניה","type":"statement","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"28a:9:1","to":"28a:9:14","words":"וותרן בממוני הייתי דאמר מר איוב וותרן בממוניה הוה שהיה מניח פרוטה לחנוני מממוניה","type":"statement","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28a:10:1","to":"28a:12:12","words":"שאל ר\"ע את רבי נחוניא הגדול (אמר לו) במה הארכת ימים אתו גווזי וקא מחו ליה סליק יתיב ארישא דדיקלא א\"ל רבי אם נאמר (במדבר כח, ד) כבש למה נאמר אחד אמר להו צורבא מדרבנן הוא שבקוהו א\"ל אחד מיוחד שבעדרו א\"ל מימי לא קבלתי מתנות ולא עמדתי על מדותי וותרן בממוני הייתי","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28a:13:1","to":"28a:13:37","words":"לא קבלתי מתנות כי הא דר' אלעזר כי הוו משדרי ליה מתנות מבי נשיאה לא הוה שקיל כי הוה מזמני ליה לא הוה אזיל אמר להו לא ניחא לכו דאחיה דכתיב (משלי טו, כז) שונא מתנות יחיה","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28a:13:38","to":"28a:13:57","words":"ר' זירא כי הוו משדרי ליה מבי נשיאה לא הוה שקיל כי הוה מזמני ליה אזיל אמר אתייקורי דמתייקרי בי","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
@@ -3778,15 +3780,15 @@
 {"from":"28b:3:5","to":"28b:3:34","words":"חסורי מיחסרא והכי קתני ומכבדין אותן ומרביצין אותן כדי שלא יעלו בהן עשבים א\"ר יהודה אימתי בישובן אבל בחורבנן מניחין אותן לעלות עלו בהם עשבים לא יתלוש מפני עגמת נפש","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:4:1","to":"28b:4:15","words":"א\"ר אסי בתי כנסיות שבבבל על תנאי הן עשויין ואעפ\"כ אין נוהגין בהן קלות ראש","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28b:4:16","to":"28b:4:17","words":"ומאי ניהו","type":"question","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
-{"from":"28b:4:18","to":"28b:4:18","words":"חשבונות","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"28b:4:18","to":"28b:4:18","words":"חשבונות","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:5:1","to":"28b:5:11","words":"אמר רב אסי בהכ\"נ שמחשבין בו חשבונות מלינין בו את המת","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28b:5:12","to":"28b:5:18","words":"מלינין סלקא דעתך לא סגי דלאו הכי","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
-{"from":"28b:5:19","to":"28b:6:3","words":"אלא לסוף שילינו בו מת מצוה: ואין ניאותין בהן:","type":"terutz","kind":"piruk","kind_sure":false,"sure":false,"how":"read"},
+{"from":"28b:5:19","to":"28b:6:3","words":"אלא לסוף שילינו בו מת מצוה: ואין ניאותין בהן:","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:6:4","to":"28b:6:8","words":"אמר רבא חכמים ותלמידיהם מותרין","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28b:6:9","to":"28b:7:9","words":"דאמר ריב\"ל מאי בי רבנן ביתא דרבנן: ואין נכנסין בהן בחמה מפני החמה ובגשמים מפני הגשמים:","type":"proof","kind":"siyua","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:7:10","to":"28b:7:42","words":"כי הא דרבינא ורב אדא בר מתנה הוו קיימי ושאלי שאילתא מרבא אתא זילחא דמיטרא עיילי לבי כנישתא אמרי האי דעיילינן לבי כנישתא לאו משום מיטרא אלא משום דשמעתא בעא צילותא כיומא דאסתנא","type":"statement","kind":"maaseh","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28b:8:1","to":"28b:8:16","words":"א\"ל רב אחא בריה דרבא לרב אשי אי אצטריך ליה לאיניש למיקרי גברא מבי כנישתא מאי","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
-{"from":"28b:8:17","to":"28b:9:5","words":"א\"ל אי צורבא מרבנן הוא לימא הלכתא ואי תנא הוא לימא מתני' ואי קרא הוא לימא פסוקא ואי לא לימא ליה לינוקא אימא לי פסוקיך א\"נ נישהי פורתא וניקום: ומספידין בהן הספד של רבים:","type":"answer","kind":"perush","kind_sure":false,"sure":false,"how":"read"},
+{"from":"28b:8:17","to":"28b:9:5","words":"א\"ל אי צורבא מרבנן הוא לימא הלכתא ואי תנא הוא לימא מתני' ואי קרא הוא לימא פסוקא ואי לא לימא ליה לינוקא אימא לי פסוקיך א\"נ נישהי פורתא וניקום: ומספידין בהן הספד של רבים:","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:9:6","to":"28b:9:8","words":"ה\"ד הספידא דרבים","type":"question","kind":"perush","kind_sure":false,"sure":true,"how":"read"},
 {"from":"28b:9:9","to":"28b:9:17","words":"מחוי רב חסדא כגון הספידא דקאי ביה רב ששת","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
 {"from":"28b:9:18","to":"28b:9:26","words":"מחוי רב ששת כגון הספידא דקאי ביה רב חסדא","type":"answer","kind":"perush","kind_sure":true,"sure":true,"how":"read"},
@@ -3981,8 +3983,7 @@
 {"from":"32a:15:1","to":"32a:15:4","words":"בלא מצות סלקא דעתך","type":"kushya","kind":"kushya","kind_sure":true,"sure":true,"how":"read"},
 {"from":"32a:15:5","to":"32a:15:12","words":"אלא אמר אביי נקבר ערום בלא אותה מצוה","type":"terutz","kind":"piruk","kind_sure":true,"sure":true,"how":"read"},
 {"from":"32a:16:1","to":"32a:16:18","words":"אמר רבי ינאי בריה דרבי ינאי סבא משמיה דרבי ינאי רבה מוטב תיגלל המטפחת ואל יגלל ספר תורה:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
-{"from":"32a:17:20","to":"32a:17:39","words":"ת\"ר משה תיקן להם לישראל שיהו שואלין ודורשין בענינו של יום הלכות פסח בפסח הלכות עצרת בעצרת הלכות חג בחג:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"},
-{"from":"32a:18:1","to":"32a:18:8","words":"הדרן עלך בני העיר וסליקא לה מסכת מגילה","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"}
+{"from":"32a:17:20","to":"32a:17:39","words":"ת\"ר משה תיקן להם לישראל שיהו שואלין ודורשין בענינו של יום הלכות פסח בפסח הלכות עצרת בעצרת הלכות חג בחג:","type":"statement","kind":"shemaata","kind_sure":false,"sure":true,"how":"read"}
 ],
 "aggadah":[
 {"from":"26a:13:1","to":"26a:16:10","sure":true},
@@ -4248,7 +4249,7 @@
 {"from":"32a:15:5","to":"32a:16:18","words":"אלא אמר אביי נקבר ערום בלא אותה מצוה אמר רבי ינאי בריה דרבי ינאי סבא משמיה דרבי ינאי רבה מוטב תיגלל המטפחת ואל יגלל ספר תורה:","source":"memra","sure":true,"how":"read"},
 {"from":"32a:17:1","to":"32a:17:19","words":"(ויקרא כג, מד) וידבר משה את מועדי ה' אל בני ישראל מצותן שיהיו קורין אותן כל אחד ואחד בזמנו:","source":"mishnah","sure":true,"how":"read"},
 {"from":"32a:17:20","to":"32a:17:39","words":"ת\"ר משה תיקן להם לישראל שיהו שואלין ודורשין בענינו של יום הלכות פסח בפסח הלכות עצרת בעצרת הלכות חג בחג:","source":"beraisa","sure":true,"how":"read","parallels":[{"in":"sifrei","place":"Sifrei Bamidbar 66:1","words":"פסח בפסח הלכות עצרת בעצרת הלכות החג בחג מכאן אמרו משה תקן להם לישראל להיות שואלים ודורשים בענין:","share":0.85,"sure":true,"by":"wording"},{"in":"sifra","place":"Sifra Emor:Chapter 17:12","words":"משה אומר להם לישראל הלכות פסח בפסח, הלכות עצרת בעצרת, והלכות חג בחג. בלשון שהיה שומע, בו בלשון הוא אומר לישראל, וכל פרשיות נאמרו בענין אחד.","share":0.73,"sure":true,"by":"wording"},{"in":"yerushalmi","place":"Jerusalem Talmud Pesachim 1:1:16","words":"הַפֶּסַח בְּפֶסַח. הִילְכוֹת עֲצֶרֶת בָּעֲצֶרֶת. הִילְכוֹת חַג בְּחַג. בְּבֵית וַועַד שׁוֹאֲלִין קוֹדֶם לִשְׁלֹשִׁים יוֹם. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר. שְׁתֵּי שַׁבָּתוֹת. אַתְיָיא דְרִבִּי יוֹחָנָן כְּרַבָּנִין. וְדַחֲבֵרַיָיא כְרַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל. אָמַר רִבִּי יוֹחָנָן. טַעֲמוֹן דְּרַבָּנִין. שֶׁכֵּן","share":0.65,"sure":true,"by":"reference"},{"in":"tosefta","place":"Tosefta Megillah (Lieberman) 3:5","words":"בפסח, והלכות עצרת בעצרת, והלכות החג בחג. בבית הועד, שואלין בהלכות הפסח קודם לפסח שלשים יום, רבן שמעון בן גמליאל אומ' שתי שבתות. יום טוב הראשון של פסח,","share":0.53,"sure":true,"by":"reference"}]},
-{"from":"32a:18:1","to":"32a:18:8","words":"הדרן עלך בני העיר וסליקא לה מסכת מגילה","source":"gemara","sure":false,"how":"read"}
+{"from":"32a:18:1","to":"32a:18:8","words":"הדרן עלך בני העיר וסליקא לה מסכת מגילה","source":"gemara","sure":false,"how":"program"}
 ],
 "pesukim":[
 {"from":"26a:9:5","to":"26a:9:7","words":"בבית ארץ אחוזתכם"},
