@@ -4,7 +4,7 @@ Every passage of the Talmud Bavli, all 37 masechtos, labelled: what it does (que
 (Mishnah, beraisa, memra, the Gemara itself) and which sages are named, with their generation and place. Labels only, no explanations.
 Each layer can be used alone or with the others, for example to colour a page.
 
-**Made by a program that learned from pages reviewed by AI. No talmid chacham has checked it.** Every label says whether the program is
+**Computer generated.** Every label says whether the program is
 sure of it (`sure`); please show the others as doubtful, or leave them out. How often it was right: below.
 
 ## The files
