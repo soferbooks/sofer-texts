@@ -18,13 +18,15 @@ One JSON file for each masechta, one label on a line. In each perek (`perakim`):
 | `marks` | The closing words `teiku` (תיקו) and `tiyuvta` (תיובתא) |
 | `sources` | `source`: `mishnah`, `beraisa`, `memra`, `gemara` (סתמא דגמרא). A beraisa has `parallels`: similar wording found in the Tosefta, Mechilta, Sifra, Sifrei or Yerushalmi, with the place. `by: reference`: the place is one that a scholar or Mesoras HaShas names for that page, and the wording there was found alike; `by: wording`: found by the wording alone |
 | `pesukim` | Pesukim quoted |
-| `sages` | Each name: `sage`, `generation`, `place_of_sage` (`bavel`, `eretz_yisrael`). `group`: Beis Shammai or Beis Hillel. `place_by: title`: his place is not recorded and was taken from the title (Rav or Rabbi) |
+| `sages` | Each name: `sage`, `generation`, `place_of_sage` (`bavel`, `eretz_yisrael`). `group`: Beis Shammai or Beis Hillel. `place_by: title`: his place is not recorded and was taken from the title (Rav or Rabbi). `beside`: he shares his name with others, and was told apart by this sage who speaks with him |
 
 - **Where:** `from` and `to` are daf : segment : word, counted from 1, both included, in the Wikisource Talmud Bavli as Sefaria has it.
   `words` are the words themselves, so a label can be put on another text.
 - **How:** `how` in `types` and `sources` is `read` (an AI reader went over the passage) or `program`.
 - **Generations:** T1-T5 tannaim, A0 the generation between, A1-A8 amoraim, Z1-Z5 the zugos. "A2 / A4": the sources differ. `null`: not known,
   or several sages have the name.
+- **Sages of one name** (four Rav Kahanas, two Ravinas, three Rav Asis ...) are told apart by whom each one speaks with. Where nobody beside him shows
+  which he is, the label is not `sure`; where it could be one of two, the generation gives both ("A1-A2").
 - `sages.json`: every name found, with its generation, place and where each came from.
 
 ## The kinds
@@ -63,14 +65,15 @@ Measured on 417 passages from eight masechtos that the program never learned fro
 ## In numbers
 
 104,942 passages (67% sure; 8,423 gone over by an AI reader), 887 stretches of aggadah, 84,361 names of sages
-(93% with a generation), 17,178 pesukim, 11,076 beraisos, 6,096 of them with a sure parallel.
+(95% with a generation), 17,178 pesukim, 11,076 beraisos, 6,096 of them with a sure parallel.
 
 ## Made with
 
 - The text: Wikisource's Talmud Bavli (CC BY-SA), from Sefaria.
 - The program: Dicta's BEREL 3.0 language model (Apache 2.0), taught on our reviewed pages, with hints from existing study aids; none of
   their words are here.
-- Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision in `sages.json`) and Sefaria's topics.
+- Generations and places: Hebrew Wikipedia (CC BY-SA; page and revision in `sages.json`) and Sefaria's topics; for about 330 lesser-known sages, facts learned from the
+  Rabbinic Citation Network (Satlow and Sperling) and checked against the sages beside them in the Gemara.
 - Where to look for parallels: Mesoras HaShas and other links in Sefaria's library, Lieberman's Masoret HaTosefta and Tosefta Kifshutah (CC BY), and a
   modern commentary on the Yerushalmi; from all these only the places were taken. The Yerushalmi was also searched in the Venice and Mechon Mamre
   texts, whose spelling is nearer to the Gemara's.
