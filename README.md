@@ -6,6 +6,24 @@ Sefaria and other libraries.
 Each folder is one sefer, in [Sefaria's export format](https://github.com/Sefaria/Sefaria-Export) (one JSON file
 per edition, the text shaped as Sefaria's own edition of that book, so it can be imported beside it).
 
+## To read on a phone
+
+Each translation also has a page of its own, with its footnotes. Opened once, it can be read without internet, and it
+keeps itself up to date:
+
+- [The Vilna Gaon on Mishlei (in progress)](https://soferbooks.github.io/sofer-texts/gra-mishlei/)
+- [Moreh Nevuchim](https://soferbooks.github.io/sofer-texts/moreh-nevuchim/)
+- [Nefesh HaChaim](https://soferbooks.github.io/sofer-texts/nefesh-hachaim/)
+- [Pinot HaMerkavah](https://soferbooks.github.io/sofer-texts/pinos-hamerkavah/)
+- [Sefer HaHiggayon](https://soferbooks.github.io/sofer-texts/sefer-hahiggayon/)
+- [Moreh BeEtzba](https://soferbooks.github.io/sofer-texts/moreh-beetzba/)
+- [Tziporen Shamir](https://soferbooks.github.io/sofer-texts/tziporen-shamir/)
+- [Kesher Gudal](https://soferbooks.github.io/sofer-texts/kesher-gudal/)
+- [Kaf Achat](https://soferbooks.github.io/sofer-texts/kaf-achat/)
+- [Yosef BeSeder](https://soferbooks.github.io/sofer-texts/yosef-beseder/)
+- [Sansan LeYair](https://soferbooks.github.io/sofer-texts/sansan-leyair/)
+- [Birkon, nusach Edot HaMizrach](https://soferbooks.github.io/sofer-texts/birkon-edot-hamizrach-linear/)
+
 ## Translations
 
 Each has our English beside the Hebrew we checked (`english.json`, `hebrew.json`).
