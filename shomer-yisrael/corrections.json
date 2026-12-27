@@ -18,6 +18,12 @@
    "evidence": "the pasuk and another old print (page 240)"
   },
   {
+   "place": "Shomer Yisrael 2:5",
+   "text": "כאמור. ויאמר:",
+   "fix": "כאמור. ויאמר: נא גבור דורשי יחודך כבבת שמרם: ויחזור פעם ג׳ ישר והפוך כאמור. ויאמר:",
+   "evidence": "the Livorno 1842 print (on Wikisource) has the line and the third round, which two other prints skip (from one ויאמר to the next)"
+  },
+  {
    "place": "Shomer Yisrael 3:1",
    "text": "כתב ספר הקנה",
    "fix": "כתב בספר הקנה",
@@ -82,6 +88,24 @@
    "text": "שמעה ה׳",
    "fix": "שמעה כחסדך ה׳",
    "evidence": "the pasuk, and he himself in siman 6; left out by the typist"
+  },
+  {
+   "place": "Shomer Yisrael 5:1",
+   "text": "סימני הקטרת",
+   "fix": "סמני הקטרת",
+   "evidence": "the Livorno 1842 print (on Wikisource)"
+  },
+  {
+   "place": "Shomer Yisrael 6:3",
+   "text": "רוח חזזית.",
+   "fix": "רוח תזזית.",
+   "evidence": "the Livorno 1842 print (on Wikisource); Bamidbar Rabbah 19:8"
+  },
+  {
+   "place": "Shomer Yisrael 6:3",
+   "text": "רוח חציצית.",
+   "fix": "רוח חצונית.",
+   "evidence": "the Livorno 1842 print (on Wikisource)"
   },
   {
    "place": "Shomer Yisrael 13:4",
