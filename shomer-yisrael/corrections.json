@@ -1,0 +1,99 @@
+{
+ "book": "Shomer Yisrael",
+ "he_book": "שומר ישראל",
+ "edition": "Avodat HaKodesh, Pressburg, 1859",
+ "library": "Sefaria",
+ "source": "https://www.nli.org.il/he/books/NNL01",
+ "corrections": [
+  {
+   "place": "Shomer Yisrael 1:2",
+   "text": "מפה",
+   "fix": "מפח",
+   "evidence": "the pasuk; also his own reversed text below and another old print (page 240)"
+  },
+  {
+   "place": "Shomer Yisrael 1:3",
+   "text": "באהליך",
+   "fix": "באהלך",
+   "evidence": "the pasuk and another old print (page 240)"
+  },
+  {
+   "place": "Shomer Yisrael 3:1",
+   "text": "כתב ספר הקנה",
+   "fix": "כתב בספר הקנה",
+   "evidence": "another old print has בספר (page 242)"
+  },
+  {
+   "place": "Shomer Yisrael 3:7",
+   "text": "לך לברך הגדולה לל״ה",
+   "fix": "לך לבדך הגדולה לל״ה",
+   "evidence": "another old print has לבדך (page 242)"
+  },
+  {
+   "place": "Shomer Yisrael 3:42",
+   "text": "הליצוני הממוני הדימונו הה״ה",
+   "fix": "הליצוני הממוני הדימוני הה״ה",
+   "evidence": "another old print has הדימוני, like the two words before it (page 242)"
+  },
+  {
+   "place": "Shomer Yisrael 3:44",
+   "text": "ואינמו וצורים לבלות וו״ל",
+   "fix": "ואינמו וצורם לבלות וו״ל",
+   "evidence": "another old print has וצורם, as Tehillim 49:15 (page 242)"
+  },
+  {
+   "place": "Shomer Yisrael 3:75",
+   "text": "היה היה ויהיה",
+   "fix": "היה הוה ויהיה",
+   "evidence": "another old print has היה הוה ויהיה (page 243)"
+  },
+  {
+   "place": "Shomer Yisrael 4:3",
+   "text": "אן",
+   "fix": "אז",
+   "evidence": "the pasuk"
+  },
+  {
+   "place": "Shomer Yisrael 4:8",
+   "text": "הפה",
+   "fix": "הפח",
+   "evidence": "the pasuk and another old print (page 245)"
+  },
+  {
+   "place": "Shomer Yisrael 4:24",
+   "text": "יריאך",
+   "fix": "יראיך",
+   "evidence": "the pasuk"
+  },
+  {
+   "place": "Shomer Yisrael 4:38",
+   "text": "עינו",
+   "fix": "עיני",
+   "evidence": "the pasuk"
+  },
+  {
+   "place": "Shomer Yisrael 4:42",
+   "text": "רגל.",
+   "fix": "רגליו.",
+   "evidence": "the pasuk and another old print (page 251)"
+  },
+  {
+   "place": "Shomer Yisrael 4:44",
+   "text": "שמעה ה׳",
+   "fix": "שמעה כחסדך ה׳",
+   "evidence": "the pasuk, and he himself in siman 6; left out by the typist"
+  },
+  {
+   "place": "Shomer Yisrael 13:4",
+   "text": "לעבודתיך",
+   "fix": "לעבודתך",
+   "evidence": "another old print has לעבודתך (page 256)"
+  },
+  {
+   "place": "Shomer Yisrael 15:3",
+   "text": "ובחסדך",
+   "fix": "ובחסדיך",
+   "evidence": "another old print has ובחסדיך (page 257), as the word after it asks"
+  }
+ ]
+}
