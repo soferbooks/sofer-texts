@@ -55,6 +55,11 @@ Our own editions of the Hebrew and Aramaic: corrected, vowelled or marked.
 | Aderet Eliyahu on Nach (אדרת אליהו על נ״ך), the Gra | [aderet-eliyahu-on-nach](aderet-eliyahu-on-nach) | The Vilna 1871 text from Dicta's library, arranged by sefer, perek and pasuk. |
 | Midrash Rabbah, Ibn Ezra and Rashbam from Daat, corrected (מדרש רבה, אבן עזרא ורשב״ם, מאתר דעת) | [daat-corrected](daat-corrected) | The texts of [Daat](https://www.daat.ac.il) with typing errors corrected; abbreviations written out and sources added in places. Midrash Rabbah on the Torah (five sefarim), Ibn Ezra on eleven sefarim of Nach, Rashbam on Shemos to Devarim. The texts are public domain (Vayikra, Bamidbar and Devarim Rabbah from Daat's own pages, the rest by way of Sefaria) and stay so: the licence below does not apply to this folder. Please credit Daat. |
 
+## Drafts (טיוטות)
+
+[ocr-drafts](ocr-drafts): some ninety files a program read from old printings - Hagahos HaBach, the Mordechai, Shitah Mekubetzes, Hagahos Maimoniyos,
+Rabbeinu Yonah on Mishlei and others. **Not finished editions:** they have mistakes, and doubtful words are marked `[?]`.
+
 ## Licence
 
 All except `daat-corrected` (public domain) are released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): free to share and adapt,
