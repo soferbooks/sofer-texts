@@ -5,6 +5,7 @@ through them against the page. They have mistakes: words misread, a line out of 
 another commentary printed beside. Do not rely on them for halachah, and do not print them as they are.
 
 - The words stand line by line as in the printing. `[12]` is the page of the scan the lines are from, not a daf.
+  (Tosafos Shantz on Eduyos is by perek and mishnah, `[1:2]`; its doubtful words are counted, not marked.)
 - `[?]` after a word: the program was not sure of it. Words without it can be wrong too.
 - They are replaced as the reading gets better.
 
@@ -12,6 +13,7 @@ Corrections are welcome: open an issue, or help check the words at https://sofer
 
 | Sefer | Printing | Words | In doubt |
 |---|---|---|---|
+| [תוספות שאנץ (הר"ש) על עדיות](<tosafos-shantz-on-eduyos.txt>) | the Vilna Shas, 1883 | 8,154 | 53 (1%) |
 | [רבינו יונה על משלי](<rabbeinu-yonah-on-mishlei.txt>) | Berlin 1910 | 58,737 | 2,047 (3%) |
 | [חסיד יעבץ על אבות](<chasid-yaavetz-on-avos.txt>) | Warsaw 1880 | 86,814 | 853 (1%) |
 | [עקידת יצחק על המגילות](<akeidas-yitzchak-on-the-megillos.txt>) | Lemberg 1868 | 79,277 | 2,643 (3%) |
