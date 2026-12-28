@@ -17,7 +17,7 @@ some comments stand by the wrong word, and here and there a word of Rashi's is l
 
 | Folder | The Gemara | Rashi |
 |---|---|---|
-| `corrected` | Dicta's: uncensored, abbreviations written out, with nikud | corrected by Sofer: censored words put back, slips mended, abbreviations written out |
+| `corrected` | Dicta's: uncensored, abbreviations written out, with nikud | corrected by Sofer: censored words put back, slips mended, abbreviations written out; with nikud |
 | `vilna` | the words as the Vilna Shas has them, no nikud | the same |
 
 One JSON file for each masechta:
@@ -30,6 +30,8 @@ One JSON file for each masechta:
 - The lines of an amud are the segments of the Gemara as Sefaria divides it, in the same order and number, so each can be put beside Sefaria's.
   A line that is empty (35 in `corrected`) is a segment that this Gemara text does not have.
 - `<span class="r">`: Rashi. Everything outside it is the Gemara, every word of it, in its order.
+- **The nikud on Rashi is made by computer** and is not proofread, so there are mistakes in it; a few of his words, and a few whole comments, have none.
+  To take it off, remove U+05B0 to U+05BC, U+05C1, U+05C2 and U+05C7 inside the `r` spans; the letters are the same without it.
 - `<b>` inside Rashi: the Gemara's words that he takes up again in a second explanation.
 - `<img>` inside Rashi: one of his drawings, held in the file itself.
 - Bava Basra has Rashi as far as he goes, to 29a; from there on it is the Gemara alone. The Rashbam is not here.
@@ -41,6 +43,7 @@ One JSON file for each masechta:
 - The Gemara: `corrected`, Dicta's [Talmud Bavli with Nikud](https://github.com/Dicta-Israel-Center-for-Text-Analysis/Talmud-Bavli-with-Nikud) (CC BY-SA);
   `vilna`, Hebrew Wikisource's Talmud Bavli (CC BY-SA), by way of Sefaria, from which `corrected` also has the closing lines of the perakim.
 - Rashi: the Vilna edition, by way of Sefaria (public domain; Sanhedrin from Wikisource, CC BY-SA).
+- The nikud on Rashi (`corrected` only): by computer, with Dicta's free tools.
 - The punctuation, in both, is computer generated.
 
 ## Licence
