@@ -14,6 +14,8 @@ keeps itself up to date:
 - [The Vilna Gaon on Mishlei](https://soferbooks.github.io/sofer-texts/gra-mishlei/)
 - [Moreh Nevuchim](https://soferbooks.github.io/sofer-texts/moreh-nevuchim/)
 - [Ben Ish Chai, Halachot](https://soferbooks.github.io/sofer-texts/ben-ish-chai/)
+- [Tzelem Elokim](https://soferbooks.github.io/sofer-texts/tzelem-elokim/)
+- [Tur and Beis Yosef, Choshen Mishpat 371](https://soferbooks.github.io/sofer-texts/tur-cm-371/)
 - [Nefesh HaChaim](https://soferbooks.github.io/sofer-texts/nefesh-hachaim/)
 - [Pinot HaMerkavah](https://soferbooks.github.io/sofer-texts/pinos-hamerkavah/)
 - [Sefer HaHiggayon](https://soferbooks.github.io/sofer-texts/sefer-hahiggayon/)
@@ -39,6 +41,7 @@ Each has our English beside the Hebrew we checked (`english.json`, `hebrew.json`
 | Moreh Nevuchim (מורה נבוכים), the Rambam, Ibn Tibbon's translation | [moreh-nevuchim](moreh-nevuchim) | The whole sefer, all three parts. `hebrew.json`: Ibn Tibbon's Hebrew as Sefaria has it, checked and corrected (the letters only here). `english.json`: an elucidated translation in classic English with footnotes and charts, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-the-guide-for-the-perplexed.json`: our insights on it, each on its passage. |
 | The Vilna Gaon on Mishlei (ביאור הגר״א על משלי) | [gra-mishlei](gra-mishlei) | `hebrew.json`: the peirush as his talmid R' Menachem Mendel wrote it down, by perek and pasuk, doubtful words checked in the Vilna 1882 print, vowelled (Dicta's Nakdan, checked), with sources added in round brackets. `english.json`: an elucidated translation in Yeshiva English - the literal words in bold, short explanations in plain type - with notes, translated with AI and checked phrase by phrase against the Hebrew. |
 | Ben Ish Chai (בן איש חי), the Halachot of both years, Rabbenu Yosef Chaim of Baghdad | [ben-ish-chai](ben-ish-chai) | `hebrew.json`: the text from Hebrew Wikisource, corrected by the 1932 print, vowelled (Dicta's Nakdan, checked), with sources added in round brackets. `english.json`: an elucidated translation in Yeshiva English (Sefardi pronunciation) - the literal words in bold, short explanations in plain type - with notes giving each halachah's place in the Shulchan Aruch, translated with AI and checked phrase by phrase against the Hebrew. |
+| Tzelem Elokim (צלם אלהים), Rabbi Eliezer Ben-David | [tzelem-elokim](tzelem-elokim) | `english.json`: an elucidated translation in Yeshiva English - the literal words in bold, short explanations in plain type - with notes, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-tzelem-elokim.json`: our insights on it, each on its passage. |
 | Nefesh HaChaim (נפש החיים), Rabbi Chaim of Volozhin | [nefesh-hachaim](nefesh-hachaim) | `hebrew.json`: the Vilna 1874 text (from Sefaria), corrected, vowelled (Dicta's Nakdan, checked), with sources added in round brackets. `english.json`: an elucidated translation in Yeshiva English - the literal words in bold, short explanations in plain type - with notes, translated with AI and checked phrase by phrase against the Hebrew. `insights-on-nefesh-hachaim.json`: our insights on it, each on its passage. |
 
 ## Hebrew texts

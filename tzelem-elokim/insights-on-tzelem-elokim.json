@@ -1,0 +1,1450 @@
+{
+ "title": "Insights on Tzelem Elokim",
+ "heTitle": "עיונים על צלם אלהים",
+ "categories": [
+  "Jewish Thought",
+  "Rabbi Eliezer Ben-David",
+  "Commentary"
+ ],
+ "language": "en",
+ "actualLanguage": "en",
+ "direction": "ltr",
+ "versionTitle": "Sofer's insights on the elucidation",
+ "versionSource": "Written with AI by Sofer (soferbooks.com), with the elucidation of Tzelem Elokim",
+ "license": "CC-BY-SA",
+ "sofer_ai_translation": true,
+ "schema": {
+  "nodeType": "SchemaNode",
+  "titles": [
+   {
+    "text": "Insights on Tzelem Elokim",
+    "lang": "en",
+    "primary": true
+   },
+   {
+    "text": "עיונים על צלם אלהים",
+    "lang": "he",
+    "primary": true
+   }
+  ],
+  "key": "Insights on Tzelem Elokim",
+  "nodes": [
+   {
+    "key": "S1",
+    "title": "S1",
+    "enTitle": "S1",
+    "heTitle": "הסכמה",
+    "titles": [
+     {
+      "text": "הסכמה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S2",
+    "title": "S2",
+    "enTitle": "S2",
+    "heTitle": "הקדמה",
+    "titles": [
+     {
+      "text": "הקדמה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S3",
+    "title": "S3",
+    "enTitle": "S3",
+    "heTitle": "נעשה אדם בצלמנו כדמותינו",
+    "titles": [
+     {
+      "text": "נעשה אדם בצלמנו כדמותינו",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S4",
+    "title": "S4",
+    "enTitle": "S4",
+    "heTitle": "נעשה ונשמע",
+    "titles": [
+     {
+      "text": "נעשה ונשמע",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S5",
+    "title": "S5",
+    "enTitle": "S5",
+    "heTitle": "שיתוק",
+    "titles": [
+     {
+      "text": "שיתוק",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S6",
+    "title": "S6",
+    "enTitle": "S6",
+    "heTitle": "מידות",
+    "titles": [
+     {
+      "text": "מידות",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S7",
+    "title": "S7",
+    "enTitle": "S7",
+    "heTitle": "לוחות",
+    "titles": [
+     {
+      "text": "לוחות",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S8",
+    "title": "S8",
+    "enTitle": "S8",
+    "heTitle": "פסול לך",
+    "titles": [
+     {
+      "text": "פסול לך",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S9",
+    "title": "S9",
+    "enTitle": "S9",
+    "heTitle": "תרדמה ושינה",
+    "titles": [
+     {
+      "text": "תרדמה ושינה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S10",
+    "title": "S10",
+    "enTitle": "S10",
+    "heTitle": "אדם",
+    "titles": [
+     {
+      "text": "אדם",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S11",
+    "title": "S11",
+    "enTitle": "S11",
+    "heTitle": "המבחן הגדול",
+    "titles": [
+     {
+      "text": "המבחן הגדול",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S12",
+    "title": "S12",
+    "enTitle": "S12",
+    "heTitle": "קול האישה",
+    "titles": [
+     {
+      "text": "קול האישה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S13",
+    "title": "S13",
+    "enTitle": "S13",
+    "heTitle": "ישן לו",
+    "titles": [
+     {
+      "text": "ישן לו",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S14",
+    "title": "S14",
+    "enTitle": "S14",
+    "heTitle": "ולאדם לא מצא עזר כנגדו",
+    "titles": [
+     {
+      "text": "ולאדם לא מצא עזר כנגדו",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S15",
+    "title": "S15",
+    "enTitle": "S15",
+    "heTitle": "זכר ונקבה בראם",
+    "titles": [
+     {
+      "text": "זכר ונקבה בראם",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S16",
+    "title": "S16",
+    "enTitle": "S16",
+    "heTitle": "בצלם אלהים",
+    "titles": [
+     {
+      "text": "בצלם אלהים",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S17",
+    "title": "S17",
+    "enTitle": "S17",
+    "heTitle": "בצלמנו כדמותנו - הלוחות",
+    "titles": [
+     {
+      "text": "בצלמנו כדמותנו - הלוחות",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S18",
+    "title": "S18",
+    "enTitle": "S18",
+    "heTitle": "חכמה בינה דעת",
+    "titles": [
+     {
+      "text": "חכמה בינה דעת",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S19",
+    "title": "S19",
+    "enTitle": "S19",
+    "heTitle": "איכה",
+    "titles": [
+     {
+      "text": "איכה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S20",
+    "title": "S20",
+    "enTitle": "S20",
+    "heTitle": "בהבראם",
+    "titles": [
+     {
+      "text": "בהבראם",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S21",
+    "title": "S21",
+    "enTitle": "S21",
+    "heTitle": "השדה",
+    "titles": [
+     {
+      "text": "השדה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S22",
+    "title": "S22",
+    "enTitle": "S22",
+    "heTitle": "שלבי ירידה",
+    "titles": [
+     {
+      "text": "שלבי ירידה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S23",
+    "title": "S23",
+    "enTitle": "S23",
+    "heTitle": "צלם אלהים - ישראל",
+    "titles": [
+     {
+      "text": "צלם אלהים - ישראל",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S24",
+    "title": "S24",
+    "enTitle": "S24",
+    "heTitle": "איכה",
+    "titles": [
+     {
+      "text": "איכה",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   },
+   {
+    "key": "S25",
+    "title": "S25",
+    "enTitle": "S25",
+    "heTitle": "אני ישראל",
+    "titles": [
+     {
+      "text": "אני ישראל",
+      "lang": "he",
+      "primary": true
+     }
+    ],
+    "nodeType": "JaggedArrayNode",
+    "depth": 2,
+    "sectionNames": [
+     "Paragraph",
+     "Comment"
+    ],
+    "addressTypes": [
+     "Integer",
+     "Integer"
+    ]
+   }
+  ]
+ },
+ "text": {
+  "S1": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "S2": [
+   []
+  ],
+  "S3": [
+   [
+    "Who Is \"Us\"? Hashem is One. To whom did He say \"Let <i>us</i> make man\"? Rashi says He was speaking to the angels. Man would be like them, and they might be jealous, so He consulted them, to teach that the great should ask leave of the small. The Torah took the risk that heretics would misread the word \"us\" in order to teach us this humility (Rashi, <i>Bereishis</i> 1:26). The Ramban says He was speaking to the earth. After the first day, Hashem made things out of what was already there: \"Let the waters swarm,\" \"Let the earth bring forth.\" With man, He says to the earth, \"You and I\": the earth will give the body, as it did for the animals, and Hashem will give the soul from Above. That is why it says \"in <i>our</i> <i>tzelem</i>\": man is like both of them, in his body like the earth and in his soul like those above (Ramban, <i>Bereishis</i> 1:26, in the name of R' Yosef Kimchi). The <i>Mei HaShiloach</i> says He was speaking to all the creatures. They saw what they lacked: there was no one among them who could join their life to Hashem. He told every one of them to give of its own strength to man, so that man would have a share in them all. They stand ready to help him, and what he does comes back to them. When he does good, it is good for them, and when he does evil they suffer too, as in the generation of the Flood (<i>Mei HaShiloach</i>, <i>Bereishis</i> 1:26). Rav Ben-David says He was speaking to man. All the others explain who had a share on the sixth day. He asks who has a share in what was still not done when the sixth day ended. \"Let us make man in our <i>tzelem</i>, after our <i>demus</i>,\" it says, but then only \"And Elokim created man in His <i>tzelem</i>.\" The <i>demus</i> is missing, because that part is ours (see note 12). In <i>VeZos HaMenuchah</i> he finds the same thing in the pesukim of Shabbos. If Hashem finished His work, why does it say that He <i>rested</i> from it? One rests from work that is not yet done. The making of man had been spoken of and was not complete, and on the seventh day Hashem stopped. That is what the parashah ends with: the work \"that Elokim created, <i>to make</i>\" (<i>Bereishis</i> 2:3). It was left to be made. And that is why He blessed that day and made it holy: the blessing and holiness of Shabbos help to complete the <i>demus</i> of man (<i>VeZos HaMenuchah</i>, vol. 1, ch. 1)."
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "S4": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "Can One Do Before He Hears? How can people say \"we will do\" before they have heard what to do? According to one Midrash, Moshe Rabbeinu himself asked them this: \"Is doing possible without hearing? Hearing is what brings to doing!\" They answered, \"We will do what we hear\" (<i>Mechilta DeRabbi Shimon bar Yochai</i>, <i>Shemos</i> 24:7). Read this way, there is no riddle. But a voice from Heaven called it \"this secret, which the ministering angels use\" (<i>Shabbos</i> 88a). What is the secret? Rashi says it is readiness. Other servants listen first, to know whether they can take the command upon themselves. The angels are ready before they hear (<i>Shabbos</i> 88a). The <i>Beis HaLevi</i> adds that ordinary hearing is already included in <i>naaseh</i>, since nobody can do what he was never told. <i>Nishma</i> means hearing with the heart, to understand the depth of the mitzvos. But one who thinks he knows the reason for a mitzvah may come to add to it or take away from it. That is why they first accepted to do as if they had no understanding at all, and only then to learn and understand (<i>Beis HaLevi</i>, <i>Ki Sisa</i>). The Maharal finds the secret in what an angel is. Other people do a thing because they first know that it is good for them. An angel is created for its task; the doing is there in its very making, and the knowing follows. Yisrael, too, were created to serve Hashem. Doing is the main thing, like the fruit of the <i>tapuach</i>, which comes before its leaves, and understanding is like the leaves (<i>Tiferes Yisrael</i>, ch. 29). For Rav Ben-David as well, <i>nishma</i> means \"we will understand.\" But he asks how a person comes to hear at all. The words of Hashem are very deep, and one who has not prepared himself may not hear them rightly. What prepares him is <i>naaseh</i>. The angels hear only the voice of Hashem and nothing else, and by putting <i>naaseh</i> first Yisrael rose to that level (<i>VeZos HaMenuchah</i> 1:5). It is by doing the mitzvos that we can best understand His will (<i>Siach HaShirah</i> 4:10). All of them agree that the deed does not wait for the reason. They part over what the understanding is. In the <i>Beis HaLevi</i> the deed has to be guarded from it, and in the Maharal it follows behind the deed. In this sefer it is what the deed is for: <i>naaseh</i> builds the <i>tzelem</i>, and <i>nishma</i> is the <i>demus</i> that a person reaches through it (Chapter One)."
+   ]
+  ],
+  "S5": [
+   [],
+   [
+    "Why Teach Him, Only to Make Him Forget? In his mother's womb a child is taught the whole Torah. When he comes out into the world, an angel strikes him on the mouth and makes him forget it all (<i>Niddah</i> 30b). If he is going to forget it, why was he taught? The Chida asks this, and he answers from the oath. The child is about to swear that he will be a tzaddik. How can he swear to keep a Torah that he does not know? He is taught first, and then he swears to keep what he was taught. The Chida adds another reason, following an idea of the Alshich. The spirit of the Torah is poured into his soul, and if he later chooses to toil in it, he will find it easier to understand (<i>Pesach Einayim</i>, <i>Niddah</i> 30b). The Gra says that he is taught all the Torah that he will be able to grasp in his lifetime. That is why Chazal say, \"You toiled and you found, believe it\" (<i>Megillah</i> 6b): what was once there and was lost can be found. The mouth that learned it all gives him no rest; it presses him to go on learning until he finds what he lost (Gra, <i>Mishlei</i> 16:26). The Maharal does not see here a lesson that is given and then taken away. As long as the soul has not sunk into the body, it knows the whole Torah, because only the physical holds it back. The blow on the mouth is the moment when the speaking soul is joined to the body, and with that the Torah is forgotten. He explains the oath in the same way. To swear by Hashem's Name is to cling to Him. A person exists only through Him, and that itself is the oath not to turn away from Him (<i>Chiddushei Aggados</i>, <i>Niddah</i> 30b). Rav Ben-David asks the same question. His answer is close to the Gra's: a person is taught so that he will have a place to return to, and will not have to begin from nothing (<i>VeZos HaMenuchah</i> 2:36). But he also asks how it is forgotten. In the womb a child's food came to him through the navel; now it comes through the mouth. When the mouth is used for eating and not for Torah, the Torah is forgotten (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 1:27). For the Gra, what was lost is found by toil. Rav Ben-David asks for toil as well, but in this chapter he puts something before it. With the Maharsha, he hears in the oath the words \"ready and free.\" To be a tzaddik is to be as free of worry here as he was there, and only then can a person carry out his <i>naaseh</i>."
+   ],
+   [],
+   []
+  ],
+  "S6": [
+   [
+    "Can a Person Change His Nature? If a trait is neither good nor bad in itself, should a person try to change the nature he was born with, or keep it and use it well? The Rambam says that the trait itself can be healed. Some people are inclined from birth to one middah or another (<i>Hilchos Deos</i> 1:2), but nothing a person is born with forces him to be a tzaddik or a rasha (<i>Hilchos Teshuvah</i> 5:4). A man given to anger should go to the opposite end for a long time, not reacting even when he is struck and cursed, \"until the anger is uprooted from his heart.\" Then he can return to the middle way (<i>Hilchos Deos</i> 2:2). The Gra says that a person cannot break the <i>mazal</i> he was born with. His free choice is in what he does with it. The Gemara says that one born under <i>Maadim</i> will shed blood, and he may be a mohel, a <i>shochet</i> or a robber (<i>Shabbos</i> 156a). These are three kinds of people with one nature, the Gra explains: a tzaddik, an average man and a rasha (Gra, <i>Mishlei</i> 22:6). When Shmuel saw that Dovid was red, he was afraid: \"This one too will shed blood, like Eisav!\" Hashem answered him, \"Eisav kills by his own will, but this one kills by the decision of the Sanhedrin\" (<i>Bereishis Rabbah</i> 63:8). Rav Ben-David is close to the Gra. A person's work, he says, is not to turn his nature over entirely but to lead it into the right channel, into a mitzvah, for to change from one end to the other is almost out of reach. He does not say that it is impossible. He brings in the name of R' Yisrael Salanter that it takes seventy years of toil to change one middah (<i>Eileh Moadai</i> 13). In this chapter he goes one step further. Who decides whether the knife will be a robber's or a mohel's? The <i>tzelem</i> does. A person whose body is in the <i>tzelem</i> of Elokim will use every trait he has for that. The place to work, then, is not the trait but the body, and the body is made by deeds. The Rambam too says that one does the right deeds again and again, until they come easily and the middah is fixed in his soul (<i>Hilchos Deos</i> 1:7). And the Malbim, whom Rav Ben-David brings next, says that the soul can change the nature of its body and \"create itself as a new creation.\""
+   ],
+   []
+  ],
+  "S7": [
+   [],
+   [
+    "Why Did Moshe Break the Luchos? Hashem told Moshe about the Calf while he was still on the mountain (<i>Shemos</i> 32:7-8). If Yisrael were no longer fit for the Luchos, he could have left them there. Why did he carry them down, and then break them? Rashi, from the Gemara, says that Moshe learned it from the <i>korban Pesach</i>. That is only one mitzvah, and one who has turned away from Hashem may not eat of it. \"The whole Torah is here, and all of them have turned away. Shall I give it to them?\" (Rashi, <i>Shemos</i> 32:19; <i>Shabbos</i> 87a). <i>Tosafos</i> there ask that he could have given them the Torah and brought them back in teshuvah. The Sforno explains what Moshe saw when he came near. They were happy with what they had done, and he gave up hope that they would again be pure enough for those Luchos (<i>Shemos</i> 32:19). The Midrash says that he did it to save them, as one tears up a <i>kesubah</i> so that the bride will be judged as an unmarried woman (<i>Shemos Rabbah</i> 46:1; see the insight in Chapter Six). The <i>Tzror HaMor</i> answers our question with this. The Luchos were a signed contract against Yisrael, and Moshe brought them down in order to tear it up (<i>Shemos</i> 32:19). Perhaps, the Ramban adds, the Torah hints that he put his own life in danger for their good when he broke the Luchos of Hashem (<i>Devarim</i> 9:17). The <i>Meshech Chochmah</i> says that he did it to teach them. They had looked for something holy that they could see. Had he brought them the Luchos, they would only have exchanged a calf for a stone. They had to learn that nothing is holy by itself, only Hashem (<i>Shemos</i> 32:19). In each of these, the Luchos had to be taken away from Yisrael. Rav Ben-David says the opposite: Moshe broke them so that they would stay. Heaven was about to take them back (see note 2). Whole, they would have been gone; broken, they remained in the world, and a person can still make Luchos like them. Reish Lakish learned from the same words, \"which you broke,\" that \"there are times when the undoing of Torah is its foundation\" (<i>Menachos</i> 99a-b). Perhaps this is what Rav Ben-David sees here: the second Luchos stand on the broken pieces of the first."
+   ],
+   []
+  ],
+  "S8": [
+   [],
+   [],
+   [],
+   [
+    "Why Did Moshe Have to Carve the Second Luchos? The first Luchos were \"the work of Elokim\" (<i>Shemos</i> 32:16). Hashem could have made the second ones too. Why did He tell Moshe to carve them? Rashi, from the Midrash, says that whoever broke them should replace them. A king went overseas and left his bride with her maids. They behaved badly, and people spoke badly of her as well. Her escort tore up her <i>kesubah</i>, so that he could say that she was not yet the king's wife. When the king found that only the maids were at fault, the escort asked him to write her a new one. The king said, \"You tore it, so you bring the paper, and I will write it with my own hand\" (Rashi, <i>Shemos</i> 34:1). The Malbim says that the Luchos were like the people who received them. Before the Calf, Yisrael were like angels, and the spirit in them ruled over the body. The stone itself was therefore the work of Hashem. After the Calf they went back to being physical, and the stone had to be the work of a man. Only the writing was still from Heaven (Malbim, <i>Shemos</i> 34:1). To both of them the carving is what remains after a loss. The Netziv sees in it a gain. It was not that they no longer merited the work of Hashem. With the second Luchos came the power to find new halachah in the Torah, and that comes from a person's toil together with Hashem's help. The Luchos were made in the same way: Moshe carved, and Hashem wrote (<i>Haamek Davar</i>, <i>Shemos</i> 34:1). The <i>Meshech Chochmah</i> points to the Aron, where both sets lay. The ones that Hashem made are broken, and the ones that Moshe carved are whole. This teaches that no created thing is holy in itself, only through Yisrael's keeping the Torah (<i>Meshech Chochmah</i>, <i>Shemos</i> 32:19). Rav Ben-David does not make light of the loss, for \"we never merited that <i>tzelem</i> again.\" But he asks what the carving does for the one who carves. The stone is his own body. The quarry was a gift, and it did not make Moshe rich. Only what he cut away with his own hands was his. In a talk he adds that when a person first takes the waste off himself, the Torah written on him stays, and what happened at the Calf does not happen again."
+   ]
+  ],
+  "S9": [
+   [],
+   [],
+   [
+    "Why Did Adam Have to Sleep? Hashem could have taken the side from Adam while he was awake. Why did He first put him to sleep? And was that sleep a kindness, or a fall? <i>Pirkei DeRabbi Eliezer</i> (ch. 12) says that Hashem had pity on Adam and did not want to hurt him. The Sforno adds that He did not want him to be afraid (<i>Bereishis</i> 2:21). But could Hashem not have taken it without pain even if he was awake? The Radak answers that Hashem does not make a miracle where none is needed, and people often fall into a deep sleep. The Gemara gives another reason. An emperor said to Rabban Gamliel, \"Your God is a thief,\" for He took from Adam while he slept. The answer he was given was a story of robbers who took a silver jug and left a gold one. Then why not take it openly? He was shown raw meat being prepared, and could not bring himself to eat it. If Adam had seen how she was made, he too would have been put off (<i>Sanhedrin</i> 39a). The Malbim finds a reason in the soul. Adam was to use the theoretical mind, and Chava the practical one. For her to be formed from the practical mind alone, his theoretical mind had to be asleep (<i>Bereishis</i> 2:21). The Radak, in his commentary on the hidden meaning, says that Hashem did not want man's mind to be awake at all times. Sometimes it sleeps, and he deals with earthly things, so that he will have help in living in this world. For all of them the sleep was for Adam's good. Rav Ben-David asks a different question: not what the sleep was for, but what brought it on. He hears a fall in the word <i>vayapel</i>, and no one is made to fall without a cause. Adam had looked at the animals and wanted what they had. Elsewhere he puts the two together. Hashem made the deep sleep fall in order to take the side, but afterward Adam went on sleeping by himself (<i>VeZos HaMenuchah</i> 1:20). The Radak too speaks of a second sleep, a sleep of rest until the pain had passed. In <i>Pirkei DeRabbi Eliezer</i>, Hashem then woke him. Rav Ben-David points out that the Torah itself never says that he awoke (see Chapter Eleven, note 13)."
+   ]
+  ],
+  "S10": [
+   [],
+   [],
+   []
+  ],
+  "S11": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "Who Said It Was Not Good? Before the animals ever passed in front of Adam, Hashem Himself said, \"It is not good for man to be alone; I will make him a helper opposite him\" (<i>Bereishis</i> 2:18). If so, what was wrong with Adam's asking? Rashi says it was not good because of what people would say: there are two powers, Hashem alone above with no mate, and this one alone below with no mate (<i>Bereishis</i> 2:18). <i>Pirkei DeRabbi Eliezer</i> (ch. 12) puts it in Hashem's own words: \"I am alone in My world, and this one is alone in his world\"; the creatures might say that man had created them. Man was too much like his Creator, and the helper would show the difference. The Ramban explains that in the story of creation, \"good\" means that a thing will last. Man and woman were created joined, and Hashem saw that it is better for the helper to stand facing him, so that he can part from her and join her as he wishes. Yet He would not take the side from him until Adam himself knew that no other creature could help him, and wanted a helper as they had (<i>Bereishis</i> 2:18, 20). For the Ramban, Adam's wish was part of the plan. Rav Ben-David cannot accept that anything Hashem made was not good. \"And Elokim saw all that He had made, and it was very good\" (<i>Bereishis</i> 1:31). What was not good was the man's own feeling (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 3:17). He explains this in Chapter Nineteen. Rashi and Rav Ben-David see the same thing, a man who is alone as Hashem is alone. For Rashi, others might make a mistake because of it. For Rav Ben-David, it was the greatness that Adam should have held on to (see note 14). Still, he does not say that Adam should have felt nothing. One cannot find a wife without first wanting her, and it was Hashem who made Adam feel the lack, so that he would long and ask (see Chapter Seven, note 12). The voice was true at its root. The danger was in where it could lead: to a person who learns what he lacks by looking at the animals, and decides that he understands his needs better than his Creator does (<i>Mateh HaElokim</i> 19)."
+   ]
+  ],
+  "S12": [
+   [],
+   [],
+   [],
+   [
+    "When Should a Man Listen to His Wife? Adam was punished \"because you listened to the voice of your wife.\" Avraham was told, \"Whatever Sarah tells you, listen to her voice\" (<i>Bereishis</i> 21:12). The Midrash sets the two side by side: one listened and lost, and one listened and gained (<i>Devarim Rabbah</i> 4:5). How is a man to know which he is? One answer is that it depends on the subject. Rav said, \"Whoever follows his wife's advice falls into Gehinnom.\" But people say, Rav Pappa asked, \"If your wife is short, bend down and whisper to her\"! The Gemara answers that one is about general matters and the other about the home. In another version, one is about matters of Heaven and the other about worldly matters (<i>Bava Metzia</i> 59a). To follow her advice is no disgrace in itself. When the pasuk says that Manoach \"went after his wife\" (<i>Shoftim</i> 13:11), the Gemara explains: after her words and her advice (<i>Berachos</i> 61a). A second answer is that it depends on what he does with her words. The <i>Or HaChaim</i> says that Adam took the fruit and never asked which tree it came from (<i>Bereishis</i> 3:17). The Sforno says that he accepted a false thought about Hashem, that He is jealous and does not tell the truth (<i>Bereishis</i> 3:17). R' Hirsch says that the command had been entrusted to Adam, and it was his duty to stand up to her (<i>Bereishis</i> 3:17). In the Midrash, a king tells his servant to taste nothing until he comes back, and finds that he has tasted a dish because his wife told him to. \"You listened to my maidservant,\" says the king, \"more than to me?\" (<i>Devarim Rabbah</i> 4:5). With Avraham it was the opposite. Hashem Himself told him to listen, because in nevuah he was second to Sarah (Rashi, <i>Bereishis</i> 21:12). Rav Ben-David asks a different question: whose voice did Adam hear? He heard it before she had said a word, before she was even standing there. It was the voice of his own lack, and it told him, \"You must look after your needs, and your own understanding decides the way to your completeness.\" At its root this voice is true, for without that longing man could not become whole. The danger is that it does not know where to stop, until a person thinks that he understands better than his Creator (<i>Mateh HaElokim</i> 19). In <i>Eileh Moadai</i> (ch. 6) he draws from it a lesson for us: the mind that Hashem gave us, when the Torah does not guide it, destroys our power to use it for its true purpose. For the Gemara and the commentators, the question is when to take the advice of another. For Rav Ben-David it begins earlier, within the man himself: in everything he hears, is he listening for what he lacks, or for what Hashem wants of him?"
+   ],
+   [],
+   []
+  ],
+  "S13": [
+   [],
+   [],
+   [],
+   [
+    "Was It a Real Snake? Animals do not speak. Who, then, was talking to the woman? The Ibn Ezra says that the words are just as they sound. The snake spoke and walked upright, and He Who put understanding in man put it in the snake as well, though not as much. He brings R' Saadiah Gaon, who said that only man has speech and understanding, and so an angel must have spoken for the snake, as for Bilam's donkey. If so, the Ibn Ezra asks, what was the snake's sin? And an angel does not go against the word of Hashem (Ibn Ezra, <i>Bereishis</i> 3:1). The Ramban has a question on the plain reading. Today the snake has no power of speech. If it once had, its curse should have said that it would become dumb, for that would have been the harshest curse of all. Yet he does not give up the story: \"All these things are double; what is open in them and what is sealed in them are both true\" (Ramban, <i>Bereishis</i> 3:22). The Abarbanel says that there was a real snake, and it said nothing. With Bilam's donkey the Torah says that Hashem opened its mouth, and here it does not. The woman saw the snake climb the tree and eat its fruit again and again, and nothing happened to it. It was as if it said to her, \"You will not die,\" and the whole debate went on in her own thoughts (<i>Bereishis</i> 3:1). The Sforno says that \"snake\" is a name for the yetzer hara, which is hardly seen and does great harm, as a snake does. It works through the imagination, which brings a person pictures of pleasure (<i>Bereishis</i> 3:1). In the <i>Zohar</i> too, R' Yitzchak says that it is the yetzer hara, and R' Yehudah says that it was a real snake. They came before R' Shimon, and he told them, \"It is certainly all one\" (<i>Zohar</i>, <i>Bereishis</i> 35b). Rav Ben-David holds on to both. In <i>Zohi HaAvodah</i> (<i>Bereishis</i> 3:1) the snake is a living creature, as the Maharsha describes it: the choicest of man's servants, standing between him and the animals, with the power of speech. It wanted to throw off the yoke and not serve him. Here he brings the <i>Akeidah</i> and the Malbim, who also explain the story first with a real snake, and then he turns to the snake inside a person. The others ask how a snake could speak. Rav Ben-David asks how anyone came to listen. His answer is the name of this chapter: the snake has a voice only while Adam is asleep."
+   ],
+   [],
+   [],
+   []
+  ],
+  "S14": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "Why \"Chava,\" and Why Now? Right after Adam is told that he will return to dust, the Torah tells us that he named his wife \"the mother of all life.\" Why now? One view in the Midrash hears a rebuke. Chava is like <i>chivya</i>, the Aramaic for snake: \"The snake was your snake, and you were Adam's snake\" (<i>Bereishis Rabbah</i> 20:11). The Malbim hears what was lost. <i>Isha</i> was the name of a helper, and she had advised him to do evil. Now her only help would be children, as with all the animals (Malbim, <i>Bereishis</i> 3:20). R' Hirsch hears the opposite. Adam could have blamed her for the loss of Gan Eden. Instead he gave her the most beautiful name a woman can have. Every person dies, but through her, mankind lives on (R' Hirsch, <i>Bereishis</i> 3:20). Rav Ben-David hears an admission: the mistake was Adam's own. <i>Isha</i> means that she is there for the man, for his pleasure and to make him whole (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 3:20). He had hung his own completeness on her, and it brought death. The name Chava speaks of what will come from her, and no longer of what he will get from her. As long as husband and wife live for themselves, the snake has a way in. One who lives to bring up children and build the generations to come is far from sin by his very nature (<i>VeZos HaMenuchah</i> 1:19)."
+   ]
+  ],
+  "S15": [
+   [],
+   [
+    "Why One, If They Were to Be Two? If Hashem wanted a man and a woman, why did He make them as one? And if it was good for them to be one, why were they parted? The Raavad says that they began as one for the sake of what would come after. Had both been made from the earth, as the animals were, she would have been to him what the female is among the animals. They would not have belonged to each other, and each would have gone its own way. Man was therefore made alone, and she was taken from his side, so that she would be to him like a part of his own body, set apart for him and he for her (<i>Baalei HaNefesh</i>, introduction). Rabbeinu Bachya brings from his teacher, R' Shlomo, that this binds the man as well: he must work for her good as he works for the good of his own body (Rabbeinu Bachya, <i>Bereishis</i> 2:18). The Maharal says that the oneness tells us what man is. In all the lower world only man has understanding, and in this he is alone. It was fitting that he be created in complete oneness, and if the woman had been created by herself, he would not have been the only one. At first the body could take on only the form of man as a whole, male and female together. Afterward Hashem completed it, and made the male by himself and the female by herself (<i>Gur Aryeh</i>, <i>Bereishis</i> 1:27). For Rav Ben-David, too, the oneness is man's greatness. But he asks which way the face was turned. As long as she was behind him, his face was only toward the spiritual, and this was the <i>tzelem</i> of Elokim. It was Adam who asked for the parting (see Chapter Twelve). When he put her in front of him, there was \"a separation in the <i>tzelem</i> of Elokim.\" Was the parting a gain or a loss? In the Raavad's eyes, a man and a wife who belong to each other are what Hashem had in mind from the beginning, and the Ramban too sees it as good that the helper should stand facing him (see Chapter Nine). For the Maharal, it finished what the body could not take on at first. For Rav Ben-David, something was lost, and it takes great work to become \"one flesh\" once more."
+   ]
+  ],
+  "S16": [
+   [],
+   [
+    "What in Man Is Like Elokim? Hashem has no body and no form. What is there in man, then, that can be called \"the <i>tzelem</i> of Elokim\"? The Rambam says that it is his understanding (see Chapter One). The <i>Meshech Chochmah</i> says that it is his free choice. No nature forces man, and he can act even against his own nature, and even against what is right in Hashem's eyes. Hashem, as it were, left room for His creature to do as he chooses. That is the meaning of \"Let us make man in our <i>tzelem</i>\": let us leave a place for man's choice (<i>Meshech Chochmah</i>, <i>Bereishis</i> 1:26). The Maharal says that man is a king. All the animals walk bent over, because they are under man. Man walks upright, because in the lower world there is no one over him but Hashem. As Hashem is King over everything, man is king below (<i>Derech Chaim</i> 3:14). <i>Nefesh HaChaim</i> asks why it says \"the <i>tzelem</i> of Elokim\" and not another Name. Elokim means the Master of all the powers. Hashem put countless powers and worlds into man's hands, and by every detail of his deeds, his words and his thoughts he gives them strength and light, or, Heaven forbid, destroys them (<i>Nefesh HaChaim</i> 1:2-3). Rav Ben-David begins from the very same meaning of the Name, but he looks inward. Before he asks what a person can do to the worlds, he asks whether that person is master of himself: of his own powers, and of his own affairs in this world. In <i>Zohi HaAvodah</i> he too says that the <i>tzelem</i> is choice, and that the generation before the Flood had it and chose the pleasures of this world (<i>Bereishis</i> 6:2). If the <i>tzelem</i> is choice, or power over the worlds, man has it even when he uses it badly. One who chooses evil is still choosing, and one who destroys worlds shows how much was put into his hands. For Rav Ben-David it is also something to hold on to: one who keeps the mitzvos remains in his <i>tzelem</i> of Elokim (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 1:27). And it is only the beginning. The <i>tzelem</i> is the mold, and what a person makes of himself in it, his knowledge and his ideas, is the <i>demus</i> (see Chapter Sixteen)."
+   ]
+  ],
+  "S17": [
+   [],
+   []
+  ],
+  "S18": [
+   [],
+   [],
+   [],
+   [],
+   [
+    "For the Calf, or for Rabbi? Rabbi suffered for thirteen years because of one calf. When the Torah wants us to have compassion on animals, is it for the animal's sake or for ours? The Rambam says that the Torah considers the animal's pain. That is why we may not slaughter a mother and her young on one day, and why we send away the mother bird. A mother's love for her young does not come from the intellect, and in this pain there is no difference between man and animal (<i>Moreh Nevuchim</i> 3:48). Yet of the law against causing animals pain he writes that its aim is to perfect us, so that we do not learn to be cruel (<i>Moreh Nevuchim</i> 3:17). And in his halachos he says that one who prays, \"May He Who had compassion on the bird's nest have compassion on us,\" is silenced, for these mitzvos \"are a decree of the Torah and are not compassion. If they were because of compassion, He would not have permitted us to slaughter at all\" (<i>Hilchos Tefillah</i> 9:7). The Ramban says that these mitzvos are for us, \"so that we should not have a cruel heart,\" and to teach us the trait of compassion. Hashem gains nothing from the mitzvos; they refine the person, as silver is refined (Ramban, <i>Devarim</i> 22:6). The Maharal is not satisfied. If the aim is to keep us from cruelty, why does the law of a mother and her young apply to cattle and sheep and not to deer? And why may one slaughter the mother at the end of the day and her young when night begins? The mitzvos are the decrees of a King. Much good comes to us from them, but that is not where they begin (<i>Tiferes Yisrael</i> 6). Rav Ben-David stands near the Ramban: \"it is not the animals that make the difference here,\" but the trait that is formed in the soul. In <i>Eileh Moadai</i> (ch. 2) he says of Hevel that he cared for his sheep \"not only for the sheep, but also for himself.\" And he goes a step further. The Ramban speaks of a trait that the mitzvos teach us. Rav Ben-David speaks of a person who has compassion even where no one seems to gain from it, because that is what he is, as his Creator is. The Radak hears something else in Rabbi's words. Hashem is good to the animals themselves and has compassion on them, and a person should go in these ways of His, and not destroy a living thing unless there is a need (Radak, <i>Tehillim</i> 145:9). To the Radak, Rabbi was thinking of the weasels. To Rav Ben-David, Heaven was looking at Rabbi."
+   ]
+  ],
+  "S19": [
+   [
+    "Did Hashem Not Know Where Adam Was? Nothing is hidden from Hashem. Why did He ask, \"Where are you?\" Rashi says the question was a way to begin a conversation. Had Hashem punished him suddenly, Adam would have been too frightened to answer (Rashi, <i>Bereishis</i> 3:9). The Midrash says more: He was opening a way for him, in case he would do teshuvah (<i>Midrash Aggadah</i>, <i>Bereishis</i> 3:9). Here the question is a kindness that comes before the judgment. The Vilna Gaon says it is a real question, but not about a place in the garden: \"Consider yourself, how you have fallen from your height. Where is your level?\" (Vilna Gaon, <i>Bereishis</i> 3:9). Rav Ben-David joins the two. Hashem and Adam used to learn Torah together. Adam did not come at the set time, and Hashem called him. Had he come to learn, Hashem would have forgiven him. But he answered, \"I heard Your voice,\" and even so I am not coming, \"because I am naked,\" and I need clothes. If a person is busy with the needs of this world in place of learning, what will become of the Torah? Only after that answer did Hashem ask about the tree and punish him (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 3:9-11). Rashi and the Midrash explain what the question did for Adam that day. For Rav Ben-David it has never stopped being asked. Hakadosh Baruch Hu lost something in His world, man, and to this day He is looking for him and says to each of us, \"Where are you?\" The call was heard in every generation until Yisrael stood and said \"<i>naaseh v'nishma</i>\" (<i>Mateh HaElokim</i> 6). Those words were the answer."
+   ],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "S20": [
+   [],
+   [],
+   [],
+   []
+  ],
+  "S21": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "What Did the Tree of Knowledge Give? The snake promised that whoever ate from the tree would be \"like Elokim, knowing good and bad\" (<i>Bereishis</i> 3:5). Afterward Hashem Himself said, \"Man has become like one of us, knowing good and bad\" (<i>Bereishis</i> 3:22). Did a sin make man greater? The Rambam was asked this. It is as if someone sinned, and for that he was turned into a star in the sky! He answers that nothing was gained. The understanding for which man is called <i>tzelem Elokim</i> was given to him before the sin, for no one commands a creature that has no understanding. With it he knew what is true and what is false. When he turned after his desires, he lost some of it, and was left to judge by what people call fine or ugly (<i>Moreh Nevuchim</i> 1:2; see Chapter Nine, note 5). The Ramban says that something new did come: the will to choose a thing or its opposite. This is \"a Godly trait\" in one way, but it is bad for man, because now he has a yetzer and desire (<i>Bereishis</i> 2:9; see Chapter Eleven, note 11). R' Chaim of Volozhin says that man certainly had free choice before this. That is the purpose of all creation, and he did sin, after all. But evil stood outside him. He could go into it, as a person can choose to walk into a fire, and the snake had to come to him from outside. When he ate, good and evil were mixed together within him. Now the yetzer speaks from inside, and a person thinks that he himself is the one who wants the sin (<i>Nefesh HaChaim</i> 1:6, in his note). Rav Ben-David, like the Rambam, speaks of a loss. A traveler lit a fire at a crossroads to warm himself for the night. In the morning he learned that the map of the roads had been marked on the tree he had burned. The Tree of Knowledge is the mind, which can turn a person this way or that. It was there to show Adam the road; he enjoyed its fruit, and could no longer tell good from bad (<i>Eileh Moadai</i> 6). What people now call good and bad comes from thinking that life in this world has a worth of its own (<i>El Ginas Egoz Yaradti</i> 21). For the Ramban, then, the tree gave man his choice. For R' Chaim it moved the battle inside him. For the Rambam and Rav Ben-David it took away a clear sight that he already had. Rav Ben-David adds that this happens in every generation: one who uses his mind only for the needs of this world has none left to tell good from bad."
+   ],
+   [],
+   [],
+   []
+  ],
+  "S22": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    "Would Adam Have Lived Forever? \"On the day you eat from it you will surely die\" (<i>Bereishis</i> 2:17). If he had not eaten, would he never have died? And if so, what was the Tree of Life for? The Ramban says that in the view of Chazal he would have lived forever. The angels asked Hashem why He had decreed death on Adam, and He answered, \"I gave him an easy mitzvah, and he transgressed it\" (<i>Shabbos</i> 55b). A body is made of parts, but it does not have to fall apart. The One Whose will made it can will that it last, and the soul from Above would have given it life without end (Ramban, <i>Bereishis</i> 2:17). He did not eat from the Tree of Life because he did not need it (<i>Bereishis</i> 3:22). The Ibn Ezra says that every human life has a limit. In this world man lives and dies as the animals do, except for the higher part that he has and they do not. The Tree of Life would have added many years. \"And live forever\" means a long time, as it says of a servant, \"and he shall serve him forever\" (<i>Shemos</i> 21:6; Ibn Ezra, <i>Bereishis</i> 3:6). The Ran stands between them. Adam's body could not last by itself, but a strong soul could keep it alive. The fruit was good for the body. It made the body strong and woke its desires, and the soul grew weak. \"You will surely die\" was therefore not a punishment. Hashem was warning him what the fruit would do (<i>Derashos HaRan</i> 1). Rav Ben-David follows the Ran, and explains with this why Adam did teshuvah and still died. A man who cuts off his finger may be sorry with all his heart, but the finger does not grow back. And death is not only the last day. From then on every day is a run toward the grave, and people use the pleasures of the world so as not to feel how hard the run is (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 2:17). What of the Tree of Life? For him it is the Torah (see Chapter Nineteen). When Hashem sent Adam out He said, \"And now, <i>pen</i>, lest he put out his hand and take from the Tree of Life as well\" (<i>Bereishis</i> 3:22). Chazal hear in \"and now\" that Hashem opened a door of teshuvah for him (<i>Bereishis Rabbah</i> 21:6). Rav Ben-David suggests that <i>pen</i> can mean \"if only\": if only he would put out his hand, and mend through learning Torah what he had spoiled (<i>Zohi HaAvodah</i>, <i>Bereishis</i> 2:9). The Ramban and the Ibn Ezra ask how long the body could have lived. Rav Ben-David asks what a person lives by, and that tree can still be reached."
+   ]
+  ],
+  "S23": [
+   [],
+   []
+  ],
+  "S24": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ],
+  "S25": [
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "schema_record": {
+  "title": "Insights on Tzelem Elokim",
+  "heTitle": "עיונים על צלם אלהים",
+  "categories": [
+   "Jewish Thought",
+   "Rabbi Eliezer Ben-David",
+   "Commentary"
+  ],
+  "dependence": "Commentary",
+  "base_text_titles": [
+   "Tzelem Elohim"
+  ],
+  "sofer_language": "en",
+  "sofer_import": "Sofer",
+  "authors": [
+   {
+    "he": "סופר",
+    "en": "Sofer"
+   }
+  ],
+  "schema": {
+   "nodeType": "SchemaNode",
+   "titles": [
+    {
+     "text": "Insights on Tzelem Elokim",
+     "lang": "en",
+     "primary": true
+    },
+    {
+     "text": "עיונים על צלם אלהים",
+     "lang": "he",
+     "primary": true
+    }
+   ],
+   "key": "Insights on Tzelem Elokim",
+   "nodes": [
+    {
+     "key": "S1",
+     "title": "S1",
+     "enTitle": "S1",
+     "heTitle": "הסכמה",
+     "titles": [
+      {
+       "text": "הסכמה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "S2",
+     "enTitle": "S2",
+     "heTitle": "הקדמה",
+     "titles": [
+      {
+       "text": "הקדמה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "S3",
+     "enTitle": "S3",
+     "heTitle": "נעשה אדם בצלמנו כדמותינו",
+     "titles": [
+      {
+       "text": "נעשה אדם בצלמנו כדמותינו",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S4",
+     "title": "S4",
+     "enTitle": "S4",
+     "heTitle": "נעשה ונשמע",
+     "titles": [
+      {
+       "text": "נעשה ונשמע",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S5",
+     "title": "S5",
+     "enTitle": "S5",
+     "heTitle": "שיתוק",
+     "titles": [
+      {
+       "text": "שיתוק",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S6",
+     "title": "S6",
+     "enTitle": "S6",
+     "heTitle": "מידות",
+     "titles": [
+      {
+       "text": "מידות",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S7",
+     "title": "S7",
+     "enTitle": "S7",
+     "heTitle": "לוחות",
+     "titles": [
+      {
+       "text": "לוחות",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S8",
+     "title": "S8",
+     "enTitle": "S8",
+     "heTitle": "פסול לך",
+     "titles": [
+      {
+       "text": "פסול לך",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S9",
+     "title": "S9",
+     "enTitle": "S9",
+     "heTitle": "תרדמה ושינה",
+     "titles": [
+      {
+       "text": "תרדמה ושינה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S10",
+     "title": "S10",
+     "enTitle": "S10",
+     "heTitle": "אדם",
+     "titles": [
+      {
+       "text": "אדם",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S11",
+     "title": "S11",
+     "enTitle": "S11",
+     "heTitle": "המבחן הגדול",
+     "titles": [
+      {
+       "text": "המבחן הגדול",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S12",
+     "title": "S12",
+     "enTitle": "S12",
+     "heTitle": "קול האישה",
+     "titles": [
+      {
+       "text": "קול האישה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S13",
+     "title": "S13",
+     "enTitle": "S13",
+     "heTitle": "ישן לו",
+     "titles": [
+      {
+       "text": "ישן לו",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S14",
+     "title": "S14",
+     "enTitle": "S14",
+     "heTitle": "ולאדם לא מצא עזר כנגדו",
+     "titles": [
+      {
+       "text": "ולאדם לא מצא עזר כנגדו",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S15",
+     "title": "S15",
+     "enTitle": "S15",
+     "heTitle": "זכר ונקבה בראם",
+     "titles": [
+      {
+       "text": "זכר ונקבה בראם",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S16",
+     "title": "S16",
+     "enTitle": "S16",
+     "heTitle": "בצלם אלהים",
+     "titles": [
+      {
+       "text": "בצלם אלהים",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S17",
+     "title": "S17",
+     "enTitle": "S17",
+     "heTitle": "בצלמנו כדמותנו - הלוחות",
+     "titles": [
+      {
+       "text": "בצלמנו כדמותנו - הלוחות",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S18",
+     "title": "S18",
+     "enTitle": "S18",
+     "heTitle": "חכמה בינה דעת",
+     "titles": [
+      {
+       "text": "חכמה בינה דעת",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S19",
+     "title": "S19",
+     "enTitle": "S19",
+     "heTitle": "איכה",
+     "titles": [
+      {
+       "text": "איכה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S20",
+     "title": "S20",
+     "enTitle": "S20",
+     "heTitle": "בהבראם",
+     "titles": [
+      {
+       "text": "בהבראם",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S21",
+     "title": "S21",
+     "enTitle": "S21",
+     "heTitle": "השדה",
+     "titles": [
+      {
+       "text": "השדה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S22",
+     "title": "S22",
+     "enTitle": "S22",
+     "heTitle": "שלבי ירידה",
+     "titles": [
+      {
+       "text": "שלבי ירידה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S23",
+     "title": "S23",
+     "enTitle": "S23",
+     "heTitle": "צלם אלהים - ישראל",
+     "titles": [
+      {
+       "text": "צלם אלהים - ישראל",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S24",
+     "title": "S24",
+     "enTitle": "S24",
+     "heTitle": "איכה",
+     "titles": [
+      {
+       "text": "איכה",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    },
+    {
+     "key": "S25",
+     "title": "S25",
+     "enTitle": "S25",
+     "heTitle": "אני ישראל",
+     "titles": [
+      {
+       "text": "אני ישראל",
+       "lang": "he",
+       "primary": true
+      }
+     ],
+     "nodeType": "JaggedArrayNode",
+     "depth": 2,
+     "sectionNames": [
+      "Paragraph",
+      "Comment"
+     ],
+     "addressTypes": [
+      "Integer",
+      "Integer"
+     ]
+    }
+   ]
+  }
+ }
+}
