@@ -9,7 +9,7 @@ with the place in the Gemara each belongs to, where it is known.
 | In the files | What it is | Where |
 |---|---|---|
 | `masores` | Masores HaShas | all |
-| `ein_mishpat` | Ein Mishpat, Ner Mitzvah | all (on Sukkah without the Semag and the Tur, for which the links have none) |
+| `ein_mishpat` | Ein Mishpat, Ner Mitzvah | all (on Sukkah without the Semag, which the links lack; the Tur stands there with the Shulchan Aruch, as in print) |
 | `torah_ohr` | Torah Ohr, with the whole pasuk | all |
 | `gilyon` | Gilyon HaShas | all but Tamid |
 | `bach` | Hagahos HaBach | all |
