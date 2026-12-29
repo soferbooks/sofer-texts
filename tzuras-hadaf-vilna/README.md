@@ -10,6 +10,8 @@ All 37 masechtos, 5,350 amudim.
 
 - `json/<masechta>.json`: for programs.
 - `txt/<masechta>.txt`: the same to read, without the bold.
+- [`sides`](sides): what stands around them on the daf - Masores HaShas, Ein Mishpat, Torah Ohr, Gilyon HaShas, Hagahos HaBach, Rabbeinu Chananel
+  and the other Rishonim - with files of its own.
 
 ```json
 {"title": "Makkot", "heTitle": "מכות", "amudim": {
@@ -36,7 +38,7 @@ All 37 masechtos, 5,350 amudim.
 
 The words are from free digital texts of the Vilna Shas; where each line breaks was read from the printed page by computer and
 checked against it, the doubtful places by eye. It is the ordinary Vilna, with the censor's changes. What stands in the margins
-(Mesoras HaShas, Ein Mishpat and the rest) is not here. If you find a line that differs from the Vilna, please open an issue.
+is in [`sides`](sides), from other sources (see there). If you find a line that differs from the Vilna, please open an issue.
 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), credit to "Sofer (soferbooks.com)". The Gemara is Hebrew Wikisource's text
 (CC BY-SA), and so are some words of the commentaries; the rest of the commentaries' text is in the public domain, but for Sanhedrin's (CC BY-SA).
