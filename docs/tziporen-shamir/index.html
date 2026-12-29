@@ -632,7 +632,7 @@ footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--soft);font-s
 <div id="bar"><span><button id="go" type="button" aria-label="Contents">☰</button><button id="fb" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></span><p><small>Tziporen Shamir</small><b id="at"></b></p><button id="mk" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
 <div id="foot" hidden><div id="grip" role="separator" aria-orientation="horizontal" aria-label="Drag up or down: more or less room for the notes" aria-valuemin="0" aria-valuemax="70" tabindex="0"></div><div id="layer" class="notes"></div></div>
 <div id="panel" hidden><div class="toc"></div></div>
-<script>var ID="tziporen-shamir",SITE="https://soferbooks.github.io/sofer-texts/",VER="c66cffc52b95";// Bookmarks and personal notes: the same in the books' own pages and in the files made here.
+<script>var ID="tziporen-shamir",SITE="https://soferbooks.github.io/sofer-texts/",VER="c08b898009da";// Bookmarks and personal notes: the same in the books' own pages and in the files made here.
 // X = {id, items: a selector of the paragraphs, at(el): its place in words, top(): the paragraph at the top of the screen, off: the header's height, ui: "en"|"he"}
 // Kept on the phone itself, by the paragraph's number and its first letters: when a new version of the book moves it, it is found by them.
 function Marks(X){var d=document,w=window,K="sofer:marks:"+X.id,I=[].slice.call(d.querySelectorAll(X.items)),M=[],can=1,cur=null,ed=null;
@@ -701,13 +701,19 @@ return function(){S.hidden=true}}
 (function(){var d=document,r=d.documentElement,w=window,L=d.getElementById("layer"),P=d.getElementById("panel"),K="sofer:"+ID,t0=Date.now();
 r.className="js";
 var at=d.getElementById("at"),on=new Set(),was="",sups=[].slice.call(d.querySelectorAll("sup[data-n]"));
-function show(){var k=sups.filter(function(s){return on.has(s)}).map(function(s){return s.getAttribute("data-n")});
-if(k.join()===was)return;was=k.join();L.innerHTML=k.map(function(i){return '<div class="note" data-i="'+i+'">'+d.getElementById(i).innerHTML+"</div>"}).join("");L.scrollTop=0}
+// (moving the bar covers or uncovers lines, and must never empty it: what it shows stays until the reader scrolls on; and with no number on
+// the lines in view, the last notes stay while their numbers are within a screen)
+var held=null;
+function show(){if(held!==null&&Math.abs(w.scrollY-held)>40)held=null;
+var old=was?was.split(","):[],num=function(s){return s.getAttribute("data-n")},k=sups.filter(function(s){return on.has(s)||held!==null&&old.indexOf(num(s))>=0}).map(num);
+if(!k.length&&old.length&&sups.some(function(s){if(old.indexOf(num(s))<0)return false;var y=s.getBoundingClientRect().top;return y>-w.innerHeight&&y<2*w.innerHeight}))return;
+if(k.join()===was)return;var y=L.scrollTop,a=held===null?null:[].slice.call(L.children).filter(function(x){return x.offsetTop+x.offsetHeight>y})[0],i=a&&a.getAttribute("data-i"),by=a?y-a.offsetTop:0;
+was=k.join();L.innerHTML=k.map(function(i){return '<div class="note" data-i="'+i+'">'+d.getElementById(i).innerHTML+"</div>"}).join("");a=i&&L.querySelector('[data-i="'+i+'"]');L.scrollTop=a?a.offsetTop+by:0}
 var B=d.getElementById("foot"),G=d.getElementById("grip"),H=null,io;
 function watch(){if(io)io.disconnect();on.clear();var h=B.offsetHeight||84;d.body.style.paddingBottom=h+60+"px";
 io=new IntersectionObserver(function(es){es.forEach(function(e){on[e.isIntersecting?"add":"delete"](e.target)});show()},{rootMargin:"-104px 0px -"+Math.round(h)+"px 0px"});sups.forEach(function(s){io.observe(s)})}
 function size(h){H=h===null?null:Math.max(0,Math.min(h,w.innerHeight*.7));L.style.maxHeight=L.style.height=H===null?"":H+"px";L.style.padding=H!==null&&H<12?"0":"";G.setAttribute("aria-valuenow",Math.round(L.offsetHeight/w.innerHeight*100))}
-function fix(){if(H!==null&&H<24)size(0);try{H===null?localStorage.removeItem("sofer:notes"):localStorage.setItem("sofer:notes",H/w.innerHeight)}catch(x){}watch()}
+function fix(){if(H!==null&&H<24)size(0);try{H===null?localStorage.removeItem("sofer:notes"):localStorage.setItem("sofer:notes",H/w.innerHeight)}catch(x){}held=w.scrollY;watch()}
 if(sups.length){B.hidden=false;try{var q=localStorage.getItem("sofer:notes");if(q!==null&&isFinite(q))size(q*w.innerHeight)}catch(x){}
 var g=null,moved=0;G.onpointerdown=function(e){g=e.clientY+L.offsetHeight;moved=0;G.setPointerCapture(e.pointerId);e.preventDefault()};
 G.onpointermove=function(e){if(g===null)return;var h=g-e.clientY;if(Math.abs(h-L.offsetHeight)>3)moved=1;if(moved)size(h)};
@@ -722,7 +728,7 @@ function where(){var i=A.indexOf(top());while(i>=0&&!A[i].getAttribute("data-at"
 var x=e&&e.getBoundingClientRect().top<=110?e.getAttribute("data-at"):"";if(at.textContent===x)return;
 at.textContent=x;at.style.fontSize="";if(at.scrollWidth>at.clientWidth)at.style.fontSize=Math.max(11,Math.floor(15*at.clientWidth/at.scrollWidth*2)/2)+"px"}
 function back(){if(location.hash)return;try{var p=JSON.parse(localStorage.getItem(K)||"null"),e=p&&d.getElementById(p[0]);if(e)w.scrollTo(0,w.scrollY+e.getBoundingClientRect().top-p[1])}catch(x){}}
-var T,F=0;w.addEventListener("scroll",function(){clearTimeout(T);T=setTimeout(keep,250);if(!F)F=requestAnimationFrame(function(){F=0;where()})},{passive:true});w.addEventListener("pagehide",keep);
+var T,F=0;w.addEventListener("scroll",function(){clearTimeout(T);T=setTimeout(function(){keep();show()},250);if(!F)F=requestAnimationFrame(function(){F=0;where()})},{passive:true});w.addEventListener("pagehide",keep);
 function placeOf(e){var a="",i=0;for(;i<A.length;i++){if(!(A[i]===e||A[i].compareDocumentPosition(e)&20))break;a=A[i].getAttribute("data-at")||a}return a||d.title}
 function first(){var l=d.querySelectorAll(IT),i=0;for(;i<l.length;i++)if(l[i].getBoundingClientRect().bottom>112)return l[i]}
 var IT="main p,main .he,main .pasuk",shut=Marks({id:ID,items:IT,at:placeOf,top:first,off:110,ui:"en",shut:function(){P.hidden=true;unfind()}}),unfind=function(){};
