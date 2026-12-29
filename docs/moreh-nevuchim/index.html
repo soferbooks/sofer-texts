@@ -36,6 +36,8 @@ sup{color:var(--mark);font-size:.7em;font-weight:700;line-height:0;margin-inline
 .now{scroll-margin:3rem;font-weight:700;background:var(--box);border-radius:6px;outline:4px solid var(--box)}
 .wide{overflow-x:auto}table{border-collapse:collapse;font-size:.85rem;line-height:1.4;width:100%}td,th{border:1px solid var(--line);padding:.45rem;text-align:start;vertical-align:top;overflow-wrap:normal}th{background:var(--box)}
 .buy{text-align:center;margin:1.2rem 0}.buy a{display:inline-block;padding:.6rem 1.3rem;border-radius:9px;background:var(--mark);color:var(--bg);font:600 16px/1.3 system-ui,sans-serif;text-decoration:none}
+.seif{color:var(--mark);font-weight:700;font-size:1.05em}.on{margin:1.1rem 0 1.4rem;background:var(--box);border-inline-start:4px solid var(--mark);border-radius:6px;padding:.1rem .9rem .3rem;font-size:.94em}
+.on summary{cursor:pointer;min-height:40px;line-height:40px;color:var(--mark);font:600 15px/40px system-ui,sans-serif}.on p:first-of-type{margin-top:.2rem}.on:not([open]){padding-bottom:.1rem}
 footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--soft);font-size:.85rem}img{height:.95em;vertical-align:-.12em}
 .bm{box-shadow:inset 4px 0 0 var(--mark)}[dir=rtl] .bm,.bm[lang=he]{box-shadow:inset -4px 0 0 var(--mark)}p.bm,.he.bm{padding-inline-start:12px}
 .my{margin:.3rem 0 .8rem;padding:.45rem .7rem;border:1px dashed var(--mark);border-radius:8px;background:var(--box);font:16px/1.45 system-ui,sans-serif;white-space:pre-wrap;cursor:pointer;text-align:start}
@@ -3030,7 +3032,7 @@ footer{margin-top:3rem;border-top:1px solid var(--line);color:var(--soft);font-s
 <div id="bar"><span><button id="go" type="button" aria-label="Contents">☰</button><button id="fb" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13zM15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></span><p><small>Moreh Nevuchim</small><b id="at"></b></p><button id="mk" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>
 <div id="foot" hidden><div id="grip" role="separator" aria-orientation="horizontal" aria-label="Drag up or down: more or less room for the notes" aria-valuemin="0" aria-valuemax="70" tabindex="0"></div><div id="layer" class="notes"></div></div>
 <div id="panel" hidden><div class="toc"></div></div>
-<script>var ID="moreh-nevuchim",SITE="https://soferbooks.github.io/sofer-texts/",VER="553ed1c79390";// Bookmarks and personal notes: the same in the books' own pages and in the files made here.
+<script>var ID="moreh-nevuchim",SITE="https://soferbooks.github.io/sofer-texts/",VER="c215963d0e2b";// Bookmarks and personal notes: the same in the books' own pages and in the files made here.
 // X = {id, items: a selector of the paragraphs, at(el): its place in words, top(): the paragraph at the top of the screen, off: the header's height, ui: "en"|"he"}
 // Kept on the phone itself, by the paragraph's number and its first letters: when a new version of the book moves it, it is found by them.
 function Marks(X){var d=document,w=window,K="sofer:marks:"+X.id,I=[].slice.call(d.querySelectorAll(X.items)),M=[],can=1,cur=null,ed=null;
@@ -3124,7 +3126,7 @@ var T,F=0;w.addEventListener("scroll",function(){clearTimeout(T);T=setTimeout(ke
 function placeOf(e){var a="",i=0;for(;i<A.length;i++){if(!(A[i]===e||A[i].compareDocumentPosition(e)&20))break;a=A[i].getAttribute("data-at")||a}return a||d.title}
 function first(){var l=d.querySelectorAll(IT),i=0;for(;i<l.length;i++)if(l[i].getBoundingClientRect().bottom>112)return l[i]}
 var IT="main p,main .he,main .pasuk",shut=Marks({id:ID,items:IT,at:placeOf,top:first,off:110,ui:"en",shut:function(){P.hidden=true;unfind()}}),unfind=function(){};
-function bring(e){var n=0;(function go(){w.scrollTo(0,w.scrollY+e.getBoundingClientRect().top-120);if(n++<5)setTimeout(go,60)})()}
+function bring(e){var n=0,x=e.closest("details");if(x)x.open=true;(function go(){w.scrollTo(0,w.scrollY+e.getBoundingClientRect().top-120);if(n++<5)setTimeout(go,60)})()}
 unfind=Find({items:"main p:not(.notes p),main .he,main .pasuk,main .note[id]",main:"Text",ui:"en",shut:function(){P.hidden=true;shut()},kind:function(e){return e.matches(".note")?"Notes":"Text"},
 at:function(e){return placeOf(e.matches(".note")?e.closest(".par"):e)+(e.matches(".note")?", note "+e.firstElementChild.textContent.replace(".",""):"")},
 go:function(e){if(!e.matches(".note")){bring(e);return e}var s=d.querySelector('sup[data-n="'+e.id+'"]');if(!s)return;if(H===0){size(null);fix()}bring(s);return function(){var x=L.querySelector('[data-i="'+e.id+'"]');if(x)L.scrollTop=x.offsetTop-4;return x}}});
