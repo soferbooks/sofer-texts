@@ -68,14 +68,14 @@ Corrections are welcome: open an issue, or help check the words at https://sofer
 | [הגהות הב"ח, Yevamot](<hagahos-habach/Yevamot.txt>) | the Vilna Shas | 8,809 | 0 (0%) |
 | [הגהות הב"ח, Yoma](<hagahos-habach/Yoma.txt>) | the Vilna Shas | 6,922 | 0 (0%) |
 | [הגהות הב"ח, Zevachim](<hagahos-habach/Zevachim.txt>) | the Vilna Shas | 5,921 | 0 (0%) |
-| [מרדכי, Avodah Zarah](<mordechai/Avodah Zarah.txt>) | the Vilna Shas, 1882 | 22,033 | 243 (1%) |
-| [מרדכי, Bava Batra](<mordechai/Bava Batra.txt>) | the Vilna Shas, 1882 | 67,675 | 819 (1%) |
-| [מרדכי, Bava Kamma](<mordechai/Bava Kamma.txt>) | the Vilna Shas, 1882 | 38,473 | 381 (1%) |
-| [מרדכי, Bava Metzia](<mordechai/Bava Metzia.txt>) | the Vilna Shas, 1882 | 58,531 | 587 (1%) |
-| [מרדכי, Beitzah](<mordechai/Beitzah.txt>) | the Vilna Shas, 1882 | 7,118 | 89 (1%) |
-| [מרדכי, Berakhot](<mordechai/Berakhot.txt>) | the Vilna Shas, 1882 | 20,586 | 360 (2%) |
-| [מרדכי, Chullin](<mordechai/Chullin.txt>) | the Vilna Shas, 1882 | 50,941 | 2,186 (4%) |
-| [מרדכי, Eruvin](<mordechai/Eruvin.txt>) | the Vilna Shas, 1882 | 14,138 | 369 (3%) |
+| [מרדכי, Avodah Zarah](<mordechai/Avodah Zarah.txt>) | the Vilna Shas, 1882 | 22,033 | 245 (1%) |
+| [מרדכי, Bava Batra](<mordechai/Bava Batra.txt>) | the Vilna Shas, 1882 | 67,675 | 947 (1%) |
+| [מרדכי, Bava Kamma](<mordechai/Bava Kamma.txt>) | the Vilna Shas, 1882 | 38,473 | 437 (1%) |
+| [מרדכי, Bava Metzia](<mordechai/Bava Metzia.txt>) | the Vilna Shas, 1882 | 58,531 | 653 (1%) |
+| [מרדכי, Beitzah](<mordechai/Beitzah.txt>) | the Vilna Shas, 1882 | 7,118 | 99 (1%) |
+| [מרדכי, Berakhot](<mordechai/Berakhot.txt>) | the Vilna Shas, 1882 | 20,586 | 380 (2%) |
+| [מרדכי, Chullin](<mordechai/Chullin.txt>) | the Vilna Shas, 1882 | 51,043 | 1,050 (2%) |
+| [מרדכי, Eruvin](<mordechai/Eruvin.txt>) | the Vilna Shas, 1882 | 14,262 | 161 (1%) |
 | [מרדכי, Gittin](<mordechai/Gittin.txt>) | the Vilna Shas, 1882 | 37,887 | 228 (1%) |
 | [מרדכי, Hilchos Ketanos](<mordechai/Hilchos Ketanos.txt>) | the Vilna Shas, 1882 | 32,190 | 1,482 (5%) |
 | [מרדכי, Hilchos Niddah](<mordechai/Hilchos Niddah.txt>) | the Vilna Shas, 1882 | 17,303 | 760 (4%) |
@@ -92,17 +92,18 @@ Corrections are welcome: open an issue, or help check the words at https://sofer
 | [מרדכי, Taanit](<mordechai/Taanit.txt>) | the Vilna Shas, 1882 | 4,584 | 150 (3%) |
 | [מרדכי, Yevamot](<mordechai/Yevamot.txt>) | the Vilna Shas, 1882 | 35,114 | 188 (1%) |
 | [מרדכי, Yoma](<mordechai/Yoma.txt>) | the Vilna Shas, 1882 | 3,817 | 123 (3%) |
-| [שיטה מקובצת, Arakhin](<shitah-mekubetzes/Arakhin.txt>) | the Vilna Shas, 1882 | 21,882 | 165 (1%) |
-| [שיטה מקובצת, Arakhin (additions)](<shitah-mekubetzes/Arakhin (additions).txt>) | the Vilna Shas, 1882 | 2,689 | 2 (0%) |
-| [שיטה מקובצת, Bekhorot](<shitah-mekubetzes/Bekhorot.txt>) | the Vilna Shas, 1882 | 32,645 | 308 (1%) |
-| [שיטה מקובצת, Chullin](<shitah-mekubetzes/Chullin.txt>) | the Vilna Shas, 1882 | 14,895 | 225 (2%) |
-| [שיטה מקובצת, Keritot](<shitah-mekubetzes/Keritot.txt>) | the Vilna Shas, 1882 | 21,013 | 149 (1%) |
-| [שיטה מקובצת, Keritot (additions)](<shitah-mekubetzes/Keritot (additions).txt>) | the Vilna Shas, 1882 | 36,251 | 65 (0%) |
-| [שיטה מקובצת, Menachot](<shitah-mekubetzes/Menachot.txt>) | the Vilna Shas, 1882 | 69,412 | 1,485 (2%) |
-| [שיטה מקובצת, Menachot (additions)](<shitah-mekubetzes/Menachot (additions).txt>) | the Vilna Shas, 1882 | 7,115 | 16 (0%) |
-| [שיטה מקובצת, Temurah](<shitah-mekubetzes/Temurah.txt>) | the Vilna Shas, 1882 | 26,871 | 176 (1%) |
-| [שיטה מקובצת, Temurah (additions)](<shitah-mekubetzes/Temurah (additions).txt>) | the Vilna Shas, 1882 | 14,602 | 31 (0%) |
-| [שיטה מקובצת, Zevachim](<shitah-mekubetzes/Zevachim.txt>) | the Vilna Shas, 1882 | 87,653 | 2,746 (3%) |
-| [שיטה מקובצת, Zevachim (additions)](<shitah-mekubetzes/Zevachim (additions).txt>) | the Vilna Shas, 1882 | 23,520 | 106 (0%) |
+| [שיטה מקובצת, Arakhin](<shitah-mekubetzes/Arakhin.txt>) | the Vilna Shas, 1882 | 21,050 | 428 (2%) |
+| [שיטה מקובצת, Arakhin (additions)](<shitah-mekubetzes/Arakhin (additions).txt>) | the Vilna Shas, 1882 | 2,689 | 7 (0%) |
+| [שיטה מקובצת, Bekhorot](<shitah-mekubetzes/Bekhorot.txt>) | the Vilna Shas, 1882 | 31,613 | 872 (3%) |
+| [שיטה מקובצת, Chullin](<shitah-mekubetzes/Chullin.txt>) | the Vilna Shas, 1882 | 14,156 | 532 (4%) |
+| [שיטה מקובצת, Keritot](<shitah-mekubetzes/Keritot.txt>) | the Vilna Shas, 1882 | 19,785 | 434 (2%) |
+| [שיטה מקובצת, Keritot (additions)](<shitah-mekubetzes/Keritot (additions).txt>) | the Vilna Shas, 1882 | 36,251 | 182 (1%) |
+| [שיטה מקובצת, Menachot](<shitah-mekubetzes/Menachot.txt>) | the Vilna Shas, 1882 | 68,074 | 2,500 (4%) |
+| [שיטה מקובצת, Menachot (additions)](<shitah-mekubetzes/Menachot (additions).txt>) | the Vilna Shas, 1882 | 7,115 | 48 (1%) |
+| [שיטה מקובצת, Tamid](<shitah-mekubetzes/Tamid.txt>) | the Vilna Shas, 1882 | 2,212 | 34 (2%) |
+| [שיטה מקובצת, Temurah](<shitah-mekubetzes/Temurah.txt>) | the Vilna Shas, 1882 | 26,298 | 550 (2%) |
+| [שיטה מקובצת, Temurah (additions)](<shitah-mekubetzes/Temurah (additions).txt>) | the Vilna Shas, 1882 | 14,602 | 68 (0%) |
+| [שיטה מקובצת, Zevachim](<shitah-mekubetzes/Zevachim.txt>) | the Vilna Shas, 1882 | 87,653 | 4,056 (5%) |
+| [שיטה מקובצת, Zevachim (additions)](<shitah-mekubetzes/Zevachim (additions).txt>) | the Vilna Shas, 1882 | 23,520 | 195 (1%) |
 
 Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), credit "Sofer (soferbooks.com)".
